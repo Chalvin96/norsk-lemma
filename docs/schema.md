@@ -51,7 +51,7 @@ One file per Bokmålsordboka article. Filename is `{article_id}.json`.
         "format": "mp3",
         "file": "9e1c4b4f2a7d.mp3",
         "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3",
-        "url": "https://media.umebocchi.my.id/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3",
+        "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3",
         "text": "simultan",
         "source": "generated",
         "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -331,7 +331,7 @@ into `data/export/lemma/` by `export`. MP3s and manifests live under
 | `format` | string | `mp3` for release audio. |
 | `file` | string | Stable MP3 filename only. Resolve to a full path using the manifest or the convention below. |
 | `path` | string | Host-free object key, `audio/lemma/{provider}/{voice}/{file}`. Portable; prepend any media host. |
-| `url` | string | Ready-to-use absolute URL (`https://media.umebocchi.my.id/` + `path`). Convenience; if the host moves, the data is re-exported. |
+| `url` | string | Ready-to-use absolute URL (`https://media.umebocchi.com/` + `path`). Convenience; if the host moves, the data is re-exported. |
 | `text` | string | Text sent to TTS. |
 | `source` | string | `generated`; not human-recorded audio. |
 | `content_sha256` | string | SHA-256 checksum of the generated MP3. Verify integrity before serving. |
@@ -395,7 +395,7 @@ The `file` field is a stable content-addressed name (SHA-256 of `provider|voice|
       "text": "simultan",
       "file": "9e1c4b4f2a7d.mp3",
       "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3",
-      "url": "https://media.umebocchi.my.id/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3",
       "article_ids": [51585],
       "source_lemma_ids": [59300],
       "pronunciation_source": "nb_uttale",
