@@ -12,7 +12,7 @@ from .io import write_text_atomically
 _SPACE_RE = re.compile(r"\s+")
 
 # `path` is the host-free key; `url` prepends this host. Change here to move the CDN.
-AUDIO_BASE_URL = "https://media.umebocchi.my.id"
+AUDIO_BASE_URL = "https://media.umebocchi.com"
 
 
 @dataclass

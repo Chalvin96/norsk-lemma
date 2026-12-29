@@ -6,7 +6,7 @@ objects already present, and tags them with a long-lived immutable cache header.
 
 Public URL of an uploaded file is the bucket host + the same path, e.g.
 
-    https://media.umebocchi.my.id/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6f9920804fe0.mp3
+    https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6f9920804fe0.mp3
 
 Only the S3 access/secret keys are secret (keep them in .env). The endpoint,
 bucket, and public base are public deployment config — no need to hide them.
