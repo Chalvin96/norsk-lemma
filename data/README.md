@@ -4,7 +4,7 @@ Tracked data:
 
 - `english/` holds the English occurrence store. See [english/README.md](english/README.md).
 - `samples/` holds a few complete exported entries to read. See [samples/README.md](samples/README.md).
-- `pronunciation/` holds IPA and pitch accent rows for lemmas and word forms.
+- `pronunciation/` holds IPA and pitch accent rows for dictionary forms and phrases.
 - `editorial/` holds Editorial words, definition orders, aliases and reference overrides.
 - `frequency/` holds the ranked list of common words. See [frequency/README.md](frequency/README.md).
 - `release-metadata.json` holds the latest release coverage metadata synced to `README.md`.

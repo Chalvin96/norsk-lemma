@@ -4,7 +4,7 @@ The official Bokmål dictionary, translated into English, as JSON you can ship i
 language-learning app.
 
 <!-- release-summary:start -->
-**93,685 entries in `lexicon-2026.12.31` (93,514 Bokmålsordboka + 171 editorial, 2026-12-03 freeze) · English glosses and examples · IPA and pitch accent
+**93,685 entries in `lexicon-2026.12.31.1` (93,514 Bokmålsordboka + 171 editorial, 2026-12-03 freeze) · English glosses and examples · IPA and pitch accent
 · frequency ranks · CC BY 4.0 · lemma audio (separate terms)**
 <!-- release-summary:end -->
 
@@ -37,7 +37,7 @@ and cross-references match the Norwegian.
 - **English everywhere.** Every definition and example has English, not just the
   headword. Each headword lists one English equivalent per sense, so learners see
   that *hus* can be a house, a household or a royal house.
-- **Pronunciation.** Word forms have IPA and pitch accent, and lemmas have MP3 audio.
+- **Pronunciation.** Dictionary forms have IPA, pitch accent and MP3 audio.
 - **Frequency.** Ranks order the 6,000 most common words, based on Norwegian books and
   newspapers since 2010.
 - **Missing common words.** Editorial words add common words that Bokmålsordboka
@@ -76,7 +76,7 @@ You don't need a download to see the data. It is tracked in this repository:
 | --- | --- |
 | [`data/samples/`](data/samples/) | Complete entries to open and read: *hus*, *koselig*, *aldeles*, *treffe en nerve* and *BankID*. |
 | [`data/english/`](data/english/) | The English: about 380,000 translations, each tied to the exact Norwegian text it translates. |
-| [`data/pronunciation/`](data/pronunciation/) | Nearly a million rows of IPA and pitch accent for lemmas and word forms. |
+| [`data/pronunciation/`](data/pronunciation/) | IPA and pitch accent for about 110,000 dictionary forms and phrases. |
 | [`data/editorial/words/`](data/editorial/words/) | Common words that Bokmålsordboka lacks, written for this dataset. |
 
 `english/` and `pronunciation/` are JSON Lines files split into 128 parts by article ID, so
@@ -196,7 +196,7 @@ until the next refresh.
 
 | Source | Version used |
 | --- | --- |
-| Bokmålsordboka | <!-- release-snapshot:start -->[Article archive](https://ord.uib.no/bm/fil/article.tar.gz) pinned 2026-12-03. 93,514 Bokmålsordboka articles + 171 editorial words (93,685 total) exported in `lexicon-2026.12.31`.<!-- release-snapshot:end --> |
+| Bokmålsordboka | <!-- release-snapshot:start -->[Article archive](https://ord.uib.no/bm/fil/article.tar.gz) pinned 2026-12-03. 93,514 Bokmålsordboka articles + 171 editorial words (93,685 total) exported in `lexicon-2026.12.31.1`.<!-- release-snapshot:end --> |
 | English | Generated October–November 2026 from that snapshot. |
 | NB Uttale | East Norwegian written-form lexicon (about 708,000 word forms) and the 2022 additions (about 25,500 entries). |
 | Frequency ranks | [NB n-grams 2026](https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-108/), counts from 2010 onwards. |

@@ -30,7 +30,7 @@
           "ipa": "bˈɑŋkˈiːdˈeː",
           "tone": 1,
           "source": "nb_g2p",
-          "tone_status": "known",
+          "tone_status": "estimated",
           "tone_label": "Accent 1",
           "prosody_trusted": false,
           "needs_review": true
@@ -48,18 +48,6 @@
               "tags": [
                 "prop",
                 "Sing"
-              ],
-              "pronunciation": [
-                {
-                  "sampa": null,
-                  "ipa": "bˈɑŋkˈiːdˈeː",
-                  "tone": 1,
-                  "source": "nb_g2p",
-                  "tone_status": "known",
-                  "tone_label": "Accent 1",
-                  "prosody_trusted": false,
-                  "needs_review": true
-                }
               ]
             },
             {
@@ -69,8 +57,7 @@
                 "prop",
                 "Sing",
                 "Gen"
-              ],
-              "pronunciation": []
+              ]
             }
           ]
         }
@@ -84,6 +71,7 @@
             "language_code": "nb-NO",
             "format": "mp3",
             "source": "generated",
+            "tone_verified": false,
             "file": "aa6f133bbb0f.mp3",
             "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/aa6f133bbb0f.mp3",
             "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/aa6f133bbb0f.mp3",

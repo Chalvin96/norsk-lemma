@@ -1,6 +1,6 @@
 # Sample entries
 
-Complete entries from release `lexicon-2026.12.31`, indented for reading.
+Complete entries from release `lexicon-2026.12.31.1`, indented for reading.
 The [schema reference](../../docs/schema.md) defines every field.
 
 | File | Entry | Shows |
