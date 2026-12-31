@@ -58,21 +58,18 @@ def test_bracket_alternatives_use_the_primary_display_form():
     assert missing_text({"lemma": "fra a", "pronunciation": [{"ipa": "x", "source": "s"}]}) is None
 
 
-def test_fill_lemmas_sets_lemma_and_base_row_and_counts_outcomes():
+def test_fill_lemmas_sets_lemma_pronunciation_and_counts_outcomes():
     lemmas = [
         {
             "lemma": "fra a til",
-            "paradigm_info": [{"inflection": [{"word_form": "fra a til", "pronunciation": []}]}],
+            "paradigm_info": [{"inflection": [{"word_form": "fra a til"}]}],
         },
         {"lemma": "fra Zzz"},
     ]
     counts = fill_lemmas(lemmas, resolve)
     assert counts == {"nb_uttale_tokens": 1, "unresolved": 1}
     assert lemmas[0]["pronunciation"][0]["ipa"] == "ˈfrɑː ˈɑː ˈtɪl"
-    assert (
-        lemmas[0]["paradigm_info"][0]["inflection"][0]["pronunciation"]
-        == lemmas[0]["pronunciation"]
-    )
+    assert "pronunciation" not in lemmas[0]["paradigm_info"][0]["inflection"][0]
     assert "pronunciation" not in lemmas[1]
 
 
@@ -126,14 +123,14 @@ def test_hyphenated_token_resolves_per_part_unless_the_whole_is_lexical():
     assert needed_tokens(["17. mai-feiring"]) >= {"syttende", "mai-feiring", "mai", "feiring"}
 
 
-def test_refresh_replaces_token_entries_and_their_base_row_only():
+def test_refresh_replaces_source_word_token_entries_only():
     old = {"ipa": "gammel", "source": "nb_uttale_tokens"}
     keep = {"ipa": "ˈfrɑː", "source": "nb_uttale"}
     lemmas = [
         {
             "lemma": "fra a til",
             "pronunciation": [old],
-            "paradigm_info": [{"inflection": [{"word_form": "fra a til", "pronunciation": [old]}]}],
+            "paradigm_info": [{"inflection": [{"word_form": "fra a til"}]}],
         },
         {"lemma": "fra", "pronunciation": [keep]},
     ]
@@ -141,7 +138,7 @@ def test_refresh_replaces_token_entries_and_their_base_row_only():
     assert counts == {"nb_uttale_tokens": 1, "refreshed": 1}
     new = lemmas[0]["pronunciation"]
     assert new[0]["ipa"] == "ˈfrɑː ˈɑː ˈtɪl"
-    assert lemmas[0]["paradigm_info"][0]["inflection"][0]["pronunciation"] == new
+    assert "pronunciation" not in lemmas[0]["paradigm_info"][0]["inflection"][0]
     assert lemmas[1]["pronunciation"] == [keep]
 
 

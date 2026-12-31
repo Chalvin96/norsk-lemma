@@ -34,11 +34,11 @@ Ordbøkene refresh. It holds words Ordbøkene lacks in `data/editorial/words/` a
 chosen definition orders in `data/editorial/definition-order.csv`. The article cache
 holds Ordbøkene's files exactly as fetched; `pronounce` and `pronounce-gaps` never change
 them. Pronunciation lives in `data/pronunciation/` beside the cache: 128 JSONL shards
-(by article ID modulo 128) of `[article_id, json_pointer, form, pronunciation]` rows,
-tracked in git. Every reader of the cache applies the rows, and a row applies only while
-the article still has the same word form or lemma at that place, so an upstream edit
-drops the stale pronunciation until the next `pronounce` run. Export attaches audio from the voice manifest and builds
-schema v7 JSON. Frequency ranks are applied after export.
+(by article ID modulo 128) of `[article_id, json_pointer, lemma, pronunciation]` rows,
+tracked in git. A row applies while the article has the same lemma at that position.
+An upstream edit drops the stale pronunciation until the next `pronounce` run.
+Export attaches audio from the voice manifest and builds schema v7 JSON.
+Frequency ranks are applied after export.
 
 ```mermaid
 flowchart LR

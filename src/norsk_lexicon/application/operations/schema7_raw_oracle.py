@@ -290,7 +290,8 @@ def verify_article(raw, exported, concepts, *, published=None):
                         projected_row["path"],
                         here + "/row/path",
                     )
-                    for key in ["word_form", "tags", "pronunciation"]:
+                    equal(False, "pronunciation" in projected_row, here + "/row/pronunciation")
+                    for key in ["word_form", "tags"]:
                         equal(row.get(key), projected_row.get(key), here + "/row/" + key)
         etymology = source.get("body", {}).get("etymology") or []
         equal(len(etymology), len(output["etymology"]), coordinate + "/etymology")

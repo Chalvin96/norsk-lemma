@@ -69,6 +69,6 @@ def _missing(article: dict) -> list[tuple[str, str]]:
             missing.append(("headword English", name))
         if not (lemma.get("audio") or {}).get("lemma"):
             missing.append(("audio", name))
-        if not lemma.get("pronunciation"):
+        if not any(pron.get("ipa") for pron in lemma.get("pronunciation", [])):
             missing.append(("IPA", name))
     return missing

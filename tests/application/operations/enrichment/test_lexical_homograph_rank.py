@@ -22,7 +22,6 @@ def lexicon(tmp_path):
     indexes = (pronunciation.primary_index, pronunciation.fallback_index)
     for index in indexes:
         index.clear()
-    pronunciation.fallback_ranks.clear()
     pronunciation.load_leksika(path)
     yield
     for index in indexes:

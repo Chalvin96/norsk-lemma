@@ -308,21 +308,8 @@ def _is_unaudioable(text: str) -> bool:
     )
 
 
-def _best_pronunciation_for_lemma(lemma: dict[str, Any], text: str) -> dict[str, Any]:
-    pron = lemma.get("pronunciation") or []
-    if pron and isinstance(pron[0], dict):
-        return pron[0]
-    for form in lemma.get("word_forms", []):
-        if not isinstance(form, dict) or form.get("word_form") != text:
-            continue
-        pron = form.get("pronunciation") or []
-        if pron and isinstance(pron[0], dict):
-            return pron[0]
-    return {}
-
-
 def _get_audio_job(jobs_by_key, lemma, text, provider, voice, language_code):
-    pron = _best_pronunciation_for_lemma(lemma, text)
+    pron = (lemma.get("pronunciation") or [{}])[0]
     tone_status = pron.get("tone_status") if pron else None
     tone = pron.get("tone") if pron else None
     key = (text, tone_status, tone)

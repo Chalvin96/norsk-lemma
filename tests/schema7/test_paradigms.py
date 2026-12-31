@@ -4,7 +4,7 @@ from norsk_lexicon.application.operations.export.build import project_paradigms
 from tests.source_fixtures import admit_all
 
 
-def test_every_source_analysis_and_null_row_retains_its_coordinate_and_ipa():
+def test_every_source_analysis_and_null_row_retains_its_coordinate():
     pronunciation = [{"ipa": "ɑ", "source": "nb_uttale", "sampa": None, "tone": 0}]
     lemma = {
         "paradigm_info": [
@@ -37,13 +37,11 @@ def test_every_source_analysis_and_null_row_retains_its_coordinate_and_ipa():
         "word_form": None,
         "tags": [],
     }
-    assert result[0]["rows"][0]["pronunciation"] == pronunciation
+    assert "pronunciation" not in result[0]["rows"][0]
     assert result[0]["standardisation"] == "NON_STANDARD"
     assert result[1]["standardisation"] == "REGISTERED"
     assert result[0]["rows"][0]["tags"] != result[1]["rows"][0]["tags"]
     assert "from" not in result[1] and result[0]["from"] is None
-    assert lemma == before
-    result[0]["rows"][0]["pronunciation"][0]["ipa"] = "changed"
     assert lemma == before
 
 

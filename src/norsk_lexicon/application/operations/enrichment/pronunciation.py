@@ -1,14 +1,14 @@
 """Enrich articles with IPA pronunciation and pitch accent."""
 
-import bisect
 import csv
 import dataclasses
 import re
 import sys
 import threading
 from collections import Counter
-from concurrent.futures import ProcessPoolExecutor, as_completed
-from concurrent.futures.process import BrokenProcessPool
+from concurrent.futures import ProcessPoolExecutor
+from functools import cache
+from itertools import batched, repeat
 from pathlib import Path
 
 import nb_g2p
@@ -111,7 +111,7 @@ def tone_label(tone: int | None) -> str | None:
 
 def tone_status(source: str | None, tone: int | None) -> str:
     if tone in (1, 2):
-        return "known"
+        return "estimated" if source == "nb_g2p" else "known"
     if source in {"nb_uttale", "nb_uttale_newwords"}:
         return "none"
     return "unknown"
@@ -167,15 +167,16 @@ K_POS_MAP = {
 @dataclasses.dataclass(frozen=True)
 class PronEntry:
     sampa: str | None
-    ipa: str
+    ipa: str | None
     tone: int | None
     source: str
     prosody_trusted: bool | None = None
     needs_review: bool | None = None
+    status: str | None = None
 
     def to_dict(self) -> dict:
         d = {"sampa": self.sampa, "ipa": self.ipa, "tone": self.tone, "source": self.source}
-        d["tone_status"] = tone_status(self.source, self.tone)
+        d["tone_status"] = self.status or tone_status(self.source, self.tone)
         label = tone_label(self.tone)
         if label is not None:
             d["tone_label"] = label
@@ -186,96 +187,151 @@ class PronEntry:
         return d
 
 
-# ---------------------------------------------------------------------------
-# Global indexes (populated at startup, read-only during processing)
-# ---------------------------------------------------------------------------
+@dataclasses.dataclass(frozen=True)
+class LexicalRow:
+    entry: PronEntry
+    pos: str
+    features: tuple[frozenset[str], ...]
+    wordform_ids: frozenset[str] = frozenset()
+    links: frozenset[tuple[str, str, str]] = frozenset()
+    spelling: str = ""
+    order: int = 0
 
-primary_index: dict[tuple[str, str], list[PronEntry]] = {}
-fallback_index: dict[str, list[PronEntry]] = {}
-newwords_index: dict[tuple[str, str], list[PronEntry]] = {}
-newwords_fallback_index: dict[str, list[PronEntry]] = {}
-# Rank of each fallback_index row, parallel to its list, so the POS-less pick is deterministic.
-fallback_ranks: dict[str, list[int]] = {}
+
+primary_index: dict[tuple[str, str], list[LexicalRow]] = {}
+fallback_index: dict[str, list[LexicalRow]] = {}
+newwords_index: dict[tuple[str, str], list[LexicalRow]] = {}
+newwords_fallback_index: dict[str, list[LexicalRow]] = {}
+
 K_CLOSED_CLASS = frozenset(
     {"DT", "PN", "PP", "KN", "SBU", "AB", "RG", "RO", "IN", "IE", "RL", "NM"}
 )
-K_RANK_CLOSED, K_RANK_OPEN, K_RANK_NAME = 0, 1, 2
-# Phonetisaurus (used by nb-g2p) is not thread-safe; single lock for all G2P calls.
+K_GENDER = {"Masc": "MAS", "Fem": "FEM", "Neuter": "NEU"}
+
 _g2p_lock = threading.Lock()
 
 
 def pos_rank(pos: str) -> int:
-    """Closed-class words first, open-class next, proper names (PM) last."""
     if pos.startswith("PM"):
-        return K_RANK_NAME
-    return K_RANK_CLOSED if pos in K_CLOSED_CLASS else K_RANK_OPEN
+        return 2
+    return 0 if pos in K_CLOSED_CLASS else 1
 
 
-def load_leksika(path: Path) -> None:
-    with open(path, encoding="utf-8", newline="") as f:
-        reader = csv.reader(f)
-        next(reader)  # skip header
-        for row in reader:
-            if len(row) < 8:
+def load_nst(path: Path) -> dict[str, frozenset[tuple[str, str, str]]]:
+    links: dict[str, frozenset[tuple[str, str, str]]] = {}
+    with path.open(encoding="utf-8") as source:
+        for line in source:
+            fields = line.rstrip("\r\n").split(";")
+            if len(fields) < 51:
                 continue
-            wordform, pos = row[0], row[1]
-            nofabet, ipa_raw, sampa = row[5], row[6], row[7]
-            if not wordform or not ipa_raw:
+            lemma_pairs = fields[32].split("|")
+            wordform_links = frozenset(
+                {
+                    (lemma.lower(), identity, paradigm)
+                    for lemma, identity in zip(lemma_pairs[::2], lemma_pairs[1::2], strict=False)
+                    for paradigm in fields[33].split("|")
+                    if lemma and identity.isdecimal()
+                }
+            )
+            if not wordform_links and fields[5] == "LEX":
+                wordform_links = frozenset(
+                    (fields[0].lower(), identity, "")
+                    for identity in fields[28].split("|")
+                    if identity.isdecimal()
+                )
+            for identity in fields[50].split("|"):
+                if identity and wordform_links:
+                    existing = links.get(identity)
+                    links[identity] = (
+                        wordform_links if existing is None else existing | wordform_links
+                    )
+    return links
+
+
+def load_leksika(path: Path, nst: dict | None = None) -> None:
+    nst = nst or {}
+    with path.open(encoding="utf-8", newline="") as source:
+        reader = csv.reader(source)
+        next(reader)
+        for order, row in enumerate(reader):
+            if len(row) < 8 or not row[0] or not row[6]:
                 continue
-            tone = extract_tone(nofabet)
-            ipa = normalize_leksika_ipa(ipa_raw)
-            entry = PronEntry(sampa=sampa or None, ipa=ipa, tone=tone, source="nb_uttale")
-            key = (wordform.lower(), pos)
-            primary_index.setdefault(key, []).append(entry)
-            _add_fallback(wordform.lower(), pos, entry)
+            wordform, pos = row[:2]
+            nofabet, ipa, sampa = row[5:8]
+            identities = frozenset(filter(None, row[3].split("|")))
+            features = _parse_features(row[2])
+            if len(identities) == 1:
+                links = nst.get(row[3], frozenset())
+            else:
+                links = frozenset(link for identity in identities for link in nst.get(identity, ()))
+            if row[3].startswith("NB") and not links and not _is_nst_canonical(pos, features):
+                links = frozenset(
+                    link
+                    for addition in newwords_index.get((wordform.lower(), pos), [])
+                    if addition.features == features
+                    for link in addition.links
+                )
+            entry = PronEntry(
+                sampa or None, normalize_leksika_ipa(ipa), extract_tone(nofabet), "nb_uttale"
+            )
+            lexical = LexicalRow(entry, pos, features, identities, links, wordform, order)
+            primary_index.setdefault((wordform.lower(), pos), []).append(lexical)
+            fallback_index.setdefault(wordform.lower(), []).append(lexical)
 
 
 def load_newwords(path: Path) -> None:
     nb_convert = _load_nb_convert(path)
-    with open(path, encoding="utf-8", newline="") as f:
-        reader = csv.reader(f)
-        next(reader)  # skip header
-        for row in reader:
-            if len(row) < 3:
+    with path.open(encoding="utf-8", newline="") as source:
+        reader = csv.reader(source)
+        next(reader)
+        for order, row in enumerate(reader):
+            if len(row) < 3 or not row[0] or not row[1]:
                 continue
-            token, transcription, pos = row[0], row[1], row[2]
-            if not token or not transcription:
-                continue
-            try:
-                tone = extract_tone(transcription)
-                if nb_convert is not None:
-                    ipa = normalize_leksika_ipa(nb_convert(transcription, to="ipa"))
-                else:
-                    ipa = nofabet_to_ipa(transcription)
-            except Exception:
-                continue
-            entry = PronEntry(sampa=None, ipa=ipa, tone=tone, source="nb_uttale_newwords")
-            key = (token.lower(), pos)
-            newwords_index.setdefault(key, []).append(entry)
-            newwords_fallback_index.setdefault(token.lower(), []).append(entry)
+            token, transcription, pos = row[:3]
+            if nb_convert is not None:
+                ipa = normalize_leksika_ipa(nb_convert(transcription, to="ipa"))
+            else:
+                ipa = nofabet_to_ipa(transcription)
+            features = _parse_features(row[3]) if len(row) > 3 else ()
+            links = (
+                frozenset({(row[9].lower(), "", "")}) if len(row) > 9 and row[9] else frozenset()
+            )
+            entry = PronEntry(None, ipa, extract_tone(transcription), "nb_uttale_newwords")
+            lexical = LexicalRow(entry, pos, features, links=links, spelling=token, order=order)
+            newwords_index.setdefault((token.lower(), pos), []).append(lexical)
+            newwords_fallback_index.setdefault(token.lower(), []).append(lexical)
 
 
-# ---------------------------------------------------------------------------
-# Resolve
-# ---------------------------------------------------------------------------
+def resolve_source_word(lemma: dict, *, wordform: str | None = None) -> list[PronEntry]:
+    wordform = wordform or lemma["lemma"]
+    spelling = wordform.lower()
+    pos = K_POS_MAP.get(get_lemma_pos(lemma) or "")
+    if pos is not None:
+        same_pos = primary_index.get((spelling, pos)) or newwords_index.get((spelling, pos))
+        if same_pos:
+            return _resolve_same_pos(same_pos, lemma, spelling, pos)
+    rows = fallback_index.get(spelling) or newwords_fallback_index.get(spelling)
+    if not rows:
+        return []
+    ipa_rows = [row for row in rows if row.spelling == wordform] or rows
+    return _resolve_agreement(rows, estimated=True, ipa_rows=ipa_rows)
 
 
 def resolve_lexical(wordform: str, nst_pos: str | None) -> PronEntry | None:
-    wf_lower = wordform.lower()
-
-    # a. NB Uttale leksika — manually curated, most accurate.
-    entry = _lookup(wf_lower, nst_pos)
-    if entry:
-        return entry
-
-    # b. NB Uttale newwords — lexical data, prefer over model inference.
-    key = (wf_lower, nst_pos)
-    if key in newwords_index:
-        return newwords_index[key][0]
-    if wf_lower in newwords_fallback_index:
-        return newwords_fallback_index[wf_lower][0]
-
-    return None
+    """Return NB Uttale's first variant for a token without source-word context."""
+    spelling = wordform.lower()
+    rows = None
+    if nst_pos is not None:
+        rows = primary_index.get((spelling, nst_pos)) or newwords_index.get((spelling, nst_pos))
+    estimated = not rows
+    if not rows:
+        rows = fallback_index.get(spelling) or newwords_fallback_index.get(spelling)
+        if not rows:
+            return None
+        rank = min(pos_rank(row.pos) for row in rows)
+        rows = [row for row in rows if pos_rank(row.pos) == rank]
+    entries = _resolve_agreement(rows, estimated=estimated)
+    return entries[0] if entries[0].ipa else None
 
 
 def resolve(wordform: str, nst_pos: str | None) -> PronEntry | None:
@@ -340,53 +396,8 @@ def get_lemma_pos(lemma: dict) -> str | None:
     return None
 
 
-def get_base_form_pronunciation(lemma: dict) -> list:
-    pos_tag = get_lemma_pos(lemma)
-    for pi in lemma.get("paradigm_info", []):
-        for inf in pi.get("inflection", []):
-            tags = set(inf.get("tags", []))
-            pron = inf.get("pronunciation", [])
-            if not pron:
-                continue
-            if pos_tag == "NOUN" and "Sing" in tags and "Ind" in tags:
-                return pron
-            if pos_tag == "VERB" and tags == {"Inf"}:
-                return pron
-            if pos_tag == "ADJ" and {"Pos", "Sing", "Ind", "Masc/Fem"} <= tags:
-                return pron
-    # fallback: first inflection with pronunciation
-    for pi in lemma.get("paradigm_info", []):
-        for inf in pi.get("inflection", []):
-            pron = inf.get("pronunciation", [])
-            if pron:
-                return pron
-    return []
-
-
-def all_non_null_enriched(data: dict) -> bool:
-    for lemma in data.get("lemmas", []):
-        for pi in lemma.get("paradigm_info", []):
-            for inf in pi.get("inflection", []):
-                if inf.get("word_form") is not None and not inf.get("pronunciation"):
-                    return False
-    return True
-
-
-def add_missing_tone_metadata(data: dict) -> bool:
-    changed = False
-    for lemma in data.get("lemmas", []):
-        for pron in lemma.get("pronunciation") or []:
-            changed = _add_tone_metadata(pron) or changed
-        for pi in lemma.get("paradigm_info", []):
-            for inf in pi.get("inflection", []):
-                for pron in inf.get("pronunciation") or []:
-                    changed = _add_tone_metadata(pron) or changed
-    return changed
-
-
-# ---------------------------------------------------------------------------
-# Per-article processing
-# ---------------------------------------------------------------------------
+def get_lemma_pronunciation(lemma: dict) -> list[dict]:
+    return lemma.get("pronunciation") or []
 
 
 def enrich_article(article_path: Path, force: bool) -> Counter:
@@ -402,59 +413,32 @@ def enrich_article_rows(article_path: Path, force: bool) -> tuple[Counter, tuple
 
     The cached article file is never modified; pronunciation goes to the overlay.
     """
-    try:
-        data = read_source_article(
-            article_path, load_overlay(article_path.parent, revalidate=False)
-        )
-    except Exception:
-        return Counter(), None
-    if not isinstance(data, dict) or type(data.get("article_id")) is not int:
-        return Counter(), None
-    schema_changed = add_missing_tone_metadata(data)
-    if not force and all_non_null_enriched(data):
-        if schema_changed:
-            return Counter(), _overlay_rows(data)
-        return Counter(), None
+    counts, rows = enrich_article_batch((article_path,), force)
+    return counts, (next(iter(rows)), next(iter(rows.values())))
+
+
+def enrich_article_batch(paths: tuple[Path, ...], force: bool) -> tuple[Counter, dict[int, list]]:
     counts: Counter = Counter()
-    pending_g2p: list[tuple[dict, str]] = []
-
-    for lemma in data.get("lemmas", []):
-        pos_tag = get_lemma_pos(lemma)
-        nst_pos = K_POS_MAP.get(pos_tag) if pos_tag else None
-
-        for pi in lemma.get("paradigm_info", []):
-            for inf in pi.get("inflection", []):
-                wf = inf.get("word_form")
-                if wf is None:
-                    continue
-                if not force and inf.get("pronunciation"):
-                    continue
-                entry = resolve_lexical(wf, nst_pos)
-                if entry is None and can_g2p_wordform(wf):
-                    pending_g2p.append((inf, wf))
-                    continue
-                inf["pronunciation"] = [entry.to_dict()] if entry else []
-                counts[entry.source if entry else "null"] += 1
-
-    g2p_by_wordform = g2p_entries([wf for _, wf in pending_g2p])
-    for inf, wf in pending_g2p:
-        entry = g2p_by_wordform.get(wf)
-        inf["pronunciation"] = [entry.to_dict()] if entry else []
-        counts[entry.source if entry else "null"] += 1
-
-    for lemma in data.get("lemmas", []):
-        lemma["pronunciation"] = get_base_form_pronunciation(lemma)
-
-    return counts, _overlay_rows(data)
-
-
-def _overlay_rows(data: dict) -> tuple:
-    return data["article_id"], collect_rows(data["article_id"], data)
-
-
-# ---------------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------------
+    pending_g2p: list[tuple[dict, dict, list[PronEntry]]] = []
+    articles = []
+    for path in paths:
+        data = read_source_article(
+            path, {} if force else load_overlay(path.parent, revalidate=False)
+        )
+        if not isinstance(data, dict) or type(data.get("article_id")) is not int:
+            raise ValueError(f"invalid article: {path}")
+        articles.append(data)
+        _enrich_source_words(data, force, pending_g2p, counts)
+    g2p_by_wordform = g2p_entries([lemma["lemma"] for _, lemma, _ in pending_g2p])
+    for data, lemma, entries in pending_g2p:
+        word = lemma["lemma"]
+        entry = g2p_by_wordform.get(word)
+        if entry is not None:
+            entries = [
+                dataclasses.replace(entry, tone=None, status="ambiguous") if entries else entry
+            ]
+        _store_pronunciation(data, lemma, entries, counts)
+    return counts, dict(_overlay_rows(data) for data in articles)
 
 
 def resolve_pronunciation_path(path: Path, *, kind: str) -> Path:
@@ -479,6 +463,7 @@ def run(
     try:
         leksika_path = resolve_pronunciation_path(leksika_path, kind="leksika")
         newwords_path = resolve_pronunciation_path(newwords_path, kind="newwords")
+        resolve_pronunciation_path(newwords_path.with_name("nor030224NST_utf8.pron"), kind="NST")
     except FileNotFoundError as exc:
         sys.exit(f"{exc}\nSee docs/pipeline.md#install for download instructions.")
 
@@ -486,12 +471,8 @@ def run(
     if limit:
         articles = articles[:limit]
 
-    total_counts: Counter = Counter()
-    done = 0
-
-    total_counts, done = _enrich_articles(
-        articles, workers, force, leksika_path, newwords_path, total_counts, done
-    )
+    total_counts = _enrich_articles(articles, workers, force, leksika_path, newwords_path)
+    done = len(articles)
     print(f"\r  {done}/{len(articles)} articles — done")
 
     total = sum(total_counts.values())
@@ -506,71 +487,46 @@ def run(
 def load_worker_lexica(leksika_path: Path, newwords_path: Path) -> None:
     for index in (primary_index, fallback_index, newwords_index, newwords_fallback_index):
         index.clear()
-    fallback_ranks.clear()
-    load_leksika(leksika_path)
     load_newwords(newwords_path)
+    load_leksika(leksika_path, load_nst(newwords_path.with_name("nor030224NST_utf8.pron")))
 
 
 K_OVERLAY_BATCH = 10_000
 
 
-def _enrich_articles(articles, workers, force, leksika_path, newwords_path, total_counts, done):
-    pending: dict[int, list] = {}
+def _enrich_articles(articles, workers, force, leksika_path, newwords_path):
+    if not articles:
+        return Counter()
+    batch_size = min(1000, (len(articles) + workers - 1) // workers)
+    batches = list(batched(articles, batch_size))
+    if workers == 1:
+        load_worker_lexica(leksika_path, newwords_path)
+        results = (enrich_article_batch(batch, force) for batch in batches)
+        return _write_batches(articles, results)
+    model_path = g2p_utils.download_g2p_model()
+    if not model_path.is_file() or model_path.stat().st_size == 0:
+        raise RuntimeError(f"G2P model could not be prepared: {model_path}")
+    with ProcessPoolExecutor(
+        max_workers=min(workers, len(batches)),
+        initializer=load_worker_lexica,
+        initargs=(leksika_path, newwords_path),
+    ) as pool:
+        return _write_batches(articles, pool.map(enrich_article_batch, batches, repeat(force)))
 
-    def record(counts, rows, articles_dir):
-        nonlocal total_counts, done
-        total_counts += counts
-        if rows is not None:
-            pending[rows[0]] = rows[1]
-        done += 1
+
+def _write_batches(articles, results) -> Counter:
+    total: Counter = Counter()
+    pending = {}
+    done = 0
+    for counts, rows in results:
+        pending.update(rows)
+        total += counts
+        done += len(rows)
         if len(pending) >= K_OVERLAY_BATCH or done == len(articles):
-            if pending:
-                write_overlay(articles_dir, dict(pending))
-                pending.clear()
-        if done % 1000 == 0 or done == len(articles):
-            print(f"\r  {done}/{len(articles)} articles", end="", flush=True)
-
-    try:
-        if workers == 1:
-            load_worker_lexica(leksika_path, newwords_path)
-            for path in articles:
-                try:
-                    counts, rows = enrich_article_rows(path, force)
-                except Exception as exc:
-                    print(f"\nERROR {path.name}: {exc}", file=sys.stderr)
-                    counts, rows = Counter(), None
-                record(counts, rows, path.parent)
-        elif articles:
-            model_path = g2p_utils.download_g2p_model()
-            if not model_path.is_file() or model_path.stat().st_size == 0:
-                raise RuntimeError(f"G2P model could not be prepared: {model_path}")
-            with ProcessPoolExecutor(
-                max_workers=min(workers, len(articles)),
-                initializer=load_worker_lexica,
-                initargs=(leksika_path, newwords_path),
-            ) as pool:
-                futures = {pool.submit(enrich_article_rows, p, force): p for p in articles}
-                for fut in as_completed(futures):
-                    try:
-                        counts, rows = fut.result()
-                    except BrokenProcessPool:
-                        raise
-                    except Exception as exc:
-                        print(f"\nERROR {futures[fut].name}: {exc}", file=sys.stderr)
-                        counts, rows = Counter(), None
-                    record(counts, rows, futures[fut].parent)
-    finally:
-        if pending and articles:
-            write_overlay(articles[0].parent, dict(pending))
-
-    return total_counts, done
-
-
-def _add_fallback(word: str, pos: str, entry: PronEntry) -> None:
-    ranks = fallback_ranks.setdefault(word, [])
-    at = bisect.bisect_right(ranks, pos_rank(pos))
-    ranks.insert(at, pos_rank(pos))
-    fallback_index.setdefault(word, []).insert(at, entry)
+            write_overlay(articles[0].parent, pending)
+            pending.clear()
+        print(f"\r  {done}/{len(articles)} articles", end="", flush=True)
+    return total
 
 
 def _load_nb_convert(newwords_path: Path):
@@ -588,20 +544,13 @@ def _load_nb_convert(newwords_path: Path):
     return getattr(mod, "convert_nofabet", None)
 
 
-def _lookup(wf_lower: str, nst_pos: str | None) -> PronEntry | None:
-    key = (wf_lower, nst_pos)
-    if key in primary_index:
-        return primary_index[key][0]
-    if wf_lower in fallback_index:
-        return fallback_index[wf_lower][0]
-    return None
-
-
 def _add_tone_metadata(pron: dict) -> bool:
     if not isinstance(pron, dict):
         return False
     changed = False
-    if not pron.get("tone_status"):
+    if not pron.get("tone_status") or (
+        pron.get("source") == "nb_g2p" and pron.get("tone_status") == "known"
+    ):
         pron["tone_status"] = tone_status(pron.get("source"), pron.get("tone"))
         changed = True
     if not pron.get("tone_label"):
@@ -610,3 +559,210 @@ def _add_tone_metadata(pron: dict) -> bool:
             pron["tone_label"] = label
             changed = True
     return changed
+
+
+@cache
+def _parse_features(value: str) -> tuple[frozenset[str], ...]:
+    return tuple(frozenset(filter(None, field.split("-"))) for field in value.split("|"))
+
+
+def _is_nst_canonical(pos: str, features: tuple[frozenset[str], ...]) -> bool:
+    tags = set().union(*features)
+    return (pos == "NN" and {"SIN", "IND"} <= tags) or (pos == "VB" and "INF" in tags)
+
+
+def _matches_features(row: LexicalRow, paradigm: list[str], inflection: list[str]) -> bool:
+    if not any(row.features):
+        return True
+    features = set().union(*row.features)
+    wanted = {
+        "Sing": "SIN",
+        "Plur": "PLU",
+        "Ind": "IND",
+        "Def": "DEF",
+        "Pos": "POS",
+        "Cmp": "KOM",
+        "Sup": "SUV",
+        "Inf": "INF",
+        "Pres": "PRS",
+        "Past": "PRT",
+        "Imp": "IMP",
+        "<PresPart>": "PS",
+    }
+    constraints = (
+        {"SIN", "PLU"},
+        {"IND", "DEF"},
+        {"POS", "KOM", "SUV"},
+        {"INF", "PRS", "PRT", "IMP", "PF", "SUP", "PS"},
+    )
+    requested = {wanted[tag] for tag in inflection if tag in wanted}
+    if any(
+        features & group and requested & group and not features & requested & group
+        for group in constraints
+    ):
+        return False
+    if "<PerfPart>" in inflection and features & constraints[-1] and not features & {"PF", "SUP"}:
+        return False
+    if row.pos == "VB" and ("PAS" in features or "AKT" in features):
+        if ("PAS" in features) != bool({"Pass", "<SPass>"}.intersection(inflection)):
+            return False
+    gender = {K_GENDER[tag] for tag in paradigm if tag in K_GENDER}
+    return not (gender and features.intersection(K_GENDER.values()) and not features & gender)
+
+
+def _matches_lemma_form(row: LexicalRow, lemma: dict, spelling: str) -> bool:
+    paradigms = lemma.get("paradigm_info") or []
+    forms = [
+        (paradigm.get("tags", []), form.get("tags", []))
+        for paradigm in paradigms
+        for form in paradigm.get("inflection", [])
+        if (form.get("word_form") or "").lower() == spelling
+    ]
+    if spelling == lemma["lemma"].lower() and forms:
+        canonical = [pair for pair in forms if _is_base_form(*pair)]
+        forms = canonical or forms
+    return not forms or any(_matches_features(row, *pair) for pair in forms)
+
+
+def _is_base_form(paradigm: list[str], inflection: list[str]) -> bool:
+    tags = set(inflection)
+    return (
+        not tags
+        or ("NOUN" in paradigm and {"Sing", "Ind"} <= tags)
+        or ("VERB" in paradigm and tags == {"Inf"})
+        or ("ADJ" in paradigm and {"Pos", "Sing", "Ind", "Masc/Fem"} <= tags)
+    )
+
+
+def _resolve_same_pos(
+    rows: list[LexicalRow], lemma: dict, spelling: str, pos: str
+) -> list[PronEntry]:
+    word = lemma["lemma"].lower()
+    linked = [row for row in rows if any(link[0] == word for link in row.links)]
+    matches = [row for row in linked if _matches_lemma_form(row, lemma, spelling)]
+    if len({row.entry.tone for row in matches}) > 1:
+        best = _supported_paradigms(lemma, pos)
+        supported = [row for row in matches if row.links & best]
+        matches = supported or matches
+    if matches and (len({row.entry.tone for row in matches}) == 1 or _has_linked_variants(matches)):
+        entries = _collect_pronunciations(matches)
+        if len({entry.ipa for entry in entries}) > 1:
+            return [dataclasses.replace(entry, needs_review=True) for entry in entries]
+        return entries
+    if matches:
+        return _resolve_agreement(matches)
+    if not linked and all(row.links for row in rows) and not _is_verbal_noun(rows, spelling, pos):
+        return _ambiguous(rows, allow_ipa_variants=False)
+    return _resolve_agreement(rows)
+
+
+def _is_verbal_noun(rows: list[LexicalRow], spelling: str, pos: str) -> bool:
+    """NST files nouns such as `demring` under their verb, `demre`, not under themselves."""
+    return (
+        pos == "NN"
+        and spelling.endswith("ing")
+        and all((link[0], "VB") in primary_index for row in rows for link in row.links)
+    )
+
+
+def _supported_paradigms(lemma: dict, pos: str) -> set[tuple[str, str, str]]:
+    word = lemma["lemma"].lower()
+    support: Counter[tuple[str, str, str]] = Counter()
+    for paradigm in lemma.get("paradigm_info", []):
+        for form in paradigm.get("inflection", []):
+            spelling = (form.get("word_form") or "").lower()
+            rows = primary_index.get((spelling, pos), [])
+            support.update(
+                {
+                    link
+                    for row in rows
+                    if _matches_features(row, paradigm.get("tags", []), form.get("tags", []))
+                    for link in row.links
+                    if link[0] == word
+                }
+            )
+    highest = max(support.values(), default=0)
+    return {link for link, count in support.items() if count == highest}
+
+
+def _has_linked_variants(rows: list[LexicalRow]) -> bool:
+    return any(
+        one.entry.tone == 1 and two.entry.tone == 2 and one.wordform_ids & two.wordform_ids
+        for one in rows
+        for two in rows
+    )
+
+
+def _display_order(row: LexicalRow) -> tuple[int, int]:
+    """Function words first, then NB Uttale's own order; consumers show the first variant."""
+    return pos_rank(row.pos), row.order
+
+
+def _collect_pronunciations(rows: list[LexicalRow]) -> list[PronEntry]:
+    entries: dict[tuple[int | None, str | None], PronEntry] = {}
+    for row in sorted(rows, key=_display_order):
+        entries.setdefault((row.entry.tone, row.entry.ipa), row.entry)
+    return list(entries.values())
+
+
+def _resolve_agreement(
+    rows: list[LexicalRow], *, estimated: bool = False, ipa_rows: list[LexicalRow] | None = None
+) -> list[PronEntry]:
+    entries = _collect_pronunciations(rows)
+    tones = {entry.tone for entry in entries}
+    if len(tones) != 1:
+        return _ambiguous(ipa_rows or rows)
+    if estimated:
+        return [
+            dataclasses.replace(
+                entry,
+                status="estimated" if entry.tone else "unknown",
+                prosody_trusted=False,
+                needs_review=True,
+            )
+            for entry in (_collect_pronunciations(ipa_rows) if ipa_rows is not None else entries)
+        ]
+    if len(entries) > 1:
+        return [dataclasses.replace(entry, needs_review=True) for entry in entries]
+    return entries
+
+
+def _ambiguous(rows: list[LexicalRow], *, allow_ipa_variants: bool = True) -> list[PronEntry]:
+    ordered = sorted(rows, key=_display_order)
+    ipas = list(dict.fromkeys(row.entry.ipa for row in ordered if row.entry.ipa))
+    candidates: list[str | None] = [*ipas] if allow_ipa_variants or len(ipas) == 1 else []
+    return [
+        PronEntry(None, ipa, None, rows[0].entry.source, False, True, "ambiguous")
+        for ipa in candidates or [None]
+    ]
+
+
+def _enrich_source_words(
+    data: dict, force: bool, pending_g2p: list[tuple[dict, dict, list[PronEntry]]], counts: Counter
+) -> None:
+    for lemma in data.get("lemmas", []):
+        existing = get_lemma_pronunciation(lemma)
+        if not force and existing:
+            for entry in existing:
+                _add_tone_metadata(entry)
+            continue
+        word = lemma["lemma"]
+        entries = resolve_source_word(lemma)
+        if not any(entry.ipa for entry in entries) and can_g2p_wordform(word):
+            pending_g2p.append((data, lemma, entries))
+            continue
+        _store_pronunciation(data, lemma, entries, counts)
+
+
+def _store_pronunciation(
+    data: dict, lemma: dict, entries: list[PronEntry], counts: Counter
+) -> None:
+    from norsk_lexicon.application.operations.enrichment.tonelag_check import apply_review
+
+    entries = apply_review(data, lemma["lemma"], entries)
+    lemma["pronunciation"] = [entry.to_dict() for entry in entries]
+    counts[entries[0].source if entries else "null"] += 1
+
+
+def _overlay_rows(data: dict) -> tuple:
+    return data["article_id"], collect_rows(data["article_id"], data)

@@ -13,6 +13,7 @@ from norsk_lexicon.domain.english.occurrences import collect_editorial_occurrenc
 from norsk_lexicon.domain.english.status import translation_status
 from norsk_lexicon.domain.english.store import EnglishStore, import_editorial
 from norsk_lexicon.domain.english.view import build_article_view
+from norsk_lexicon.domain.source.pronunciation_overlay import get_editorial_pronunciation
 from norsk_lexicon.domain.source.segments import project_inline
 from norsk_lexicon.formats.json import check_schema
 from norsk_lexicon.resources import load_resource_json
@@ -93,7 +94,6 @@ def _build_payload(entry, store):
                         "path": f"word_forms/{index}",
                         "word_form": form["word_form"],
                         "tags": form["tags_json"],
-                        "pronunciation": form.get("pronunciation", []),
                     }
                     for index, form in enumerate(entry["word_forms"])
                 ],
@@ -119,11 +119,12 @@ def _build_payload(entry, store):
 
 
 def _lemma_pronunciation(entry):
-    """The pronunciation of the word form that is the lemma itself."""
-    for form in entry["word_forms"]:
-        if form["word_form"] == entry["lemma"]:
-            return form.get("pronunciation", [])
-    return []
+    return [
+        {**pron, "tone_status": "estimated"}
+        if pron.get("source") == "nb_g2p" and pron.get("tone") in (1, 2)
+        else pron
+        for pron in get_editorial_pronunciation(entry)
+    ]
 
 
 def _editorial_meaning(row, index, view):

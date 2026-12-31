@@ -55,6 +55,7 @@ def pronunciation_lexica(tmp_path, g2p_model):
         writer = csv.writer(handle)
         writer.writerow(range(3))
         writer.writerow(["nyord", "N YY1 OAH0 RD", "NN"])
+    (tmp_path / "nor030224NST_utf8.pron").touch()
     return leksika, newwords
 
 

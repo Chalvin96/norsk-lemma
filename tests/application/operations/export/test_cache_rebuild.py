@@ -36,7 +36,7 @@ def test_export_does_not_reuse_previous_audio_or_frequency(tmp_path):
     assert "frequency_rank" not in lemma
 
 
-def test_export_attaches_manifest_audio_only_for_current_key(tmp_path, caplog):
+def test_export_attaches_manifest_audio_only_for_matching_lemma(tmp_path, caplog):
     from norsk_lexicon.application.operations.export.run import run_export
     from tests.application.operations.export.rebuild_utils import write_source_article
 
@@ -104,7 +104,8 @@ def test_export_attaches_manifest_audio_only_for_current_key(tmp_path, caplog):
     write_source_article(articles, raw)
     run_export(args)
     result = json.loads((args.lemma_dir / "1.json").read_text())["lemmas"][0]
-    assert "audio" not in result
+    assert result["audio"]["lemma"][0]["file"] == "clip.mp3"
+    assert result["audio"]["lemma"][0]["tone_verified"] is False
     manifest = audio / "manifest-google-nb-NO-Chirp3-HD-Aoede"
     import shutil
 

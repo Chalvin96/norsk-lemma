@@ -1587,6 +1587,10 @@
           "description": "Retained producer pronunciation source; qualify playback.",
           "type": "string"
         },
+        "tone_verified": {
+          "description": "Whether the recording was verified against the word's lexical tone.",
+          "type": "boolean"
+        },
         "tone_status": {
           "description": "Retained producer tone status; qualify playback.",
           "type": "string"

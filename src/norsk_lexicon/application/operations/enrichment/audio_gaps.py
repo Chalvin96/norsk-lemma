@@ -31,6 +31,7 @@ from norsk_lexicon.application.operations.enrichment.generate_audio import (
 )
 from norsk_lexicon.clients.tts.google_tts import synthesize_google_mp3
 from norsk_lexicon.domain.source.audio import AudioJob
+from norsk_lexicon.domain.source.pronunciation_overlay import get_editorial_pronunciation
 
 K_MAX_ESTIMATED_COST = 15.0
 K_PRICE_PER_MILLION_CHARS = 30.0
@@ -87,20 +88,19 @@ def plan_gaps(
                 continue
             pron = (lemma.get("pronunciation") or [{}])[0]
             identity = lemma.get("id")
-            key = (text, pron.get("tone_status"), pron.get("tone"))
             association = (
-                (*key, "lemma", identity)
+                (text, "lemma", identity)
                 if type(identity) is int
-                else (*key, "article", article_id)
+                else (text, "article", article_id)
             )
             if association in held:
                 continue
             job = _job_for(plan, text, pron, existing)
-            if (*key, "article", article_id) not in held and article_id not in job.article_ids:
+            if (text, "article", article_id) not in held and article_id not in job.article_ids:
                 job.article_ids.append(article_id)
             if (
                 type(identity) is int
-                and (*key, "lemma", identity) not in held
+                and (text, "lemma", identity) not in held
                 and identity not in job.source_lemma_ids
             ):
                 job.source_lemma_ids.append(identity)
@@ -111,10 +111,7 @@ def plan_gaps(
         if text is None:
             outcomes["unspeakable"] += 1
             continue
-        base: dict[str, Any] = next(
-            (f for f in entry["word_forms"] if f["word_form"] == entry["lemma"]), {}
-        )
-        job = _job_for(plan, text, (base.get("pronunciation") or [{}])[0], existing)
+        job = _job_for(plan, text, (get_editorial_pronunciation(entry) or [{}])[0], existing)
         plan.lemma_jobs[("editorial", path.name, 0)] = job.key
     return plan, outcomes
 
@@ -146,19 +143,24 @@ def run(
         job.filename: {"content_sha256": job.content_sha256} for job in existing_jobs
     }
     by_key: dict[tuple[Any, ...], list[AudioJob]] = {}
+    by_text: dict[Any, list[AudioJob]] = {}
     held = set()
     for job in existing_jobs:
         by_key.setdefault(job.key, []).append(job)
+        by_text.setdefault(job.text, []).append(job)
         for identity in job.source_lemma_ids:
-            held.add((*job.key, "lemma", identity))
+            held.add((job.text, "lemma", identity))
         for article_id in job.article_ids:
-            held.add((*job.key, "article", article_id))
+            held.add((job.text, "article", article_id))
     for key, matches in by_key.items():
         if len(matches) == 1:
             existing[key] = {
                 "file": matches[0].filename,
                 "content_sha256": matches[0].content_sha256,
             }
+    for text, matches in by_text.items():
+        clip = min(matches, key=lambda job: job.filename)
+        existing[text] = {"file": clip.filename, "content_sha256": clip.content_sha256}
     plan, outcomes = plan_gaps(articles_dir, editorial_dir, existing, held)
     new_clips = plan.pending
     on_disk = plan.local_files(audio_dir)
@@ -244,7 +246,7 @@ def _job_for(plan: GapPlan, text: str, pron: dict, existing: dict[Any, dict[str,
             tone=tone,
         )
         plan.jobs[key] = job
-        item = existing.get(job.filename) or existing.get(key)
+        item = existing.get(job.filename) or existing.get(key) or existing.get(text)
         if item is not None:
             job.filename = item.get("file", job.filename)
             job.content_sha256 = item.get("content_sha256")

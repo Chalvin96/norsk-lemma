@@ -33,9 +33,9 @@ rejected, including `frequency_rank`; frequency comes only from the ranked list.
 `editorial_id` is a positive JSON integer of at most 2,147,483,647, unique in
 `data/editorial/words/`. It has no relation to Ordbøkene IDs.
 
-Optional fields are `hgno`, `is_sub_article`, `cross_reference`, top-level `audio`, each definition's
-`examples` as `{ "no", "en" }` pairs, and each form's `pronunciation`. Forms are
-written out in full.
+Optional fields are `hgno`, `is_sub_article`, `cross_reference`, top-level
+`audio` and `pronunciation`, and each definition's `examples` as
+`{ "no", "en" }` pairs. Write every inflected form in full.
 
 Proper nouns use `pos: "NOUN"` with the `prop` word-form tag. A `prop` entry's
 `primary_translation` is its English name, and every definition translation starts
@@ -59,9 +59,9 @@ Export validates every source file before writing anything. `export`, including 
 export step in `build`, regenerates every Editorial word even with `--limit` or
 `--force`, and keeps frequency fields from the existing export file when spelling,
 homograph and POS are unchanged. A new word needs a `frequency` run to receive its
-rank. Editorial word exports go to `data/export/editorial/`; pronunciation and
-audio stages never write to `data/editorial/words/`. Export attaches available
-manifest audio to editorial words and makes no model calls.
+rank. Editorial word exports go to `data/export/editorial/`.
+`pronounce-gaps` can add IPA at the top level of an editorial entry.
+Export attaches available manifest audio to editorial words and makes no model calls.
 
 `--editorial-words-dir PATH` selects another source directory; a missing directory
 is an error. `--editorial-export-dir PATH` selects the export directory. Export does

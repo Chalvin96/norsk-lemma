@@ -18,6 +18,7 @@ from norsk_lexicon.application.operations.enrichment.audio import (
 )
 from norsk_lexicon.application.operations.enrichment.audio_gaps import K_VOICE
 from norsk_lexicon.application.operations.enrichment.frequency import run as run_frequency
+from norsk_lexicon.application.operations.enrichment.tonelag_check import check_tonelag
 from norsk_lexicon.application.operations.export.completeness import validate_completeness
 from norsk_lexicon.application.operations.export.run import build_editorial_export_dir, run_export
 from norsk_lexicon.application.operations.export.schema7_verification import write_release_evidence
@@ -79,6 +80,7 @@ def run_release(args):
 
     admitted = load_admission(args.articles_dir)
     exploded = explode(args.articles_dir, strict=True, published=admitted)
+    check_tonelag(args.articles_dir, editorial_dir=args.editorial_words_dir, sources=exploded)
     export_args = type(args)(**{**vars(args), "dry_run": False, "limit": None, "force": False})
     run_export(export_args, store=store, exploded=exploded, admitted=admitted)
     editorial = build_editorial_export_dir(args)

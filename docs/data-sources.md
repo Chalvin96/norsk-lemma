@@ -38,10 +38,18 @@ instructions are in [Running the pipeline](pipeline.md#required-pronunciation-fi
 
 ### nb_uttale_tillegg
 
-- **Files used:** `newwords_2022.csv` (about 25,500 entries added in 2022) and the
-  NoFAbet conversion rules in `conversion.py`, ported into the enrichment code
+- **Files used:** `nor030224NST_utf8.pron` for lemma and paradigm links,
+  `newwords_2022.csv` for the 2022 additions, and the NoFAbet conversion rules
+  in `conversion.py`
 - **Source:** https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-79/
 - **License:** CC0 1.0 Universal
+
+## NAOB
+
+[Det Norske Akademis ordbok](https://naob.no/) serves as a second opinion on tone.
+`src/norsk_lexicon/resources/policy/tonelag-exceptions.json` records the words where its pronunciation
+settled a tone, with other reviewed corrections. Only the tone number is
+recorded. Neither the repository nor the export includes NAOB text.
 
 ## nb-g2p
 
@@ -52,7 +60,7 @@ instructions are in [Running the pipeline](pipeline.md#required-pronunciation-fi
 - **License:** CC0 1.0 Universal
 
 Its entries have `"source": "nb_g2p"`. See
-[the pronunciation pipeline](pronunciation-pipeline.md#nb-g2p-fallback) for how it
+[the pronunciation pipeline](pronunciation-pipeline.md#model-fallback) for how it
 is used.
 
 ## Google Cloud Text-to-Speech

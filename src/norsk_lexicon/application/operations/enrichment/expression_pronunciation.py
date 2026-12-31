@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Any
 
 from norsk_lexicon.application.operations.enrichment.pronunciation import PronEntry
+from norsk_lexicon.domain.source.pronunciation_overlay import get_editorial_pronunciation
 from norsk_lexicon.workspace.atomic import write_text_atomically
 
 K_SOURCE_LEXICON = "nb_uttale_tokens"
@@ -65,7 +66,7 @@ def build_pronunciation(text: str, resolve: Resolver) -> dict[str, Any] | None:
     lexical = all(entry.source in K_LEXICON_SOURCES for entry in entries)
     return PronEntry(
         sampa=None,
-        ipa=" ".join(entry.ipa for entry in entries),
+        ipa=" ".join(entry.ipa for entry in entries if entry.ipa),
         tone=None,
         source=K_SOURCE_LEXICON if lexical else K_SOURCE_G2P,
         prosody_trusted=False,
@@ -89,11 +90,13 @@ def primary_form(text: str) -> str | None:
         return _first_alternative(text)
 
 
-def missing_text(lemma: dict[str, Any]) -> str | None:
+def missing_text(lemma: dict[str, Any], *, inherited: bool = False) -> str | None:
     """The spoken form of a raw lemma that still lacks pronunciation, else None."""
     if lemma.get("pronunciation"):
         return None
-    return primary_form(str(lemma.get("lemma") or ""))
+    spelling = str(lemma.get("lemma") or "")
+    text = primary_form(spelling)
+    return text if inherited or text != spelling or len(spelling.split()) > 1 else None
 
 
 def refresh_text(lemma: dict[str, Any]) -> str | None:
@@ -103,7 +106,9 @@ def refresh_text(lemma: dict[str, Any]) -> str | None:
     return primary_form(str(lemma.get("lemma") or ""))
 
 
-def fill_lemmas(lemmas: list[Any], resolve: Resolver, *, refresh: bool = False) -> dict[str, int]:
+def fill_lemmas(
+    lemmas: list[Any], resolve: Resolver, *, refresh: bool = False, inherited: bool = False
+) -> dict[str, int]:
     """Add pronunciation to raw lemma dicts that lack it; return counts by outcome.
 
     With refresh, lemmas whose IPA was joined from tokens are re-resolved instead, and the
@@ -113,7 +118,7 @@ def fill_lemmas(lemmas: list[Any], resolve: Resolver, *, refresh: bool = False) 
     for lemma in lemmas:
         if not isinstance(lemma, dict):
             continue
-        text = refresh_text(lemma) if refresh else missing_text(lemma)
+        text = refresh_text(lemma) if refresh else missing_text(lemma, inherited=inherited)
         if text is None:
             continue
         entry = build_pronunciation(text, resolve)
@@ -124,41 +129,23 @@ def fill_lemmas(lemmas: list[Any], resolve: Resolver, *, refresh: bool = False) 
         if refresh and lemma["pronunciation"][0].get("ipa") != entry["ipa"]:
             counts["refreshed"] = counts.get("refreshed", 0) + 1
         lemma["pronunciation"] = [entry]
-        for paradigm in lemma.get("paradigm_info", []):
-            for row in paradigm.get("inflection", []):
-                if row.get("word_form") != lemma.get("lemma"):
-                    continue
-                if not row.get("pronunciation") or (
-                    refresh and _is_token_entry(row["pronunciation"])
-                ):
-                    row["pronunciation"] = [dict(entry)]
     return counts
 
 
 def fill_editorial_entry(
     entry: dict[str, Any], resolve: Resolver, *, refresh: bool = False
 ) -> str | None:
-    """Set the lemma's pronunciation on its base word form; return the outcome or None.
-
-    With refresh, only a base form whose IPA was joined from tokens is re-resolved, and a
-    changed entry reports `refreshed`.
-    """
-    base = _base_form(entry)
-    if base is None:
-        return None
-    current = base.get("pronunciation")
+    """Fill or refresh the editorial lemma's pronunciation."""
+    current = get_editorial_pronunciation(entry)
     if refresh != _is_token_entry(current) or (not refresh and current):
         return None
     pronunciation = build_pronunciation(entry["lemma"], resolve)
     if pronunciation is None:
         return "unresolved"
-    changed = (
-        refresh
-        and isinstance(current, list)
-        and bool(current)
-        and current[0].get("ipa") != pronunciation["ipa"]
-    )
-    base["pronunciation"] = [pronunciation]
+    changed = refresh and bool(current) and current[0].get("ipa") != pronunciation["ipa"]
+    entry["pronunciation"] = [pronunciation]
+    for row in entry["word_forms"]:
+        row.pop("pronunciation", None)
     return "refreshed" if changed else pronunciation["source"]
 
 
@@ -222,7 +209,12 @@ def run(
     articles: Counter[str] = Counter()
     filled: dict[int, list] = {}
     for article_id, raw in iter_exploded(articles_dir):
-        counts = fill_lemmas(raw.get("lemmas", []), resolve, refresh=refresh)
+        counts = fill_lemmas(
+            raw.get("lemmas", []),
+            resolve,
+            refresh=refresh,
+            inherited="_parent_article_id" in raw,
+        )
         articles.update(counts)
         if (
             not dry_run
@@ -307,17 +299,17 @@ def _missing_texts(articles_dir: Path, editorial_dir: Path, refresh: bool = Fals
 
     for _article_id, raw in iter_exploded(articles_dir):
         for lemma in raw.get("lemmas", []):
-            text = refresh_text(lemma) if refresh else missing_text(lemma)
-            if isinstance(lemma, dict) and text:
+            if not isinstance(lemma, dict):
+                continue
+            text = (
+                refresh_text(lemma)
+                if refresh
+                else missing_text(lemma, inherited="_parent_article_id" in raw)
+            )
+            if text:
                 yield text
     for path in sorted(editorial_dir.glob("*.json")):
         entry = json.loads(path.read_text(encoding="utf-8"))
-        base = _base_form(entry)
-        if base is not None and (
-            _is_token_entry(base.get("pronunciation")) if refresh else not base.get("pronunciation")
-        ):
+        current = get_editorial_pronunciation(entry)
+        if _is_token_entry(current) if refresh else not current:
             yield entry["lemma"]
-
-
-def _base_form(entry: dict[str, Any]) -> dict[str, Any] | None:
-    return next((f for f in entry["word_forms"] if f["word_form"] == entry["lemma"]), None)

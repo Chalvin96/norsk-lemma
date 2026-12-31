@@ -35,9 +35,7 @@ def build_lemma_fixture(
         "lemma": text,
         "source_lemma_id": source_lemma_id,
         "is_sub_article": is_sub_article,
-        "word_forms": []
-        if pronunciation is None
-        else [{"word_form": text, "pronunciation": pronunciation}],
+        "pronunciation": pronunciation or [],
     }
 
 

@@ -2,11 +2,8 @@
 
 The article cache holds Ordbøkene's files exactly as fetched. Pronunciation lives in
 `<articles_dir>/../pronunciation/<hh>.jsonl`: one row per pronunciation list,
-`[article_id, json_pointer, form, pronunciation]`, sharded by article ID modulo 128.
-`form` is the word form or lemma the list belongs to; a row applies only while the
-article still has that form at that place, so an upstream change cannot attach a
-pronunciation to a different word. Rows survive a re-fetch where the form is unchanged,
-which is the result pronounce would compute again from the same lexica.
+`[article_id, json_pointer, lemma, pronunciation]`, sharded by article ID modulo 128.
+Readers apply a row while the article has the same lemma at that position.
 """
 
 from __future__ import annotations
@@ -14,7 +11,6 @@ from __future__ import annotations
 import copy
 import json
 import os
-from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
 
@@ -30,41 +26,36 @@ def overlay_root(articles_dir: Path) -> Path:
     return articles_dir.parent / "pronunciation"
 
 
-def _form(parent: dict[str, Any]) -> str | None:
-    value = parent.get("word_form", parent.get("lemma"))
-    return value if isinstance(value, str) else None
-
-
-def _walk(value: Any, pointer: str) -> Iterator[tuple[str, dict[str, Any]]]:
-    if isinstance(value, dict):
-        if K_FIELD in value:
-            yield f"{pointer}/{K_FIELD}", value
-        for key, child in value.items():
-            if key != K_FIELD:
-                yield from _walk(child, f"{pointer}/{key}")
-    elif isinstance(value, list):
-        for index, child in enumerate(value):
-            yield from _walk(child, f"{pointer}/{index}")
+def is_source_word_pointer(pointer: str) -> bool:
+    parts = pointer.split("/")
+    return (
+        len(parts) == 4
+        and parts[:2] == ["", "lemmas"]
+        and parts[2].isdigit()
+        and parts[3] == K_FIELD
+    )
 
 
 def collect_rows(article_id: int, data: dict[str, Any]) -> list[list[Any]]:
-    """Every pronunciation list in the article, with the form it belongs to."""
-    rows = [
-        [article_id, pointer, _form(parent), parent[K_FIELD]] for pointer, parent in _walk(data, "")
+    """Collect pronunciation only for the source words of this article."""
+    return [
+        [article_id, f"/lemmas/{index}/pronunciation", lemma["lemma"], lemma[K_FIELD]]
+        for index, lemma in enumerate(data.get("lemmas", []))
+        if lemma.get(K_FIELD)
     ]
-    return sorted(rows, key=lambda row: row[1])
 
 
-def _signature(root: Path) -> tuple:
-    if not root.is_dir():
-        return ()
-    entries = []
-    with os.scandir(root) as directory:
-        for entry in directory:
-            if entry.name.endswith(".jsonl") and entry.is_file():
-                stat = entry.stat()
-                entries.append((entry.name, stat.st_mtime_ns, stat.st_size))
-    return tuple(sorted(entries))
+def get_editorial_pronunciation(entry: dict) -> list[dict]:
+    if "pronunciation" in entry:
+        return entry["pronunciation"]
+    return next(
+        (
+            row.get("pronunciation", [])
+            for row in entry["word_forms"]
+            if row["word_form"] == entry["lemma"]
+        ),
+        [],
+    )
 
 
 def load_overlay(articles_dir: Path, *, revalidate: bool = True) -> Overlay:
@@ -97,10 +88,44 @@ def apply_overlay(article_id: int, data: dict[str, Any], overlay: Overlay) -> di
         return data
     result = data
     for pointer, (form, value) in rows.items():
+        if not is_source_word_pointer(pointer):
+            continue
         parent = _parent(result, pointer)
         if parent is not None and _form(parent) == form:
             result = _copy_on_write_set(result, pointer, copy.deepcopy(value))
     return result
+
+
+def read_source_article(
+    path: Path, overlay: Overlay | None = None, *, revalidate: bool = True
+) -> dict[str, Any]:
+    """Read a cached article file with its pronunciation overlay applied."""
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(data, dict) and type(data.get("article_id")) is int:
+        overlay = load_overlay(path.parent, revalidate=revalidate) if overlay is None else overlay
+        return apply_overlay(data["article_id"], data, overlay)
+    return data
+
+
+def invalidate(articles_dir: Path) -> None:
+    _cache.pop(overlay_root(articles_dir), None)
+
+
+def _form(parent: dict[str, Any]) -> str | None:
+    value = parent.get("word_form", parent.get("lemma"))
+    return value if isinstance(value, str) else None
+
+
+def _signature(root: Path) -> tuple:
+    if not root.is_dir():
+        return ()
+    entries = []
+    with os.scandir(root) as directory:
+        for entry in directory:
+            if entry.name.endswith(".jsonl") and entry.is_file():
+                stat = entry.stat()
+                entries.append((entry.name, stat.st_mtime_ns, stat.st_size))
+    return tuple(sorted(entries))
 
 
 def _copy_on_write_set(data: Any, pointer: str, value: Any) -> Any:
@@ -146,18 +171,3 @@ def _parent(data: Any, pointer: str) -> dict[str, Any] | None:
         else:
             return None
     return node if isinstance(node, dict) else None
-
-
-def read_source_article(
-    path: Path, overlay: Overlay | None = None, *, revalidate: bool = True
-) -> dict[str, Any]:
-    """Read a cached article file with its pronunciation overlay applied."""
-    data = json.loads(path.read_text(encoding="utf-8"))
-    if isinstance(data, dict) and type(data.get("article_id")) is int:
-        overlay = load_overlay(path.parent, revalidate=revalidate) if overlay is None else overlay
-        return apply_overlay(data["article_id"], data, overlay)
-    return data
-
-
-def invalidate(articles_dir: Path) -> None:
-    _cache.pop(overlay_root(articles_dir), None)

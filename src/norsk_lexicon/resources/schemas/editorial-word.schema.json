@@ -41,6 +41,60 @@
       "type": "string",
       "pattern": "\\S"
     },
+    "pronunciation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ipa",
+          "source"
+        ],
+        "properties": {
+          "ipa": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "source": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "tone": {
+            "enum": [
+              1,
+              2,
+              null
+            ]
+          },
+          "sampa": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tone_status": {
+            "enum": [
+              "known",
+              "estimated",
+              "ambiguous",
+              "none",
+              "unknown"
+            ]
+          },
+          "tone_label": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "needs_review": {
+            "type": "boolean"
+          },
+          "prosody_trusted": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
     "word_forms": {
       "type": "array",
       "items": {

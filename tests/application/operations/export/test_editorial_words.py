@@ -148,7 +148,7 @@ def test_export_given_source_expect_editorial_dir_and_no_ordbokene_ids(tmp_path,
     assert lemma.keys() == upstream["lemmas"][0].keys()
     assert lemma["source_lemma_id"] is None
     assert [row["word_form"] for row in lemma["paradigms"][0]["rows"]] == ["Kina", "Kinas"]
-    assert all(row["pronunciation"] == [] for row in lemma["paradigms"][0]["rows"])
+    assert all("pronunciation" not in row for row in lemma["paradigms"][0]["rows"])
     assert get_examples(get_meanings(payload)[0]) == []
 
 
@@ -174,8 +174,7 @@ def test_export_given_lemma_pronunciation_and_audio_ignores_embedded_audio(tmp_p
     lemma = json.loads((tmp_path / "editorial/1.json").read_text())["lemmas"][0]
     assert lemma["pronunciation"] == [ipa]
     assert "audio" not in lemma
-    assert lemma["paradigms"][0]["rows"][0]["pronunciation"] == [ipa]
-    assert lemma["paradigms"][0]["rows"][1]["pronunciation"] == []
+    assert all("pronunciation" not in row for row in lemma["paradigms"][0]["rows"])
 
 
 def test_export_given_renamed_file_expect_same_editorial_export(tmp_path, entry):
@@ -266,7 +265,7 @@ def test_export_given_optional_content_expect_round_trip(tmp_path, entry):
         for d in get_meanings(payload)
         for e in get_explanations(d)
     ] == entry["definitions"]
-    assert payload["lemmas"][0]["paradigms"][0]["rows"][0]["pronunciation"] == [pronunciation]
+    assert payload["lemmas"][0]["pronunciation"] == [pronunciation]
 
 
 def abbreviation(editorial_id, cross_reference):
@@ -452,7 +451,7 @@ def test_export_given_overlapping_directories_expect_rejection_without_writes(
     } == before
 
 
-def test_export_editorial_audio_uses_current_pronunciation(tmp_path, entry):
+def test_export_editorial_audio_survives_a_tone_change(tmp_path, entry):
     entry["word_forms"][0]["pronunciation"] = [
         {"ipa": "kina", "source": "nb_uttale", "tone_status": "known", "tone": 1}
     ]
@@ -485,4 +484,5 @@ def test_export_editorial_audio_uses_current_pronunciation(tmp_path, entry):
     write_source(tmp_path, entry)
     export_command_module.run_export(args)
     result = json.loads((tmp_path / "editorial/1.json").read_text())["lemmas"][0]
-    assert "audio" not in result
+    assert result["audio"]["lemma"][0]["file"] == "kina.mp3"
+    assert result["audio"]["lemma"][0]["tone_verified"] is False

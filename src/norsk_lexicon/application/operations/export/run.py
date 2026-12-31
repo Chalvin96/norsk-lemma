@@ -79,7 +79,7 @@ def export_article(
 def index_audio(manifest):
     index = {}
     for item in manifest.get("items", []):
-        key = (item.get("text"), item.get("tone_status"), item.get("tone"))
+        text = item.get("text")
         clip = {
             "type": "tts",
             "provider": manifest.get("provider"),
@@ -87,6 +87,7 @@ def index_audio(manifest):
             "language_code": manifest.get("language_code"),
             "format": "mp3",
             "source": "generated",
+            "tone_verified": False,
         }
         clip.update(
             {
@@ -105,42 +106,29 @@ def index_audio(manifest):
             }
         )
         for identity in item.get("source_lemma_ids", []):
-            index.setdefault((*key, identity), []).append(clip)
+            index.setdefault((text, identity), []).append(clip)
         for article_id in item.get("article_ids", []):
-            index.setdefault((*key, None, article_id), []).append(clip)
-        index.setdefault((*key, None), []).append(clip)
+            index.setdefault((text, None, article_id), []).append(clip)
+        index.setdefault((text, None), []).append(clip)
     return index
 
 
 def attach_audio(payload, index):
+    identity = payload["id"]
+    article_id = identity["value"] if identity["source"] != "editorial" else None
     for lemma in payload.get("lemmas", []):
-        pron = (lemma.get("pronunciation") or [{}])[0]
-        key = (
-            spoken_text(lemma["lemma"]),
-            pron.get("tone_status"),
-            pron.get("tone"),
-            lemma.get("source_lemma_id"),
-        )
-        if payload["id"]["source"] != "editorial" and lemma.get("source_lemma_id") is None:
-            key = (*key, payload["id"]["value"])
-        clips = index.get(key, [])
-        if len(clips) == 1:
-            lemma["audio"] = {"lemma": clips}
+        key = _audio_key(lemma["lemma"], lemma.get("source_lemma_id"), article_id)
+        clips = index.get(key)
+        if clips:
+            clip = min(clips, key=lambda clip: clip.get("file") or "")
+            lemma["audio"] = {"lemma": [clip]}
 
 
 def article_audio_index(raw, index):
-    keys = []
-    for lemma in raw.get("lemmas", []):
-        pron = (lemma.get("pronunciation") or [{}])[0]
-        key = (
-            spoken_text(lemma.get("lemma", "")),
-            pron.get("tone_status"),
-            pron.get("tone"),
-            lemma.get("id"),
-        )
-        if lemma.get("id") is None:
-            key = (*key, raw["article_id"])
-        keys.append(key)
+    keys = {
+        _audio_key(lemma.get("lemma", ""), lemma.get("id"), raw["article_id"])
+        for lemma in raw.get("lemmas", [])
+    }
     return {key: index[key] for key in keys if key in index}
 
 
@@ -357,3 +345,9 @@ def _load_existing_payload(path):
     except (OSError, json.JSONDecodeError):
         return {}
     return loaded if isinstance(loaded, dict) else {}
+
+
+def _audio_key(text, lemma_id, article_id):
+    if lemma_id is None and article_id is not None:
+        return spoken_text(text), None, article_id
+    return spoken_text(text), lemma_id

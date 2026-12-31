@@ -29,10 +29,19 @@ def cmd_pronounce(args: argparse.Namespace) -> None:
     if getattr(args, "dry_run", False):
         logger.info("dry-run — skipping pronounce")
         return
+    if getattr(args, "check", False):
+        from norsk_lexicon.application.operations.enrichment.tonelag_check import check_tonelag
+
+        check_tonelag(
+            args.articles_dir.absolute(),
+            previous_overlay=args.compare_overlay,
+            editorial_dir=args.editorial_words_dir,
+        )
+        return
     from norsk_lexicon.application.operations.enrichment.pronunciation import run
 
     run(
-        args.articles_dir.resolve(),
+        args.articles_dir.absolute(),
         Path(args.leksika),
         Path(args.newwords),
         workers=args.workers,
@@ -45,7 +54,7 @@ def cmd_pronounce_gaps(args: argparse.Namespace) -> None:
     from norsk_lexicon.application.operations.enrichment.expression_pronunciation import run
 
     result = run(
-        args.articles_dir.resolve(),
+        args.articles_dir.absolute(),
         args.editorial_words_dir.resolve(),
         Path(args.leksika),
         Path(args.newwords),
@@ -140,6 +149,12 @@ def add_parsers(sub) -> None:
     add_dir_args(p_pr)
     add_run_args(p_pr)
     add_pronunciation_args(p_pr)
+    p_pr.add_argument("--check", action="store_true", help="Run the tonelag release check.")
+    p_pr.add_argument(
+        "--compare-overlay",
+        type=Path,
+        help="With --check, print changed tones against these shards.",
+    )
     p_pr.set_defaults(func=cmd_pronounce)
 
     p_pg = sub.add_parser(

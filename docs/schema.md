@@ -67,13 +67,13 @@ One file per Bokmålsordboka article. Filename is `{article_id}.json`.
     ]
   },
 
-  // Added by pronunciation pipeline — copied from the canonical base-form inflection:
+  // Added by pronunciation pipeline — resolved for the source word:
   "pronunciation": [
     {
       "sampa":  "sI$mu0l$\"tA:n", // X-SAMPA from NB Uttale
       "ipa":    "ˈsɪmʉlˌtɑːn",   // IPA (ˈ = primary stress, ˌ = secondary stress)
       "tone":   1,                 // pitch accent: 1, 2, or null (see below)
-      "tone_status": "known",       // known, none, or unknown
+      "tone_status": "known",       // see the tone status values below
       "tone_label": "Accent 1",     // learner-facing display label; absent when tone is null
       "source": "nb_uttale"        // see source values below
     }
@@ -109,19 +109,7 @@ One file per Bokmålsordboka article. Filename is `{article_id}.json`.
 ```jsonc
 {
   "tags": ["Pos", "Masc/Fem", "Ind", "Sing"],
-  "word_form": "simultan",       // null for some paradigm slots (no form exists)
-
-  // Added by pronunciation pipeline (absent if word_form is null):
-  "pronunciation": [
-    {
-      "sampa":  "sI$mu0l$\"tA:n",
-      "ipa":    "ˈsɪmʉlˌtɑːn",
-      "tone":   1,
-      "tone_status": "known",
-      "tone_label": "Accent 1",
-      "source": "nb_uttale"
-    }
-  ]
+  "word_form": "simultan"        // null for some paradigm slots (no form exists)
 }
 ```
 
@@ -135,7 +123,7 @@ pronunciations can miss stress, vowels, or pitch accent:
       "sampa":  null,
       "ipa":    "ˈhʉn",
       "tone":   1,
-      "tone_status": "known",
+      "tone_status": "estimated",
       "tone_label": "Accent 1",
       "source": "nb_g2p",
       "prosody_trusted": false,
@@ -150,12 +138,12 @@ pronunciations can miss stress, vowels, or pitch accent:
 | Field    | Type            | Notes |
 |----------|-----------------|-------|
 | `sampa`  | string or null  | X-SAMPA from NB Uttale. |
-| `ipa`    | string          | IPA with `ˈ` primary stress and `ˌ` secondary stress. No tone diacritics — tone is the integer field below. |
+| `ipa`    | string or null  | IPA with `ˈ` primary stress and `ˌ` secondary stress. Tone is stored separately. |
 | `tone`   | 1, 2, or null   | Norwegian pitch accent. |
-| `tone_status` | string | `known` when `tone` is 1 or 2; `none` when trusted NB data has no tone 1/2 marker; `unknown` when model fallback has no tone 1/2 marker. |
+| `tone_status` | string | See [pitch accent](#pitch-accent-tone). |
 | `tone_label` | string or absent | Learner-facing label: `Accent 1` or `Accent 2`. Absent when `tone` is null. |
 | `source` | string          | See table below. |
-| `prosody_trusted` | boolean or absent | `false` when pronunciation was copied from a related lexical form rather than matched exactly. |
+| `prosody_trusted` | boolean or absent | `false` for estimates or unresolved prosody. |
 | `needs_review` | boolean or absent | `true` when the entry should not be treated as learner-trustworthy without review. |
 
 ## Source values
@@ -328,9 +316,11 @@ The redundant `verb` echo and Ordbokene declension-class markers (`v1`–`v4`, `
 
 After cleaning, `tags_json` contains the morphology/feature tags and declension-class markers from the table above. Ordinary POS tags are removed; `EXPR` remains as a compatibility marker.
 
-### Non-inflecting lemmas keep a self-form
+### Pronunciation belongs to the lemma
 
-Prepositions, conjunctions, interjections, symbols, and numerals have no inflection rows, so `build_lemma` adds the lemma itself as a word form to carry base pronunciation. After cleaning, this self-form can have `tags_json: []`. It must be kept: the lemma's IPA is on the word form whose `word_form == lemma`, and for a non-inflecting lemma that self-form is the sole carrier. An empty `tags_json` is valid.
+A lemma carries its IPA and tonal variants in `pronunciation`. The
+optional legacy pronunciation field on paradigm rows is absent from new
+exports. A lemma with no inflection rows still carries its pronunciation.
 
 ## Audio field reference
 
@@ -352,7 +342,8 @@ Export attaches audio metadata from the voice manifest to `data/export/lemma/`. 
 | `content_sha256` | string | SHA-256 checksum of the generated MP3. Verify integrity before serving. |
 | `pronunciation_source` | string or absent | Pronunciation data source associated with the lemma. |
 | `tone_status` | string or absent | Copied from trusted/fallback pronunciation metadata. |
-| `tone` | 1, 2, or absent | Copied when known; audio is not guaranteed tone-controlled. |
+| `tone` | 1, 2, or absent | Tone recorded in the historical manifest metadata. |
+| `tone_verified` | boolean or absent | `false` for Google TTS clips. |
 
 ## Importing audio
 
@@ -391,7 +382,9 @@ audio archive:        {path}      →  audio/lemma/google/{voice}/...mp3   (arch
 The audio archive places audio at `audio/lemma/...` from its root, so `path`
 resolves directly there. The dictionary release contains article JSON, not MP3s.
 
-The `file` field is a stable content-addressed name (SHA-256 of `provider|voice|language_code|text|tone_status|tone`). It does not change if the same word is re-synthesized with the same parameters, so `url`/`path` are equally stable.
+The `file` field is a stable name derived from the synthesis job. Existing
+filenames include a hash of `provider|voice|language_code|text|tone_status|tone`.
+The manifest retains those filenames and their URLs and paths.
 
 ### Manifest
 
@@ -436,43 +429,29 @@ Use the manifest to:
 
 ### Tonal homographs
 
-Words with two tones (e.g. `tanken` — the thought vs the tank) produce two separate
-MP3 files with different filenames. Each lemma entry in the enriched JSON carries its
-own `audio.lemma[]` pointing to the correct file for that definition. Match on `tone` when
-displaying to learners.
+Google TTS receives the spoken text. Clips attach by that text and the
+source lemma ID, or by article ID where a lemma ID is absent. Editorial
+clips attach by spoken text. Historical filenames can differ for the
+same text. A change to tone or tone status leaves existing clips attached.
+The clip has `tone_verified: false`.
 
 ## Pitch accent (tone)
 
-Norwegian Bokmål has two lexical tones (tonelag) that distinguish minimal pairs:
+The source-word pronunciation array may contain several variants. Each
+entry stores lexical tone as `1`, `2`, or `null`. IPA carries the stress
+marks `ˈ` and `ˌ`. NoFAbet 3 is secondary stress.
 
-- **Tone 1** — single pitch peak. Stored as `"tone": 1`.
-- **Tone 2** — double pitch peak. Stored as `"tone": 2`.
-- **No tone marker in trusted data** — stored as `"tone": null`,
-  `"tone_status": "none"`.
-- **Unknown model tone** — stored as `"tone": null`, `"tone_status": "unknown"`.
-- **No third learner tone** — NoFAbet `3` means secondary stress, which stays in
-  `ipa` as `ˌ` and is not represented in the `tone` field.
+| `tone_status` | Meaning |
+|---|---|
+| `known` | The linked lexicon evidence, a reviewed correction, or agreement within spelling and POS supports tone 1 or 2. |
+| `estimated` | A model or rows of another POS suggest tone 1 or 2. |
+| `ambiguous` | The candidates leave tone unresolved. The value is null. |
+| `none` | The matching lexicon data lacks a tone 1 or 2 mark. |
+| `unknown` | An estimate or token-joined pronunciation has no tone value. |
 
-The IPA string does **not** include a tone diacritic — there is no universal standard
-for Norwegian tone representation in IPA (sources use grave/circumflex, superscript
-¹/², or tone letters). The integer field is unambiguous and lets the rendering layer
-choose the convention:
-
-- Recommended learner display: label or superscript — `Accent 1` / `Accent 2`, or
-  `¹bønder` / `²bønner`
-- Phonological notation: `bønder` [L̂HL] vs `bønner` [LHL]
-- TTS engines assign tone from their own dictionaries. IPA phoneme injection via SSML
-  does not control Norwegian tonelag reliably.
-
-Example minimal pair: `bønder` "farmers" (tone 1) vs `bønner` "beans" (tone 2).
-Both have `ipa: "ˈbœnər"` — only `tone` differs.
-
-For learner-facing UI:
-
-- Use `tone_label` directly when present
-- Show `tone_status: none` as no accent label
-- Show `tone_status: unknown` as unknown/unverified accent
-- Do not surface secondary stress as tonal information
+Use `tone_label` when showing an accent. Display variants separately when
+the lexicon gives both, as in `affære`. Qualify entries marked
+`estimated` or `needs_review`.
 
 ## Body pronunciation
 
@@ -521,8 +500,8 @@ name), a comma and a space, then a description (`"China, a country in East
 Asia"`); the loader rejects anything else. Unknown fields are rejected, including authored
 `frequency_rank`. Frequency comes from the ranked list, never the source.
 
-Optional fields are `hgno`, `is_sub_article`, `cross_reference`, top-level `audio`, each definition's
-`examples`, and each form's `pronunciation`. The schema documents their shapes.
+Optional fields are `hgno`, `is_sub_article`, `cross_reference`, top-level `audio` and `pronunciation`, and each definition's
+`examples`. The schema documents their shapes.
 The exporter supplies `hgno: 1`, `is_sub_article: false`, `cross_reference: null`,
 and empty pronunciation/example arrays when absent. The
 remaining lemma, definition and form fields match Ordbøkene exports.

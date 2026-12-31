@@ -1,125 +1,85 @@
 # Pronunciation enrichment pipeline
 
-`lexicon pronounce` adds IPA and pitch accent to every inflected word form and
-writes the result back to `data/articles/` in place. The exported fields are
-described in [the schema](schema.md#pronunciation-field-reference).
+`lexicon pronounce` looks up the source word itself and writes its IPA and
+pitch accent to `data/pronunciation/`. Each overlay row names the article,
+lemma position and spelling. The article cache keeps the original Ordbøkene
+data. Paradigm rows describe spelling and inflection.
 
-## Design
+## Source-word lookup
 
-NB Uttale is the primary source. It is a hand-curated, corpus-validated lexicon
-from the Norwegian Language Bank, and correctness matters more than coverage here.
-Norwegian has many irregular pronunciations, loanwords and pitch-accent
-distinctions that rule-based G2P handles poorly.
+The pipeline first finds East Norwegian NB Uttale rows for the spelling and
+part of speech. It joins NB Uttale's word-form IDs to NST to find the linked
+lemmas and paradigms. The matching spelling, inflection features and gender
+identify candidate rows. NST IDs identify entries inside NST.
 
-Pronunciation is stored per word form, not only per lemma, because inflection
-changes it. `hund` has tone 1 but `hunden` has tone 2, and `bonde` and `bønder`
-have different vowels. Pitch accent is a separate integer field; see
-[pitch accent](schema.md#pitch-accent-tone) for why.
+- When the linked rows agree, publish their tone. When the source has both
+  tones for the same word, publish both variants.
+- When the linked match is incomplete, all candidates for the spelling and
+  part of speech must agree to supply a tone. Rows that link exclusively to
+  other lemmas leave tone unresolved.
+- NST files a noun such as `demring` under its verb, `demre`. An `-ing` noun
+  keeps that tone when every row agrees.
+- Variants keep NB Uttale's own order, because apps show the first one.
+  When rows come from several parts of speech, function words come first.
+- Agreement across other parts of speech gives an estimate. Unresolved tone
+  is null with status `ambiguous`. Candidates with different IPA are kept
+  with `needs_review`. In that case the candidate spellings, word class and
+  any NST links determine which IPA alternatives are included.
 
-### nb-g2p fallback
+| Form in NB Uttale | Linked source word | Tone |
+|---|---|---|
+| `hund` | `hund` | 1 |
+| `hunden` | `hund` | 1 |
+| `tanken` | `tank` | 1 |
+| `tanken` | `tanke` | 2 |
+| `affære` | `affære` | 1, 2 |
 
-When NB Uttale and its 2022 additions both miss a word form, the pipeline falls
-back to `nb-g2p`, the Norwegian Language Bank's own G2P model trained on NB Uttale.
-It transcribes inflected forms and compounds directly from spelling. Its entries
-are model output, so they are marked `prosody_trusted=false` and
-`needs_review=true`. Multiword expressions and Ordbøkene bracket alternatives are
-never sent to the model; they stay unresolved unless a lexicon has an exact match.
+The `hunden` and `tanken` rows in the table illustrate the source data.
+The overlay publishes `hund`, `tank` and `tanke` at their lemma positions.
+See [the export schema](schema.md#pronunciation-field-reference) for the fields.
 
-`nb-g2p` uses Phonetisaurus and OpenFST and runs on the CPU. The library is not
-thread-safe, so calls are batched per article and each batch is serialized.
+### Model fallback
 
-## Pipeline steps
+When lexical IPA is unavailable, `nb-g2p` transcribes the source spelling.
+A tone from the model is `estimated`. If lexical evidence already made the
+tone ambiguous, the model supplies only IPA and the tone stays null.
+Model entries have `prosody_trusted: false` and `needs_review: true`.
+`pronounce-gaps` can join token IPA for multiword lemmas and bracket
+alternatives. Joined tokens have no combined tone.
 
-```
-data/articles/{id}.json
-    │
-    ▼
-1. BUILD LOOKUP INDEXES
-   ├─ NB Uttale leksika  (data/nb_uttale_leksika/nb_uttale_leksika/e_written_pronunciation_lexicon.csv)
-   │    IPA pre-computed · tone from NoFAbet digit
-   │    → primary_index[(wordform.lower(), nst_pos)]  and  fallback_index[wordform.lower()]
-   │
-   └─ NB Uttale newwords  (data/nb_uttale_tillegg/nb_uttale_tillegg/newwords_2022.csv)
-        NoFAbet → IPA converted on load (inline NOFABET_TO_IPA_MAP)
-        → newwords_index[(token.lower(), nst_pos)]
-    │
-    ▼
-2. FOR EACH ARTICLE → LEMMA → INFLECTION WORD FORM:
+NB Uttale marks primary stress with `'` or `"`. The pipeline writes
+`ˈ` for both and reads tone 1 or 2 from the digit in NoFAbet.
+NoFAbet 3 denotes secondary stress.
 
-   a. DIRECT LOOKUP
-      (wordform.lower(), nst_pos) in primary_index  → source="nb_uttale"
-      wordform.lower() in fallback_index (POS miss)  → source="nb_uttale"
+## Rebuild and check
 
-   b. NEWWORDS LOOKUP
-      (wordform.lower(), nst_pos) in newwords_index
-      → source="nb_uttale_newwords"
-
-   c. NB G2P FALLBACK (single-token word forms only)
-      nb_g2p.transcribe_words([...wordforms])  → NoFAbet tokens
-      NoFAbet → IPA via inline conversion map
-      tone from the first tone-bearing vowel token
-      → source="nb_g2p", prosody_trusted=false, needs_review=true
-
-   no match  →  word form left unenriched
-    │
-    ▼
-3. LEMMA-LEVEL COPY
-   Copy pronunciation from the canonical inflection to lemmas[].pronunciation.
-   · Noun  → Sing + Ind inflection
-   · Verb  → exact tag set {"Inf"}
-   · Adj   → Pos + Sing + Ind + Masc/Fem inflection
-   · Other → first inflection with pronunciation
-    │
-    ▼
-4. ATOMIC WRITE  data/articles/{id}.json
-   Write to a temporary file, then rename.
-
-5. COVERAGE REPORT
-   Per-source counts and percentages printed at the end of the run.
-```
-
-`tone_status` records why a tone is missing: `known` when tone is 1 or 2, `none`
-when trusted NB data has no tone marker, and `unknown` when the model fallback
-gave none.
-
-## IPA format
-
-IPA comes from NB Uttale's `ipa_transcription` field. NB writes `'` and `"` for
-tone-1 and tone-2 stress; both are normalized to the IPA primary stress mark `ˈ`.
-Tone is a separate integer taken from the NoFAbet stress digit (`OEH1` is tone 1,
-`OEH2` is tone 2). It is never a diacritic in the IPA string.
-
-## POS mapping
-
-NB Uttale uses NST POS codes; Ordbøkene uses its own tag set:
-
-| NST code | Ordbøkene tag |
-|----------|---------------|
-| NN       | NOUN          |
-| JJ       | ADJ           |
-| VB       | VERB          |
-| AB       | ADV           |
-| PN       | PRON          |
-| PP       | ADP           |
-| RG       | NUM           |
-| IN       | INTJ          |
-| KN       | CCONJ / SCONJ |
-
-## Running the pipeline
-
-Download the NB Uttale packages first, as described in
-[Running the pipeline](pipeline.md#required-pronunciation-files).
+Install the NB Uttale inputs listed in [Running the pipeline](pipeline.md#required-pronunciation-files).
+The files used are `e_written_pronunciation_lexicon.csv`,
+`nor030224NST_utf8.pron`, `newwords_2022.csv` and the supplement's conversion rules.
 
 ```bash
-uv run lexicon pronounce --articles-dir data/articles/ --workers 8
+uv run lexicon pronounce --force --workers 2
+uv run lexicon pronounce-gaps
+uv run lexicon pronounce --check
 ```
 
-`--force` re-enriches processed articles. `--limit N` makes a test run.
+Move the old overlay shards out of `data/pronunciation/` before a full
+rebuild. Phrases inside another article have no file of their own, so
+`--force` alone leaves their old rows in place. Pass the saved directory to
+`pronounce --check --compare-overlay` to list changed tones. Enrichment processes article files in batches. The G2P
+model must be cached to run offline.
 
-`pronounce`, `export` and `audio --enrich-only` use process workers and default to
-`os.cpu_count()`, or one if the count is unavailable. `--workers 1` runs serially.
-Each worker loads both NB Uttale lexica once and writes each article atomically.
-Serial and parallel runs produce identical bytes. Before parallel pronunciation,
-the coordinator prepares the shared G2P model cache to prevent simultaneous
-downloads, so the first parallel run needs network access even when no article
-needs the fallback.
+The release check compares tones with the Ordbøkene pronunciation marks
+`ˊ` and `ˋ` where the headword they apply to is clear. It rejects new
+disagreements, model tones marked `known`,
+and stored pronunciation on inflection rows. The recorded limits cap the
+number of ambiguous and missing tones in the published words.
+
+`src/norsk_lexicon/resources/policy/tonelag-exceptions.json` holds reviewed corrections, each with its
+reason. Most cite NAOB, a second dictionary that prints the tone. Others rest on
+the Ordbøkene mark, on compounds with the same first part, or on the word having
+one syllable. A row can also mark a function word `unstressed`, which stores
+status `none`, or keep NB Uttale's tone against an Ordbøkene mark. A reviewed
+tone moves to the front when NB Uttale lists it and replaces NB Uttale's tone
+when it does not. A replaced tone keeps `needs_review`, because the stress in
+the IPA may still belong to the old tone.

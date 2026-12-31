@@ -30,8 +30,6 @@ def enriched_article():
     data = raw_article()
     lemma = data["lemmas"][0]
     lemma["pronunciation"] = [{"ipa": "hʉn", "tone": 1}]
-    lemma["paradigm_info"][0]["inflection"][0]["pronunciation"] = [{"ipa": "hʉn", "tone": 1}]
-    lemma["paradigm_info"][0]["inflection"][1]["pronunciation"] = []
     return data
 
 
@@ -39,16 +37,11 @@ def test_overlay_root_given_articles_dir_expect_sibling_folder(tmp_path):
     assert overlay_root(tmp_path / "articles") == tmp_path / "pronunciation"
 
 
-def test_rows_given_enriched_article_expect_every_pronunciation_with_its_form():
-    rows = collect_rows(7, enriched_article())
-    assert rows == [
-        [
-            7,
-            "/lemmas/0/paradigm_info/0/inflection/0/pronunciation",
-            "hund",
-            [{"ipa": "hʉn", "tone": 1}],
-        ],
-        [7, "/lemmas/0/paradigm_info/0/inflection/1/pronunciation", "hunden", []],
+def test_rows_given_enriched_article_expect_only_source_word_pronunciation():
+    enriched = enriched_article()
+    lemma = enriched["lemmas"][0]
+    lemma["paradigm_info"][0]["inflection"][0]["pronunciation"] = lemma["pronunciation"]
+    assert collect_rows(7, enriched) == [
         [7, "/lemmas/0/pronunciation", "hund", [{"ipa": "hʉn", "tone": 1}]],
     ]
 
@@ -59,23 +52,22 @@ def test_write_then_apply_given_raw_article_expect_enriched_article(tmp_path):
     assert apply_overlay(7, raw_article(), load_overlay(articles)) == enriched_article()
 
 
-def test_apply_given_changed_word_form_expect_that_row_ignored(tmp_path):
+def test_apply_given_changed_lemma_drops_its_old_pronunciation(tmp_path):
     articles = tmp_path / "articles"
     write_overlay(articles, {7: collect_rows(7, enriched_article())})
     changed = raw_article()
-    changed["lemmas"][0]["paradigm_info"][0]["inflection"][1]["word_form"] = "hundar"
-    result = apply_overlay(7, changed, load_overlay(articles))
-    assert "pronunciation" not in result["lemmas"][0]["paradigm_info"][0]["inflection"][1]
-    assert result["lemmas"][0]["paradigm_info"][0]["inflection"][0]["pronunciation"]
+    changed["lemmas"][0]["lemma"] = "hundar"
+    assert apply_overlay(7, changed, load_overlay(articles)) == changed
 
 
-def test_apply_given_missing_path_expect_row_ignored(tmp_path):
+def test_apply_drops_legacy_inflection_pronunciations(tmp_path):
     articles = tmp_path / "articles"
-    write_overlay(articles, {7: collect_rows(7, enriched_article())})
-    shorter = raw_article()
-    shorter["lemmas"][0]["paradigm_info"][0]["inflection"].pop()
-    result = apply_overlay(7, shorter, load_overlay(articles))
-    assert len(result["lemmas"][0]["paradigm_info"][0]["inflection"]) == 1
+    rows = collect_rows(7, enriched_article())
+    rows.append(
+        [7, "/lemmas/0/paradigm_info/0/inflection/0/pronunciation", "hund", [{"ipa": "old"}]]
+    )
+    write_overlay(articles, {7: rows})
+    assert apply_overlay(7, raw_article(), load_overlay(articles)) == enriched_article()
 
 
 def test_apply_given_input_expect_input_not_mutated(tmp_path):
@@ -160,8 +152,11 @@ def test_readers_given_raw_plus_overlay_expect_same_as_enriched_in_place(tmp_pat
         overlaid,
         {aid: collect_rows(aid, data) for aid, data in iter_exploded(in_place)},
     )
-    assert list(iter_exploded(overlaid)) == list(iter_exploded(in_place))
-    assert build_source_lookup(overlaid)(7) == build_source_lookup(in_place)(7)
+    left, right = dict(iter_exploded(overlaid)), dict(iter_exploded(in_place))
+    assert strip_pronunciation(left[7]) == strip_pronunciation(right[7])
+    assert left[7]["lemmas"] == right[7]["lemmas"]
+    assert left[70] == right[70]
+    assert build_source_lookup(overlaid)(70) == build_source_lookup(in_place)(70)
 
 
 def test_pronounce_gaps_given_filled_lemma_expect_overlay_written_and_article_unchanged(
@@ -256,6 +251,7 @@ def test_source_lookup_given_pickled_for_worker_expect_overlay_left_out_and_stil
     declare_publication(articles)
     rows = {aid: collect_rows(aid, data) for aid, data in iter_exploded(articles)}
     expected = build_source_lookup(articles)(7)
+    expected["body"] = strip_pronunciation(expected["body"])
     (articles / "7.json").write_text(json.dumps(strip_pronunciation(enriched)))
     write_overlay(articles, rows)
 

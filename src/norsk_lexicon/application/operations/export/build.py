@@ -230,8 +230,6 @@ def project_paradigms(lemma, lemma_index):
             display = project_display(row, "word_form")
             if display is not None:
                 result["display"] = display
-            if "pronunciation" in row:
-                result["pronunciation"] = project_pronunciation(row)
             paradigm["rows"].append(result)
         paradigms.append(paradigm)
     return paradigms
