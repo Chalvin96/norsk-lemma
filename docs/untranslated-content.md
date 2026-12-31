@@ -17,7 +17,7 @@ articles that have their own lemma. The counts above describe the historical fre
 
 ## Pending and empty text
 
-Release `lexicon-2026.12.31.2` has no pending fields. Empty explanations retain their nodes
+Release `lexicon-2026.12.31.3` has no pending fields. Empty explanations retain their nodes
 without translation fields; empty example clarifications are omitted.
 
 ## Fields passed through

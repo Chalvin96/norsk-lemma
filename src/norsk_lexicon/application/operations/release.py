@@ -449,7 +449,7 @@ def _write_archive(path, files):
             with gzip.GzipFile(
                 fileobj=raw, mode="wb", filename="", mtime=0, compresslevel=6
             ) as compressed:
-                with tarfile.open(fileobj=compressed, mode="w") as archive:
+                with tarfile.open(fileobj=compressed, mode="w", dereference=True) as archive:
                     for name, source in sorted(files.items()):
                         info = archive.gettarinfo(str(source), arcname=name)
                         info.mtime = info.uid = info.gid = 0

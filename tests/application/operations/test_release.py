@@ -9,7 +9,11 @@ from pathlib import Path
 import pytest
 
 from norsk_lexicon.application.operations.export.completeness import validate_completeness
-from norsk_lexicon.application.operations.release import K_LICENSE_FILES, allocate_release_tag
+from norsk_lexicon.application.operations.release import (
+    K_LICENSE_FILES,
+    _write_archive,
+    allocate_release_tag,
+)
 from norsk_lexicon.application.operations.release import (
     _existing_release_tags as read_existing_release_tags,
 )
@@ -913,6 +917,23 @@ _write_archive(Path(sys.argv[1]), {'source.json': Path(sys.argv[2])})
     )
     assert result.returncode == -9
     assert not tarball.exists()
+
+
+def test_archive_packs_the_content_of_linked_source_files(tmp_path):
+    source = tmp_path / "published-list.json"
+    source.write_text("content")
+    link = tmp_path / ".published-list"
+    link.symlink_to(source)
+    tarball = tmp_path / "release.tar.gz"
+
+    _write_archive(tarball, {"source/.published-list": link, "source/copy.json": source})
+
+    extracted = tmp_path / "extracted"
+    with tarfile.open(tarball) as archive:
+        assert all(member.isreg() for member in archive.getmembers())
+        archive.extractall(extracted, filter="data")
+    assert (extracted / "source/.published-list").read_text() == "content"
+    assert (extracted / "source/copy.json").read_text() == "content"
 
 
 def test_release_removes_abandoned_snapshot(tmp_path):
