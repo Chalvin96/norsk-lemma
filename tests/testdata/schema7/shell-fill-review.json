@@ -1,0 +1,458 @@
+{
+  "reviewer": "Claude primary session",
+  "method": "Stratified random sample of 63 across label/no label, changed/kept equivalent and Norwegian-fragment labels (seed 7), plus a full read of every no-label result (218), every result with a long, punctuated or capitalized label or equivalent (72), all 87 second-pass results and 3 third-pass results. Judged against the retained expressions and etymology in the source article. Rejected choices keep their pre-fill English; none was replaced by an unjudged edit.",
+  "sample": [
+    {
+      "id": "[\"ordbokene\",3514,\"97e07f73e6894822cec4bb0b5f544011e4508d494794594ce28a7f957195dbd9\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "avhenge",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",4888,\"9bb0e04e2a0af287cf0099506fdde71b65f16fcacf822b44fef2637b1a7c480c\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "befatte",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",47683,\"c6339ae6de362d0564b6859adf82bdbd69fb673064af0e7d2e4c7db538bcf8c3\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "rede",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",63345,\"cde02d2ae9ed56dfc59e0da6f82128d5cb9eb2996f939ec1edfe57fef6dd8050\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "tøffe",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",34438,\"9a0c2d43ab72387432d070ed59ca4a01e49341be2ec858dfcbca99fe67a86c75\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "lønn",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",23560,\"80481ef0f21b70f74a722adb50505b6275c3682015217c1023907126a49693b7\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "hilde",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",22488,\"71a10368db8ecaecd421cb1d9e0833ac73d4da7d534f67dd7ce64656e7e5c74f\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "has",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",23182,\"5984bcd2bfe91c187dfc2190fdf2f533edea43db15dfdc4a93c0327e0159958d\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "henfallen",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",51263,\"1229a1d7958c3f8982f80c53750f534de3e8d7d13867306dd706c8b604ff72f6\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "si",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",6245,\"a1fb6fb66a8a713d45e0be43c0e3c358eaad1b192d0a24a8bdb4f82d84f07596\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "blaff",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",67846,\"cd29b105b79bd9aab83a3b948dad58f5289f6cc6e709606cd3fd8fbaa37647ca\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "verken",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",50259,\"b29d4f7b6839407a5bd64ce0efc0352f7fd37467cc430086ac7a0e536c9cfc69\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "sause",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",15780,\"25d76f1909eceee3a3df523e0dd826082690bda1905d4f04f3a77dfaa747a818\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "folke",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",8581,\"a767d56685c991ed23c641e83492df60b2ea9feff19efcc55e7df56d1043bd5e\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "både",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",23181,\"b46cb0b79cbd9a94c05ed198db135a3e3184458a5cca77f4e9c894917e18a648\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "henfalle",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",17352,\"d361381b7811d86ea6d785a11093853b9587e419f7d05d7342eafb7e571323af\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "fote",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",23750,\"f1237fb8fd5c21d30a05e76b9fcd98dcf9009b995d34bad675f58cd9089b4cf6\",\"headword\",\"lemmas\",1]",
+      "scope": "shells",
+      "lemma": "heimfallen",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",16391,\"d170bdd96a6ebf62a9526dd54bce51cefafdf13667e93fa57bf275c18cec40bf\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "forivre",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",7846,\"a9d270d41b10782c2305155c5a38795615bdece1a731f244e0540c7f28ca8658\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "bryske",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",15249,\"2ea2692b3ef7764e68d8bc322d8e0d20f39e8defbd0b82032da6b419619ca431\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "flaske",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",42828,\"540de30dd74ad60c3767469f9f5c2b7ee634a82fc2ddb937754f54a70abf92c0\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "øs",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",7355,\"b553accc4860fc7f1db702e99dff2563ed87be29959025dd0a752571692d4ce3\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "bredde",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",40843,\"6eee5b6982e8b2fbe375613cdbeea5cf5e600cbd8dce64691d14d50013bb0506\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "nipp",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",126190,\"799bea6cd2af9a45431095e1b6afc86a9b0b6812477d1a7539cf4d7c1c14e3c6\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "rente",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",27597,\"bf15c93d322218db33f9e8b48b8613fb1f0f3dfdd12acce058b8cd4588f7745a\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "jemini",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",65810,\"08396b2de4a33b381556495d5468a493af581a315ec51bf47eeac833bf54229a\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "utspinne",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",35453,\"b92572195e05c0b6369dc67c2440fdb4b3ab4090b4cbf0932fcce9d0f5d158d5\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "livende",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",111524,\"690b07eca8e87ff956b615736d3aa1d1190f04c5db6fe09ad024eacee7298e2c\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "dolle",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",38609,\"5bb222d3cb28cc4186e516aceb23cb04205dfac1b993e57c3aca12b511c1c11f\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "misfare",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",67662,\"c62cd1ddecb46446105badc2bc37129eac417c3365cac39ca0ce7af64594d661\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "vente",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",10905,\"a84b1a403bb635391f70af5cb273bfc8ce2c14c4efd4c5dbe037c46e63aa9523\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "driste",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",16079,\"2b3681c5565fbee887256b35b1b980cd38aeeaf7105ab40e77c304a98b36b373\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "fordriste",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",16907,\"25603800d3c8bd389b4012a982856814427fdc915439209ffe83b63d6fee8a92\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "forsnakke",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",16929,\"bb76b87cb59ccb522a169e0bd2aaf3955335d5a5dd2262b34e1270e787824457\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "forspise",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",70250,\"0733dee2bf868c87315d845e06c9e8f1977a59618d2c20660bededddd616d76f\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "fase",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",55486,\"4b0d14d72e42bce21c3a3b7ea589c8746c4a986353eb607228b9cc3f9a3cbaee\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "solidarisere",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",59938,\"11bafcbe6e80c2ee87a0d6800539796638ef9d07d3a43a9036442f95f243dc55\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "tarpeisk",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",50498,\"e94ffc5085f81cf2d4c46d05a7fa19cf128ecd2a33e8881b062076b20cff0e51\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "seksradet",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",22484,\"cb3225981b75b03ed514d359163001803a29b1b3f4302b914a5aab1f7c50505c\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "hartkorn",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",136997,\"b02bb0399b4ec1362b342caa9d289c5379d0c5ffb414d7404441d473689e8561\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "underordnende",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",5610,\"a37204ef298402e6a4dad7ec8703edc12201e32b8b270bede7c31e9be6447820\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "betakke",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",1947,\"37397a1fd97fad9bb53f32f2100bd27e07fa037269c52a11d722d11ab55a1b8c\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "anmarsj",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",5598,\"3b73314421ed694a1c234ab5db65499b959bbcfbfba0f06e5eda7a264c5cf82f\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "besyv",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",33712,\"7232d8bb6e26c1337e12bca9c6f680d2dc4504db765f7ca561fe6426bb27c37a\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "landsende",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",22109,\"96db7144442c6051ecd1e20afc7cb03fa87bec9875e11dfd6945c1b086b79006\",\"headword\",\"lemmas\",1]",
+      "scope": "shells",
+      "lemma": "halvveg",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",50035,\"6ca3d9e13735b5c9052850a3ea9fd5b85fcb071183ffd27503bef766210cfa97\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "samt",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",59669,\"35dabc9e439004fdf4920c84265adaa903a70327201e5d68559cbc3c4d3ab8a5\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "talefot",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",6413,\"79ec11b38a36f63924471c83bf4040a699361be39b27fab1bb7cc90eab24c2dc\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "blinde",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",24414,\"488dd79511eafe574d2043fc10f63e181af8561fb0488c6446d4421bdf27bd64\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "hui",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",62319,\"8382d9b9c0bf04d6220521dba60a6b29e86bade52b7d6762b453463c24f3c49c\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "tritt",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",100502,\"8028155f7cb731230c14dd1c672dab4eb27a9f901fd9262ee4dfcae7f740f743\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "pikk",
+      "verdict": "reject"
+    },
+    {
+      "id": "[\"ordbokene\",116922,\"5e72dffedc27b9dfa39192cb7b28c0aeb1c122449c37046d6a8eecec517010cf\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "kvinneside",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",27787,\"a0cc7c4f34fea766457d0c71764118058dc22b16793fc82cc9edaa2770b40e5f\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "jonsokblom",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",67409,\"979e15484546de39ba4eb23c2d81cc8e4d2c397f50d80f0a69568bcd60f49353\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "velberådd",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",52062,\"bf7f8afe1d2904210114eb1ec5a0b5cbed1a93758781a4926f026acae388a5cb\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "sjøbein",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",62344,\"6dadefe4a6db005437b2b69b3acee470d8b93bf3601148773f486b61f2c697bd\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "troende",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",41682,\"5ee9c50203960f49a065fd9d193615a7dfd9c3b21dd0ed1676cd088903ff402c\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "nåde",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",14727,\"e57f035d753089b62fb69a6f4b25d5c83604aea82101b8e6f562e8df0a28718b\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "fingerspiss",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",33751,\"fea52acda3f72c8d1be863e5a3b7d60b6cdc3d3cfa2e0a062c40b70c4c716f9d\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "landsplan",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",39062,\"365779477f1d95ec0d7543cbe0d47482648b73635641c5839e2a3d8a92c795ef\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "morderhånd",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",56524,\"29ce71a67e73c7c73e7b2403dd59eb809cf44f6c6459d6096314b2656aacc4fa\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "spøtt",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",32092,\"634197c1d52e253370247ab2567ed638bd43c415b6361d7717a279ba6436249d\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "krigsfot",
+      "verdict": "accept"
+    },
+    {
+      "id": "[\"ordbokene\",46672,\"b22f49b2c2e88d931353517e7bbacf5e6f4507625355c110f385b2f0d91c9717\",\"headword\",\"lemmas\",0]",
+      "scope": "shells",
+      "lemma": "provisjonsbasis",
+      "verdict": "accept"
+    }
+  ],
+  "reject": [
+    {
+      "id": "[\"ordbokene\",47683,\"c6339ae6de362d0564b6859adf82bdbd69fb673064af0e7d2e4c7db538bcf8c3\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'with på; account, awareness' mixes a usage note with an extra gloss."
+    },
+    {
+      "id": "[\"ordbokene\",50259,\"b29d4f7b6839407a5bd64ce0efc0352f7fd37467cc430086ac7a0e536c9cfc69\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'with particles' says nothing and the equivalent follows a disputed reference."
+    },
+    {
+      "id": "[\"ordbokene\",7355,\"b553accc4860fc7f1db702e99dff2563ed87be29959025dd0a752571692d4ce3\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'wooden plank' paraphrases the equivalent 'board'."
+    },
+    {
+      "id": "[\"ordbokene\",40843,\"6eee5b6982e8b2fbe375613cdbeea5cf5e600cbd8dce64691d14d50013bb0506\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'outermost point' paraphrases the equivalent 'verge'."
+    },
+    {
+      "id": "[\"ordbokene\",67662,\"c62cd1ddecb46446105badc2bc37129eac417c3365cac39ca0ce7af64594d661\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'what is awaited' paraphrases 'expectation'."
+    },
+    {
+      "id": "[\"ordbokene\",50035,\"6ca3d9e13735b5c9052850a3ea9fd5b85fcb071183ffd27503bef766210cfa97\",\"headword\",\"lemmas\",0]",
+      "reason": "'constantly' is given as the general sense of samt; the only evidence is the fixed phrase jamt og samt."
+    },
+    {
+      "id": "[\"ordbokene\",100502,\"8028155f7cb731230c14dd1c672dab4eb27a9f901fd9262ee4dfcae7f740f743\",\"headword\",\"lemmas\",0]",
+      "reason": "'pack' is an unsupported guess for an opaque alliterative element of 'pikk og pakk'."
+    },
+    {
+      "id": "[\"ordbokene\",8209,\"adf913e581337f246199d47c292f49a3d37754f2118e698dbd0bbd89ce97d419\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'reflexive; plants' contradicts a noun headword."
+    },
+    {
+      "id": "[\"ordbokene\",28834,\"b7bd811ea7bd4db358326a27a0baf164b58c187d162d9d71866ae80d113ddba1\",\"headword\",\"lemmas\",0]",
+      "reason": "'form unripe fruit' is unsupported by the source and the label restates it."
+    },
+    {
+      "id": "[\"ordbokene\",54850,\"cf2aea4c147a5dcc33da71528dbff14cb5d297b4dafe1f7ec4e7cf5a8df8a5f5\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'in secret' restates the equivalent 'secrecy'."
+    },
+    {
+      "id": "[\"ordbokene\",47434,\"dda9b0829b606606d5ce75aee27a948ebcc205a96a2dd439facd0a3d3cabb9db\",\"headword\",\"lemmas\",0]",
+      "reason": "Translates the expression 'ride ranke' as 'knee ride' instead of the word; label paraphrases it."
+    },
+    {
+      "id": "[\"ordbokene\",13158,\"37266bec8a0cd0d4a5fbda7e3afaaf93489487b050ab92d139e73e330d8f57dd\",\"headword\",\"lemmas\",0]",
+      "reason": "Label \"at one's best\" paraphrases the equivalent 'prime'."
+    },
+    {
+      "id": "[\"ordbokene\",29542,\"1ba8fe3077ff7765ed7bb00751b96b5730b5b5f76e7de6984f8498a6dca2c539\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'act of recognizing' paraphrases 'recognition'."
+    },
+    {
+      "id": "[\"ordbokene\",24162,\"6c3bea6e041ba892fce4108e8c390c8a9baf5039c231dad50e2c0341cee1a793\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'large quantity' restates 'large number'."
+    },
+    {
+      "id": "[\"ordbokene\",17251,\"9b9301838a8afc38650af55c529d0f560c260a42d178c1553afc032ce3d2aea7\",\"headword\",\"lemmas\",1]",
+      "reason": "Label 'lead, head start' paraphrases 'advance'."
+    },
+    {
+      "id": "[\"ordbokene\",17251,\"9b9301838a8afc38650af55c529d0f560c260a42d178c1553afc032ce3d2aea7\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'lead, head start' paraphrases 'advance'."
+    },
+    {
+      "id": "[\"ordbokene\",59209,\"ad230c542d02305b603f5395bc133c185cedf81a7708df6de41bd5c0ed279de7\",\"headword\",\"lemmas\",0]",
+      "reason": "Label 'in particular-ness' is not a sense label."
+    },
+    {
+      "id": "[\"ordbokene\",2122,\"05d8e202861e529fce962755e03fd138d000799e33ad10902925729f56669e98\",\"headword\",\"lemmas\",0]",
+      "reason": "'solemnly' contradicts the label 'approaching on foot' and has no source support."
+    }
+  ]
+}

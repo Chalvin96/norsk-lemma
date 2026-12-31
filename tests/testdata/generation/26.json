@@ -1,0 +1,226 @@
+{
+  "article_id": 26,
+  "packet": {
+    "approved_loanwords": [],
+    "article_id": 26,
+    "concepts": {
+      "lat.": {
+        "class": "language",
+        "expansion": "latin"
+      }
+    },
+    "etymology": [
+      "fra latin"
+    ],
+    "headword": [
+      "abdomen"
+    ],
+    "is_fixed_expression": false,
+    "meanings": [
+      {
+        "definition_id": 3,
+        "examples": [],
+        "explanations": [],
+        "meaning_id": "0",
+        "meanings": [
+          {
+            "definition_id": 2,
+            "examples": [],
+            "explanations": [
+              "⟪1|buk⟫, ⟪2|underliv⟫"
+            ],
+            "meaning_id": "0/0",
+            "meanings": [],
+            "read_only": []
+          },
+          {
+            "definition_id": 4,
+            "examples": [],
+            "explanations": [
+              "⟪1|bakkropp⟫ hos leddyr og insekt"
+            ],
+            "meaning_id": "0/1",
+            "meanings": [],
+            "read_only": []
+          }
+        ],
+        "read_only": []
+      }
+    ],
+    "pos": [
+      "NOUN",
+      "Neuter"
+    ],
+    "slots": [
+      {
+        "id": "[\"ordbokene\",26,\"0d6506b24abc8dba37a95003e462fffd29af05b97d3e2a5e813c6e0d1c696f34\",\"definition\",\"0/0\",0]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "buk"
+          },
+          {
+            "marker": 2,
+            "role": "english_anchor",
+            "source": "underliv"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 8020,
+            "capped": false,
+            "definition_id": 2,
+            "etymology": [
+              "norrønt búkr"
+            ],
+            "headword": [
+              "buk"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [
+                  {
+                    "clarification": "",
+                    "quote": "hestene stod i vann til buken"
+                  }
+                ],
+                "explanations": [
+                  "underside eller nederste del av kropp på dyr"
+                ],
+                "meaning_id": "0/0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "d265750dd89a6fc0ecced7d219d12e70db9b8ae0fc292db9fe20d72dd4b3b8d3"
+          },
+          {
+            "article_id": 64351,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [],
+            "headword": [
+              "underliv"
+            ],
+            "meanings": [
+              {
+                "definition_id": 3,
+                "examples": [],
+                "explanations": [],
+                "meaning_id": "0",
+                "meanings": [
+                  {
+                    "definition_id": 2,
+                    "examples": [],
+                    "explanations": [
+                      "området rundt de ytre kjønnsorganene",
+                      "⟪1|skritt⟫, ⟪2|skrev⟫"
+                    ],
+                    "meaning_id": "0/0",
+                    "meanings": [],
+                    "read_only": []
+                  },
+                  {
+                    "definition_id": 4,
+                    "examples": [],
+                    "explanations": [
+                      "kvinnens indre og ytre kjønnsorganer"
+                    ],
+                    "meaning_id": "0/1",
+                    "meanings": [],
+                    "read_only": []
+                  },
+                  {
+                    "definition_id": 5,
+                    "examples": [],
+                    "explanations": [
+                      "⟪1|liv⟫ til å ha under annet klesplagg"
+                    ],
+                    "meaning_id": "0/2",
+                    "meanings": [],
+                    "read_only": []
+                  }
+                ],
+                "read_only": []
+              }
+            ],
+            "source_hash": "fc23e71e9c79fb59b9de9da29ca1288b51dd7fc4b3202876eb0d3178bf531f7d"
+          }
+        ],
+        "text": "⟪1|buk⟫, ⟪2|underliv⟫"
+      },
+      {
+        "id": "[\"ordbokene\",26,\"0d6506b24abc8dba37a95003e462fffd29af05b97d3e2a5e813c6e0d1c696f34\",\"definition\",\"0/1\",0]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "bakkropp"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 4157,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [],
+            "headword": [
+              "bakkropp"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [],
+                "explanations": [
+                  "bakre del av kroppen på dyr, fly og lignende"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "4c2c55772fe3f966125e619aaaf55ed02a7227fd926847c77e870c5bd59b1d4f"
+          }
+        ],
+        "text": "⟪1|bakkropp⟫ hos leddyr og insekt"
+      }
+    ]
+  },
+  "response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",26,\"0d6506b24abc8dba37a95003e462fffd29af05b97d3e2a5e813c6e0d1c696f34\",\"definition\",\"0/0\",0]",
+        "en": null,
+        "reason": "pending: target conflict"
+      },
+      {
+        "id": "[\"ordbokene\",26,\"0d6506b24abc8dba37a95003e462fffd29af05b97d3e2a5e813c6e0d1c696f34\",\"definition\",\"0/1\",0]",
+        "en": "the ⟪1|abdomen⟫ of arthropods and insects",
+        "reason": null
+      }
+    ]
+  },
+  "rendered": {
+    "[\"ordbokene\",26,\"0d6506b24abc8dba37a95003e462fffd29af05b97d3e2a5e813c6e0d1c696f34\",\"definition\",\"0/0\",0]": {
+      "text": null,
+      "reason": "pending: target conflict",
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",26,\"0d6506b24abc8dba37a95003e462fffd29af05b97d3e2a5e813c6e0d1c696f34\",\"definition\",\"0/1\",0]": {
+      "text": "the abdomen of arthropods and insects",
+      "reason": null,
+      "spans": [
+        [
+          4,
+          11
+        ]
+      ],
+      "headword": null
+    }
+  }
+}

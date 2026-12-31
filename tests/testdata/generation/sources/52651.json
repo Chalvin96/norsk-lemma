@@ -1,0 +1,160 @@
+{
+  "article_id": 52651,
+  "submitted": "2023-07-24 07:09:38",
+  "suggest": [
+    "skattøre"
+  ],
+  "lemmas": [
+    {
+      "added_norm": false,
+      "final_lexeme": "øre",
+      "hgno": 0,
+      "id": 60724,
+      "inflection_class": "m., n.",
+      "initial_lexeme": "skatt",
+      "lemma": "skattøre",
+      "paradigm_info": [
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "skattøre"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "skattøren"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "skattøre"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "skattørene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 580,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Masc"
+          ],
+          "to": null
+        },
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "skattøre"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "skattøret"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "skattøre"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "skattørene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 683,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Neuter"
+          ],
+          "to": null
+        }
+      ],
+      "split_inf": false
+    }
+  ],
+  "body": {
+    "etymology": [
+      {
+        "type_": "etymology_reference",
+        "content": "$ $",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "jf"
+          },
+          {
+            "type_": "article_ref",
+            "article_id": 42755,
+            "lemmas": [
+              {
+                "type_": "lemma",
+                "hgno": 2,
+                "id": 82108,
+                "lemma": "øre"
+              }
+            ],
+            "definition_id": null
+          }
+        ]
+      }
+    ],
+    "definitions": [
+      {
+        "type_": "definition",
+        "elements": [
+          {
+            "type_": "explanation",
+            "content": "skatteprosent som den kommunale inntektsskatten beregnes etter",
+            "items": []
+          }
+        ],
+        "id": 2,
+        "sub_definition": false
+      }
+    ]
+  },
+  "author": "14",
+  "edit_state": "Eksisterende",
+  "referers": [
+    {
+      "article_id": 42755,
+      "hgno": 2,
+      "lemma": "øre"
+    },
+    {
+      "article_id": 52626,
+      "hgno": 0,
+      "lemma": "skatteprosent"
+    }
+  ],
+  "status": 8,
+  "updated": "2024-12-18 07:05:46"
+}

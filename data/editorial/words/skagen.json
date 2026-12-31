@@ -1,0 +1,64 @@
+{
+  "editorial_id": 30,
+  "lemma": "Skagen",
+  "pos": "NOUN",
+  "primary_translation": "Skagen",
+  "word_forms": [
+    {
+      "word_form": "Skagen",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"skA:$g@n",
+          "ipa": "ˈskɑːgən",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Skagens",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "by lengst nord på Jylland i Danmark",
+      "translation": "Skagen, a town at the northern tip of Jutland in Denmark",
+      "examples": [
+        {
+          "no": "Vi leide et hus i Skagen.",
+          "en": "We rented a house in Skagen."
+        }
+      ],
+      "sense": "Danish town"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "e27b3b1f54dc.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e27b3b1f54dc.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e27b3b1f54dc.mp3",
+      "text": "Skagen",
+      "source": "generated",
+      "content_sha256": "7dfcceead62995e47f49d70c1a2669a1a55878c150d9811700b86a01593788ae",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

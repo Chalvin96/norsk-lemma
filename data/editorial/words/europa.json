@@ -1,0 +1,64 @@
+{
+  "editorial_id": 15,
+  "lemma": "Europa",
+  "pos": "NOUN",
+  "primary_translation": "Europe",
+  "word_forms": [
+    {
+      "word_form": "Europa",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "E*u0$\"ru:$pA",
+          "ipa": "æ͡ʉˈruːpɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Europas",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "verdensdel vest for Asia",
+      "translation": "Europe, a continent west of Asia",
+      "examples": [
+        {
+          "no": "Vi reiste med tog gjennom Europa.",
+          "en": "We travelled through Europe by train."
+        }
+      ],
+      "sense": "continent"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9385c3de0da6.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9385c3de0da6.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9385c3de0da6.mp3",
+      "text": "Europa",
+      "source": "generated",
+      "content_sha256": "151651dc52efe5f5e345e09caa66e2763df105babbbd0c4f7ef4fb52d73af74e",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "editorial_id": 36,
+  "lemma": "blogginnlegg",
+  "pos": "NOUN",
+  "primary_translation": "blog post",
+  "word_forms": [
+    {
+      "word_form": "blogginnlegg",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"blO$gIn$%lEg",
+          "ipa": "ˈblɔgɪnˌlɛg",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "blogginnlegget",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "blogginnlegga",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "blogginnleggene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "tekst publisert som et eget innlegg på en blogg",
+      "translation": "text published as a separate post on a blog",
+      "examples": [
+        {
+          "no": "Jeg leste et blogginnlegg om mat.",
+          "en": "I read a blog post about food."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "b15e425b91bd.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b15e425b91bd.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b15e425b91bd.mp3",
+      "text": "blogginnlegg",
+      "source": "generated",
+      "content_sha256": "e096a4d7fbad805013ebcb09d2c65308aa501573ce709d0446e06a720bf1aba2",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

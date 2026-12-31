@@ -1,0 +1,86 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+usage() {
+  echo 'Usage: scripts/sync_public_mirror [--dry-run | --check] [<ref>]' >&2
+  echo '' >&2
+  echo 'Exports the tree of <ref> (default origin/main) from private norsk-lexicon' >&2
+  echo 'with its committed export-ignore attributes, gitleaks-scans the export, and' >&2
+  echo 'checks it against private-infrastructure rules and .public-mirror/denylist.txt.' >&2
+  echo 'It then replaces the tree of a shallow clone of the public norsk-lemma default' >&2
+  echo 'branch with the export, commits it squashed, and pushes it directly. Nothing is' >&2
+  echo 'cloned, committed, or pushed when a check fails. --check stops after the checks' >&2
+  echo 'without touching the network. --dry-run stops after the mirror commit and' >&2
+  echo 'prints the diff stat. NORSK_LEMMA_MIRROR_URL overrides the mirror remote; SSH' >&2
+  echo 'authentication comes from GIT_SSH_COMMAND.' >&2
+  exit 2
+}
+
+mode=sync
+positional=()
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --dry-run) mode=dry-run ;;
+    --check) mode=check ;;
+    -h|--help) usage ;;
+    -*) usage ;;
+    *) positional+=("$1") ;;
+  esac
+  shift
+done
+[[ ${#positional[@]} -le 1 ]] || usage
+ref=${positional[0]:-origin/main}
+
+# Explicit repository mapping: private Chalvin96/norsk-lexicon -> public Chalvin96/norsk-lemma.
+mirror_url=${NORSK_LEMMA_MIRROR_URL:-git@github.com:Chalvin96/norsk-lemma.git}
+script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+repo_root=$(git rev-parse --show-toplevel)
+denylist="$repo_root/.public-mirror/denylist.txt"
+python_bin=${PYTHON:-python3}
+
+commit_sha=$(git -C "$repo_root" rev-parse --verify "$ref^{commit}")
+short_sha=$(git -C "$repo_root" rev-parse --short "$commit_sha")
+subject="Sync private norsk-lexicon $short_sha"
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+export_tree="$work/export"
+mirror="$work/mirror"
+mkdir "$export_tree"
+
+git -C "$repo_root" archive --format=tar "$commit_sha" | tar -x -C "$export_tree"
+"$python_bin" "$script_dir/check_gitleaks.py" --root "$export_tree"
+echo "gitleaks: no findings in $short_sha"
+"$python_bin" "$script_dir/check_public_export.py" --root "$export_tree" \
+  --denylist "$denylist" --require-denylist
+echo "public export check: no findings in $short_sha"
+
+if [[ $mode == check ]]; then
+  exit 0
+fi
+
+mirror_default=$(git ls-remote --symref "$mirror_url" HEAD | sed -n 's|^ref: refs/heads/\(.*\)[[:space:]]HEAD$|\1|p')
+if [[ -z $mirror_default ]]; then
+  echo 'Could not resolve the mirror default branch' >&2
+  exit 1
+fi
+
+git clone --quiet --depth 1 --branch "$mirror_default" "$mirror_url" "$mirror"
+mirror_base=$(git -C "$mirror" rev-parse HEAD)
+find "$mirror" -mindepth 1 -maxdepth 1 -not -name .git -exec rm -rf {} +
+cp -a "$export_tree/." "$mirror/"
+git -C "$mirror" add -A
+if git -C "$mirror" diff --cached --quiet; then
+  echo "Nothing to sync: the mirror already matches $ref"
+  exit 0
+fi
+git -C "$mirror" commit --quiet -m "$subject"
+
+if [[ $mode == dry-run ]]; then
+  git -C "$mirror" diff --stat "$mirror_base" HEAD
+  echo "Dry run: $subject committed onto $mirror_default; nothing pushed"
+  exit 0
+fi
+
+git -C "$mirror" push --quiet origin "HEAD:$mirror_default"
+echo "$subject pushed to $mirror_default"

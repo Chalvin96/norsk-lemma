@@ -1,0 +1,64 @@
+{
+  "editorial_id": 127,
+  "lemma": "Sørlandet",
+  "pos": "NOUN",
+  "primary_translation": "Southern Norway",
+  "word_forms": [
+    {
+      "word_form": "Sørlandet",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"s2:r$%lA$n@",
+          "ipa": "ˈsøːrˌlɑnə",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "Sørlandets",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "landsdel lengst sør i Norge, som omfatter Agder",
+      "translation": "Southern Norway, the southernmost region of Norway, comprising Agder",
+      "examples": [
+        {
+          "no": "Vi leier en hytte på Sørlandet.",
+          "en": "We are renting a cabin in Southern Norway."
+        }
+      ],
+      "sense": "Agder region"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "abf4365d0ab3.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/abf4365d0ab3.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/abf4365d0ab3.mp3",
+      "text": "Sørlandet",
+      "source": "generated",
+      "content_sha256": "0deb9c80632715beca43efcdecd0cb03e2d9ca8ae9c3be1e2a5766ef7a7c5b2e",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

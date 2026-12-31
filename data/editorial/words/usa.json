@@ -1,0 +1,64 @@
+{
+  "editorial_id": 109,
+  "lemma": "USA",
+  "pos": "NOUN",
+  "primary_translation": "United States",
+  "word_forms": [
+    {
+      "word_form": "USA",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "%}:$@$\"sA:",
+          "ipa": "ˌʉːəˈsɑː",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "USAs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Nord-Amerika; forkorting for Amerikas forente stater",
+      "translation": "United States, a country in North America, abbreviated as USA",
+      "examples": [
+        {
+          "no": "Hun studerer i USA.",
+          "en": "She studies in the United States."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9d8fcd04a4b7.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9d8fcd04a4b7.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9d8fcd04a4b7.mp3",
+      "text": "USA",
+      "source": "generated",
+      "content_sha256": "0d7bcdc3fd4a2ed6309fea26a495eff40e77046aaa9bfbf13595135dbbd4a426",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "article_id": 53063,
+  "submitted": "2023-08-07 05:11:32",
+  "suggest": [
+    "skjeppe"
+  ],
+  "lemmas": [
+    {
+      "added_norm": false,
+      "final_lexeme": "skjeppe",
+      "hgno": 0,
+      "id": 61169,
+      "inflection_class": "m1, f1",
+      "lemma": "skjeppe",
+      "paradigm_info": [
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "skjeppe"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "skjeppen"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "skjepper"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "skjeppene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 566,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Masc"
+          ],
+          "to": null
+        },
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "skjeppe"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "skjeppa"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "skjepper"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "skjeppene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 762,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Fem"
+          ],
+          "to": null
+        }
+      ],
+      "split_inf": false
+    }
+  ],
+  "body": {
+    "etymology": [
+      {
+        "type_": "etymology_reference",
+        "content": "$ $",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "norr."
+          },
+          {
+            "type_": "usage",
+            "items": [],
+            "text": "skeppa"
+          }
+        ]
+      },
+      {
+        "type_": "etymology_reference",
+        "content": "$ med $",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "besl"
+          },
+          {
+            "type_": "article_ref",
+            "article_id": 52502,
+            "lemmas": [
+              {
+                "type_": "lemma",
+                "hgno": 2,
+                "id": 60557,
+                "lemma": "skap"
+              }
+            ],
+            "definition_id": null
+          }
+        ]
+      }
+    ],
+    "definitions": [
+      {
+        "type_": "definition",
+        "elements": [
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "gammelt kornmål av varierende omfang, i middelalderen fra 24,3 til 32,4 l, senere ca. 17, 5 l ($ tønne)",
+                "items": [
+                  {
+                    "type_": "fraction",
+                    "items": [],
+                    "denominator": "8",
+                    "numerator": "1"
+                  }
+                ]
+              }
+            ],
+            "id": 2,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "målekar som rommer en $",
+                "items": [
+                  {
+                    "type_": "article_ref",
+                    "article_id": 53063,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 61169,
+                        "lemma": "skjeppe"
+                      }
+                    ],
+                    "definition_id": 2,
+                    "definition_order": 1
+                  }
+                ]
+              },
+              {
+                "type_": "sub_article",
+                "article_id": 103800,
+                "lemmas": [
+                  "[sette|stille] sitt lys under en skjeppe"
+                ],
+                "article": {
+                  "type_": "article",
+                  "article_id": 103800,
+                  "lemmas": [
+                    {
+                      "type_": "lemma",
+                      "hgno": 0,
+                      "id": 1144927,
+                      "lemma": "[sette|stille] sitt lys under en skjeppe"
+                    }
+                  ],
+                  "body": {
+                    "definitions": [
+                      {
+                        "type_": "definition",
+                        "elements": [
+                          {
+                            "type_": "explanation",
+                            "content": "la være å vise hvor flink $ dyktig en er",
+                            "items": [
+                              {
+                                "type_": "entity",
+                                "id": "el"
+                              }
+                            ]
+                          }
+                        ],
+                        "id": 2,
+                        "sub_definition": false
+                      }
+                    ]
+                  },
+                  "article_type": "SUB_ARTICLE",
+                  "author": "14",
+                  "dict_id": "BM",
+                  "frontpage": false,
+                  "latest_status": 8,
+                  "owner": "179",
+                  "properties": {
+                    "edit_state": "Eksisterende"
+                  },
+                  "referenced_by": [
+                    {
+                      "art_id": 36300,
+                      "hgno": 1,
+                      "word_form": "lys"
+                    },
+                    {
+                      "art_id": 53063,
+                      "hgno": 0,
+                      "word_form": "skjeppe"
+                    }
+                  ],
+                  "updated": null,
+                  "version": 4,
+                  "word_class": "EXPR"
+                },
+                "intro": {
+                  "content": "",
+                  "items": []
+                },
+                "status": null
+              }
+            ],
+            "id": 4,
+            "sub_definition": false
+          }
+        ],
+        "id": 3,
+        "sub_definition": false
+      }
+    ]
+  },
+  "to_index": [
+    "skeppa"
+  ],
+  "author": "14",
+  "edit_state": "Eksisterende",
+  "referers": [
+    {
+      "article_id": 1203,
+      "hgno": 0,
+      "lemma": "åtting"
+    },
+    {
+      "article_id": 39787,
+      "hgno": 1,
+      "lemma": "mæle"
+    },
+    {
+      "article_id": 124075,
+      "hgno": 0,
+      "lemma": "offerskjeppe"
+    },
+    {
+      "article_id": 53063,
+      "hgno": 0,
+      "lemma": "skjeppe"
+    }
+  ],
+  "status": 8,
+  "updated": "2024-10-08 08:04:36"
+}

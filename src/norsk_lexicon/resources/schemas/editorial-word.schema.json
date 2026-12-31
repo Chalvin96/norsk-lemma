@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Editorial word",
+  "description": "One Editorial word in data/editorial/words/. Entries with a 'prop' word form are place names: every definition translation must start with primary_translation (the English name), a comma and a space, then a description, e.g. 'China, a country in East Asia'. The loader enforces that rule.",
+  "type": "object",
+  "properties": {
+    "editorial_id": {
+      "description": "Permanent id of this word inside the Editorial source. Never renumbered or reused; list every id in data/editorial/words/ids.lock.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "lemma": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "pos": {
+      "enum": [
+        "NOUN",
+        "VERB",
+        "ADJ",
+        "ADV",
+        "PREP",
+        "PRON",
+        "CONJ",
+        "INTERJ",
+        "DET",
+        "NUM",
+        "EXPR",
+        "UNKNOWN"
+      ]
+    },
+    "hgno": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "is_sub_article": {
+      "type": "boolean"
+    },
+    "primary_translation": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "word_forms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "word_form": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "tags_json": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "minItems": 0
+          },
+          "pronunciation": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "ipa",
+                "source"
+              ],
+              "properties": {
+                "ipa": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "tone": {
+                  "enum": [
+                    1,
+                    2,
+                    null
+                  ]
+                },
+                "sampa": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "tone_status": {
+                  "enum": [
+                    "known",
+                    "none",
+                    "unknown"
+                  ]
+                },
+                "tone_label": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "needs_review": {
+                  "type": "boolean"
+                },
+                "prosody_trusted": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "word_form",
+          "tags_json"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "definitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "translation": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "no": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "en": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "no",
+                "en"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          },
+          "sense": {
+            "description": "Panel-reviewed English sense label, or null when no distinguishing label is needed.",
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\S+(?:\\s+\\S+){0,3}$"
+          }
+        },
+        "required": [
+          "text",
+          "translation"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "cross_reference": {
+      "description": "The full word this entry abbreviates or points to: an Ordbøkene article ({article_id, lemma}) or another Editorial word ({editorial_id, lemma}).",
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "article_id": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2147483647
+            },
+            "lemma": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "article_id",
+            "lemma"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "editorial_id": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2147483647
+            },
+            "lemma": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "editorial_id",
+            "lemma"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "audio": {
+      "description": "Lemma recordings for the word, in the same shape as the exported lemma audio clips.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "provider",
+          "voice",
+          "language_code",
+          "format",
+          "file",
+          "path",
+          "url",
+          "text",
+          "source",
+          "content_sha256"
+        ],
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "provider": {
+            "type": "string"
+          },
+          "voice": {
+            "type": "string"
+          },
+          "language_code": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "content_sha256": {
+            "type": "string"
+          },
+          "pronunciation_source": {
+            "type": "string"
+          },
+          "tone_status": {
+            "type": "string"
+          },
+          "tone": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "editorial_id",
+    "lemma",
+    "pos",
+    "primary_translation",
+    "word_forms",
+    "definitions"
+  ],
+  "additionalProperties": false
+}

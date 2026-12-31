@@ -10,8 +10,25 @@ data/articles/*
 !data/articles/.gitkeep
 data/export/audio/*
 !data/export/audio/.gitkeep
+!data/export/audio/manifest-google-*/
 /data/nb_uttale_leksika
 /data/nb_uttale_tillegg
 .playwright-mcp/
 
 /data/cache/
+
+/data/export/*
+!/data/export/audio/
+/data/english/generated/
+/node_modules/
+/data/published-article-list.json
+/data/.fetch-*
+
+/data/english/.store.lock
+/data/pronunciation/.lock
+
+# Atomic-write temporary leftovers
+.*.tmp
+/data/english/.*.jsonl.*
+/data/english/.*.json.gz.*
+/data/pronunciation/.*.jsonl.*

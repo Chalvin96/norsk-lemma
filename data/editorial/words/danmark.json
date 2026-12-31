@@ -1,0 +1,64 @@
+{
+  "editorial_id": 21,
+  "lemma": "Danmark",
+  "pos": "NOUN",
+  "primary_translation": "Denmark",
+  "word_forms": [
+    {
+      "word_form": "Danmark",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"dAn$%mArk",
+          "ipa": "ˈdɑnˌmɑrk",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "Danmarks",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Norden sør for Norge og Sverige",
+      "translation": "Denmark, a Nordic country south of Norway and Sweden",
+      "examples": [
+        {
+          "no": "Vi tar ferja til Danmark.",
+          "en": "We are taking the ferry to Denmark."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "e8791dcbe401.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e8791dcbe401.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e8791dcbe401.mp3",
+      "text": "Danmark",
+      "source": "generated",
+      "content_sha256": "798fd106ff966028457ad1cf277d6405e75ee6be4e9d187dfb31a550109b5240",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

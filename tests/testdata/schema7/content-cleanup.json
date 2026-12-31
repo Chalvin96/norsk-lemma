@@ -1,0 +1,23 @@
+{
+  "english_cells_pruned": 45,
+  "freshness_rebindings": [
+    {
+      "identity": "[\"ordbokene\",12272,\"129a2df577ee6a3c81e7b3c106b7136c5fe9fbb3023d50bca662b62a543b738d\",\"definition\",\"0\",0]",
+      "before": "2f43e752e1576985ec20afc57ad0a2eaaf79c66b914ff4738735116f2bbd3417",
+      "after": "0acd829eefc218f09a4a564d940c03bfafa4025a178f2016d0d7c2a0de761560"
+    },
+    {
+      "identity": "[\"ordbokene\",10998,\"2eb22f0bd0d7ecf0e813bf28aab60b07fd30293aa29926a7d7bf3d70672ce609\",\"definition\",\"0/1\",1]",
+      "before": "983d188f68a5c3a44f56dd659e7624e7e40eb39a8fe112c6703338bbe5a30674",
+      "after": "665a4cd376a9966150fb5c567090447bd4839c25b35797d49468e8c6cb4ab521"
+    }
+  ],
+  "selections": {
+    "data/editorial/aliases.csv": [],
+    "data/vendor/kelly/senses.csv": []
+  },
+  "evidence_rows_pruned": {
+    "tests/testdata/schema7/restatement-cleanup.tsv": 0,
+    "tests/testdata/schema7/label-case-cleanup.tsv": 0
+  }
+}

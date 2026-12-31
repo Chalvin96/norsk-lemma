@@ -1,115 +1,96 @@
-# Data Sources and Attribution
+# Data sources and attribution
 
-## Ordbøkene (Bokmålsordboka)
+See [LICENSE-DATA.md](../LICENSE-DATA.md) for the consolidated data license summary
+and [data-governance.md](data-governance.md) for external provider terms, retention,
+and training policies.
 
-The article JSON files in `data/articles/` are derived from the official Norwegian
-dictionaries published by Universitetet i Bergen and Språkrådet.
+## Ordbøkene (Bokmålsordboka and Norsk ordbank)
 
-- **Source:** https://ordbokene.no / https://ord.uib.no
+The Norwegian article data comes from the official dictionaries published by
+Universitetet i Bergen and Språkrådet. Inflection tables come from **Norsk ordbank**,
+also published by Universitetet i Bergen and Språkrådet under CC BY 4.0.
+
+- **Dictionary source:** https://ordbokene.no / https://ord.uib.no
+- **Inflection source:** Norsk ordbank (https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-5/)
 - **API:** https://ord.uib.no/api/
-- **License:** CC BY 4.0; preserve the attribution in `NOTICE`.
+- **License:** CC BY 4.0; preserve the Bokmålsordboka and Norsk ordbank attribution in
+  `NOTICE` and `LICENSE-DATA.md`.
 
-The article cache retains the upstream definitions, inflections, examples, and
-cross-references. Translation, pronunciation, frequency, and audio fields are
-project enrichments and are not part of the upstream dictionary data.
+The article cache keeps the upstream definitions, inflections, examples and
+cross-references. Pronunciation, English and audio metadata are project enrichments,
+not upstream data.
 
-## NB Uttale — Norwegian Pronunciation Lexicon
+## NB Uttale
 
-The pronunciation data (IPA, SAMPA, pitch accent) added by the enrichment pipeline
-comes from NB Uttale, produced by the Norwegian Language Bank
-(Nasjonalbiblioteket / Språkbanken). NB Uttale extends the original NST
-(Nordisk Språkteknologi) pronunciation lexicon with corrections and new entries.
+IPA, SAMPA and pitch accent come from NB Uttale, produced by the Norwegian Language
+Bank (Nasjonalbiblioteket / Språkbanken). NB Uttale extends the NST (Nordisk
+Språkteknologi) pronunciation lexicon with corrections and new entries. Download
+instructions are in [Running the pipeline](pipeline.md#required-pronunciation-files).
 
 ### nb_uttale_leksika
 
 - **File used:** `e_written_pronunciation_lexicon.csv` (East Norwegian, written form)
-- **Entries:** ~708,000 wordforms with pre-computed IPA, SAMPA, and NoFAbet
-- **Dialect:** East Norwegian (standard Bokmål pronunciation, Oslo region)
+- **Entries:** about 708,000 word forms with IPA, SAMPA and NoFAbet
 - **Source:** https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-79/
-- **License:** CC0 1.0 Universal (public domain)
+- **License:** CC0 1.0 Universal
 - **Citation:** Pettersen, M. et al. "NB Uttale: A Norwegian Pronunciation Lexicon
   with Dialect Variation." LREC-COLING 2024.
 
-Entries from this file appear as `"source": "nb_uttale"` for exact wordform matches.
+### nb_uttale_tillegg
 
-### nb_uttale_tillegg (supplementary package)
-
-- **Files used:** `newwords_2022.csv` (25,500 entries added 2022) and `conversion.py`
-  (NoFAbet → IPA/SAMPA conversion rules, ported inline into the enrichment script)
+- **Files used:** `newwords_2022.csv` (about 25,500 entries added in 2022) and the
+  NoFAbet conversion rules in `conversion.py`, ported into the enrichment code
 - **Source:** https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-79/
-- **License:** CC0 1.0 Universal (public domain)
-
-Entries from `newwords_2022.csv` appear as `"source": "nb_uttale_newwords"`.
+- **License:** CC0 1.0 Universal
 
 ## nb-g2p
 
-`nb-g2p` is used in the enrichment pipeline when a wordform is not found directly in
-NB Uttale or the NB Uttale supplementary newwords list.
-
-1. **Fallback transcription** — predicts NoFAbet tokens for single-token inflected
-   forms and compounds directly from spelling, then the pipeline converts those tokens
-   to IPA and extracts tone from the NoFAbet stress digit.
-
-Unlike the previous OBT-based flow, this fallback does not require a separate HTTP
-service or Docker image.
-
-The pipeline does not send multiword expressions or Ordbokene bracket alternatives to
-`nb-g2p`; those forms remain unresolved unless a lexical source has an exact match.
+`nb-g2p` is the model fallback for single-token word forms that NB Uttale lacks.
 
 - **Source:** https://github.com/NationalLibraryOfNorway/sprakbanken-nb-g2p
-- **Authors:** National Library of Norway / Sprakbanken
-- **License:** See upstream project metadata
-- **Runtime note:** uses Phonetisaurus/OpenFST under the hood. The current NB model
-  path is CPU-only; this repo batches fallback calls per article, then serializes each
-  batch because the library is not thread-safe.
+- **Authors:** National Library of Norway / Språkbanken
+- **License:** CC0 1.0 Universal
 
-Entries resolved through this fallback appear as `"source": "nb_g2p"` and are marked
-`prosody_trusted=false` and `needs_review=true`. If the model output lacks tone 1 or
-tone 2, the entry uses `"tone": null` and `"tone_status": "unknown"`.
+Its entries have `"source": "nb_g2p"`. See
+[the pronunciation pipeline](pronunciation-pipeline.md#nb-g2p-fallback) for how it
+is used.
 
 ## Google Cloud Text-to-Speech
 
-MP3 audio files in `data/export/audio/` are synthesized using Google Cloud
-Text-to-Speech with the `nb-NO-Chirp3-HD-Aoede` (Chirp3-HD) voice.
+MP3 audio is synthesized with Google Cloud Text-to-Speech, voice
+`nb-NO-Chirp3-HD-Aoede` (Chirp 3: HD voices), as 24 kHz MP3 from Ordbøkene lemma text.
+Audio is distributed as a separate release artifact (`norsk-lemma-audio-google-<tag>.tar.gz`),
+never inside the CC BY 4.0 dictionary archive; dictionary entries carry only links to the
+recordings and SHA-256 checksums.
 
 - **Provider:** Google LLC
-- **Voice:** `nb-NO-Chirp3-HD-Aoede`
-- **Format:** MP3, 24 kHz
-- **Usage terms:** Subject to [Google Cloud TTS Terms of Service](https://cloud.google.com/text-to-speech/terms)
-- **Note:** Audio files are generated from Ordbokene lemma text and are
-  distributed as a separate release artifact. The synthesis process is
-  documented in `scripts/generate_audio.py`.
+- **Service terms:** [Google Cloud Service Specific Terms](https://cloud.google.com/terms/service-terms)
+- **Voice documentation:** [Chirp 3: HD voices](https://cloud.google.com/text-to-speech/docs/chirp3-hd)
+- **License status:** **NOT CC BY 4.0.** Google Cloud's Service Specific Terms bar
+  using the output to build a similar or competing product or model. An under-18
+  restriction may also apply; see [LICENSE-DATA.md](../LICENSE-DATA.md). Do not relabel or redistribute
+  Chirp 3 HD audio under CC BY 4.0.
 
-Audio metadata (provider, voice, file hash, tone) is embedded in each
-`data/export/lemma/*.json` entry under `lemmas[*].audio`.
+## English translations
 
-## English Translations
+English headword glosses, definition glosses and example translations are project
+enrichments, not upstream dictionary text. English has `generated` or `editorial`
+provenance. Generated English is produced by the model panel
+described in [generation](generation.md). Values may come from several generation
+and review passes, so do not attribute every translation to one model or run.
 
-English headword glosses, definition glosses, and example translations are
-project-generated enrichments. The pipeline defaults to
-`google/gemini-2.5-flash-lite`, but values may come from later review and
-correction passes, and the export does not record per-field model provenance.
-Do not attribute every current translation to one model or run. The fields are
-described in the [schema reference](schema.md).
+## Frequency ranks
 
-## Norwegian Kelly list (frequency rank)
+`frequency_rank` comes from our own list in `data/frequency/ranks.csv`, licensed
+CC BY 4.0. It is built from two resources of the National Library of Norway /
+Språkbanken, both **CC0 1.0 Universal**:
 
-The `frequency_rank` field on each exported lemma is derived from the **Norwegian
-Kelly list**, a corpus-frequency vocabulary list for language learners.
+- **NB n-grams 2026**, word counts from books and newspapers:
+  https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-108/
+- **Norwegian Dependency Treebank**, hand-checked lemmas and POS:
+  https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-10/. The CC0 dedication
+  covers the annotations, not the original texts. Only counts are used here.
 
-- **Provider:** Universitetet i Oslo, Tekstlaboratoriet (UiO Text Laboratory) —
-  [tekstlab.uio.no/kelly](https://www.hf.uio.no/iln/english/about/organisation/text-laboratory/services/kelly.html)
-- **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-  (**share-alike** — a different licence from the CC BY 4.0 Ordbøkene data above).
-- **Citation:** Kilgarriff, A., Charalabopoulou, F., et al. 2014. "Corpus-based
-  vocabulary lists for language learners for nine languages." *Language Resources
-  and Evaluation* 48:121–163.
-- **Vendored at:** `data/vendor/kelly/` (raw `.xls` + normalized `kelly.csv` +
-  provenance README). Rank = Kelly row order; the list has no CEFR column.
-- **Join:** the `frequency` stage matches Kelly `(lemma, POS)` onto exported
-  lemmas. Homographs share a rank and are flagged `frequency_ambiguous`. See the
-  [Frequency rank](schema.md#frequency-rank) section of the schema doc and
-  `data/vendor/kelly/match-report.json` for coverage.
-
-The frequency ranks are factual data, but the vendored Kelly source in
-`data/vendor/kelly/` is redistributed under CC BY-SA 4.0.
+The method and file checksums are in the
+[ranks README](../data/frequency/README.md). Releases up to `lexicon-2026.12.03` used
+the Norwegian Kelly list (UiO Text Laboratory, CC BY-SA 4.0) instead.

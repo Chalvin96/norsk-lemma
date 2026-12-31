@@ -1,0 +1,85 @@
+{
+  "editorial_id": 166,
+  "lemma": "kriminalbetjent",
+  "pos": "NOUN",
+  "primary_translation": "detective",
+  "word_forms": [
+    {
+      "word_form": "kriminalbetjent",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "krI$mI$\"nA:l$b@$%tje:nt",
+          "ipa": "krɪmɪˈnɑːlbəˌtjeːnt",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "kriminalbetjenten",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "kriminalbetjenter",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "kriminalbetjentene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "politibetjent som etterforsker straffesaker",
+      "translation": "a police officer who investigates criminal cases",
+      "examples": [
+        {
+          "no": "Kriminalbetjenten stilte noen spørsmål.",
+          "en": "The detective asked a few questions."
+        }
+      ],
+      "sense": "police officer"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "6e1ff99110b9.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6e1ff99110b9.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6e1ff99110b9.mp3",
+      "text": "kriminalbetjent",
+      "source": "generated",
+      "content_sha256": "38f493659537e90fda756747832718e185b041c10754d6a831d8220cfaab3be6",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

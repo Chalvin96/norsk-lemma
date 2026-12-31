@@ -1,0 +1,2794 @@
+{
+  "schema_version": 7,
+  "id": {
+    "source": "ordbokene",
+    "value": 24627
+  },
+  "lemmas": [
+    {
+      "lemma": "hus",
+      "hgno": 0,
+      "pos": "NOUN",
+      "source_lemma_id": 29045,
+      "is_sub_article": false,
+      "headword": {
+        "senses": [
+          {
+            "meaning_id": "0/0",
+            "translation": "house (sheltering building)"
+          },
+          {
+            "meaning_id": "0/1",
+            "translation": "home (place of residence)"
+          },
+          {
+            "meaning_id": "0/2",
+            "translation": "household (residents collectively)"
+          },
+          {
+            "meaning_id": "0/3",
+            "translation": "house (royal or noble family)"
+          },
+          {
+            "meaning_id": "0/4",
+            "translation": "house (legislative chamber)"
+          },
+          {
+            "meaning_id": "0/5",
+            "translation": "housing (covering, in compounds)"
+          },
+          {
+            "meaning_id": "0/6",
+            "translation": "house (business, in compounds)"
+          },
+          {
+            "meaning_id": "0/7",
+            "translation": "case (container, in compounds)"
+          },
+          {
+            "meaning_id": "0/8",
+            "translation": "housing (protection, in compounds)"
+          },
+          {
+            "meaning_id": "0/9",
+            "translation": "full house (cards or dice combination)"
+          }
+        ]
+      },
+      "translation_status": "generated",
+      "paradigms": [
+        {
+          "path": "lemmas/0/paradigm_info/0",
+          "paradigm_id": 669,
+          "tags": [
+            "NOUN",
+            "Neuter"
+          ],
+          "rows": [
+            {
+              "path": "lemmas/0/paradigm_info/0/inflection/0",
+              "word_form": "hus",
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:s",
+                  "ipa": "ˈhʉːs",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            },
+            {
+              "path": "lemmas/0/paradigm_info/0/inflection/1",
+              "word_form": "huset",
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:$s@",
+                  "ipa": "ˈhʉːsə",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            },
+            {
+              "path": "lemmas/0/paradigm_info/0/inflection/2",
+              "word_form": "hus",
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:s",
+                  "ipa": "ˈhʉːs",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            },
+            {
+              "path": "lemmas/0/paradigm_info/0/inflection/3",
+              "word_form": "husa",
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:$sA",
+                  "ipa": "ˈhʉːsɑ",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "standardisation": "STANDARD",
+          "from": "1996-01-01",
+          "to": null
+        },
+        {
+          "path": "lemmas/0/paradigm_info/1",
+          "paradigm_id": 679,
+          "tags": [
+            "NOUN",
+            "Neuter"
+          ],
+          "rows": [
+            {
+              "path": "lemmas/0/paradigm_info/1/inflection/0",
+              "word_form": "hus",
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:s",
+                  "ipa": "ˈhʉːs",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            },
+            {
+              "path": "lemmas/0/paradigm_info/1/inflection/1",
+              "word_form": "huset",
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:$s@",
+                  "ipa": "ˈhʉːsə",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            },
+            {
+              "path": "lemmas/0/paradigm_info/1/inflection/2",
+              "word_form": "hus",
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:s",
+                  "ipa": "ˈhʉːs",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            },
+            {
+              "path": "lemmas/0/paradigm_info/1/inflection/3",
+              "word_form": "husene",
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": "\"h}:$sn=$@",
+                  "ipa": "ˈhʉːsn̩ə",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "standardisation": "STANDARD",
+          "from": "1996-01-01",
+          "to": null
+        }
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"h}:s",
+          "ipa": "ˈhʉːs",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ],
+      "inflection_class": "n1",
+      "audio": {
+        "lemma": [
+          {
+            "type": "tts",
+            "provider": "google",
+            "voice": "nb-NO-Chirp3-HD-Aoede",
+            "language_code": "nb-NO",
+            "format": "mp3",
+            "source": "generated",
+            "file": "14bb815735b9.mp3",
+            "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/14bb815735b9.mp3",
+            "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/14bb815735b9.mp3",
+            "text": "hus",
+            "content_sha256": "86ee4c1b5f673f83249be8d5e525af39e1508e3eaa3ea55901321b01e4ed8525",
+            "pronunciation_source": "nb_uttale",
+            "tone_status": "known",
+            "tone": 1
+          }
+        ]
+      },
+      "frequency_rank": 181
+    }
+  ],
+  "definitions": [
+    {
+      "type": "Meaning",
+      "source_id": 6,
+      "path": "0",
+      "elements": [
+        {
+          "type": "Meaning",
+          "source_id": 2,
+          "path": "0/0",
+          "elements": [
+            {
+              "path": "0/0/0",
+              "type": "Explanation",
+              "content": {
+                "text": "bygning (med tak og vegger) brukt til bo- eller tilholdssted for mennesker eller dyr, til å lagre noe i og lignende",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "bygning (med tak og vegger) brukt til bo- eller tilholdssted for mennesker eller dyr, til å lagre noe i og lignende"
+                  }
+                ],
+                "references": [],
+                "translation": "a building (with a roof and walls) used as a dwelling or shelter for people or animals, for storage, or for similar purposes",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "a building (with a roof and walls) used as a dwelling or shelter for people or animals, for storage, or for similar purposes"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/0/1",
+              "type": "Example",
+              "quote": {
+                "text": "bygge hus",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "bygge hus"
+                  }
+                ],
+                "references": [],
+                "translation": "build a house",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "build a house"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/0/2",
+              "type": "Example",
+              "quote": {
+                "text": "ha både hus og hytte",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "ha både "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "hus"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Text",
+                    "text": " og hytte"
+                  }
+                ],
+                "references": [],
+                "translation": "have both a house and a cabin",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "have both a house and a cabin"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/0/3",
+              "type": "Example",
+              "quote": {
+                "text": "et toetasjes hus",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "et toetasjes "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "hus"
+                      }
+                    ]
+                  }
+                ],
+                "references": [],
+                "translation": "a two-story house",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "a two-story house"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/0/4",
+              "type": "Example",
+              "quote": {
+                "text": "sette opp nye hus på gården",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "sette opp nye "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "hus"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Text",
+                    "text": " på gården"
+                  }
+                ],
+                "references": [],
+                "translation": "put up new buildings on the farm",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "put up new buildings on the farm"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/0/5",
+              "type": "FixedExpression",
+              "article_id": 102921,
+              "lemmas": [
+                "på huset"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 102921
+                },
+                "lemmas": [
+                  {
+                    "lemma": "på huset",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1143005,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "på huset",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "on the house (internal or complimentary)"
+                        }
+                      ],
+                      "literal": null
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 3,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "type": "Meaning",
+                        "source_id": 2,
+                        "path": "0/0",
+                        "elements": [
+                          {
+                            "path": "0/0/0",
+                            "type": "Explanation",
+                            "content": {
+                              "text": "på arbeidsplassen",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "på arbeidsplassen"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "at the workplace, at work",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "at the workplace, at work"
+                                }
+                              ]
+                            },
+                            "role": "content"
+                          },
+                          {
+                            "path": "0/0/1",
+                            "type": "Explanation",
+                            "content": {
+                              "text": "internt",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "internt"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "in-house, internally",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "in-house, internally"
+                                }
+                              ]
+                            },
+                            "role": "content"
+                          },
+                          {
+                            "path": "0/0/2",
+                            "type": "Example",
+                            "quote": {
+                              "text": "vi skal ta for oss forholdene her på huset",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "vi skal ta for oss forholdene her på huset"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "we will examine conditions here in the workplace",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "we will examine conditions here in the workplace"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Meaning",
+                        "source_id": 4,
+                        "path": "0/1",
+                        "elements": [
+                          {
+                            "path": "0/1/0",
+                            "type": "Explanation",
+                            "content": {
+                              "text": "som blir betalt av en restaurant eller lignende",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "som blir betalt av en restaurant eller lignende"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "paid for by a restaurant or similar establishment",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "paid for by a restaurant or similar establishment"
+                                }
+                              ]
+                            },
+                            "role": "content"
+                          },
+                          {
+                            "path": "0/1/1",
+                            "type": "Example",
+                            "quote": {
+                              "text": "vi håper vodkaen er på huset",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "vi håper vodkaen er på huset"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "we hope the vodka is on the house",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "we hope the vodka is on the house"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/6",
+              "type": "FixedExpression",
+              "article_id": 102918,
+              "lemmas": [
+                "ikke til å være i hus med"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 102918
+                },
+                "lemmas": [
+                  {
+                    "lemma": "ikke til å være i hus med",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1146627,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "ikke til å være i hus med",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "impossible to live with (unbearable housemate)"
+                        }
+                      ],
+                      "literal": null
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 2,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "path": "0/0",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "umulig å bo sammen med",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "umulig å bo sammen med"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "impossible to live with",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "impossible to live with"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      }
+                    ]
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/7",
+              "type": "FixedExpression",
+              "article_id": 117502,
+              "lemmas": [
+                "i hus"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 117502
+                },
+                "lemmas": [
+                  {
+                    "lemma": "i hus",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1140578,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "i hus",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "under cover (indoors or sheltered)"
+                        }
+                      ],
+                      "literal": null
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 2,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "path": "0/0",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "under tak",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "under tak"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "under a roof",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "under a roof"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      },
+                      {
+                        "path": "0/1",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "innendørs",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "innendørs"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "indoors",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "indoors"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      },
+                      {
+                        "path": "0/2",
+                        "type": "Example",
+                        "quote": {
+                          "text": "få avlingen i hus",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "få avlingen i hus"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "to bring in the harvest",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "to bring in the harvest"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "path": "0/3",
+                        "type": "Example",
+                        "quote": {
+                          "text": "vi kom i hus før været brøt løs",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "vi kom i hus før været brøt løs"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "we got indoors before the storm broke",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "we got indoors before the storm broke"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/8",
+              "type": "FixedExpression",
+              "article_id": 117503,
+              "lemmas": [
+                "hus under hver busk"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 117503
+                },
+                "lemmas": [
+                  {
+                    "lemma": "hus under hver busk",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1140701,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "hus under hver busk",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "shelter wherever one can find it (makeshift shelter anywhere)"
+                        }
+                      ],
+                      "literal": "house under every bush"
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 2,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "path": "0/0",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "tilholdssted hvor som helst",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "tilholdssted hvor som helst"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "a place to stay anywhere",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "a place to stay anywhere"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      }
+                    ]
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/9",
+              "type": "FixedExpression",
+              "article_id": 102917,
+              "lemmas": [
+                "holde åpent hus"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 102917
+                },
+                "lemmas": [
+                  {
+                    "lemma": "holde åpent hus",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1145749,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "holde åpent hus",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "keep open house (welcome uninvited guests)"
+                        }
+                      ],
+                      "literal": null
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 2,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "path": "0/0",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "ta imot gjester uten spesiell innbydelse",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "ta imot gjester uten spesiell innbydelse"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "welcome guests without a special invitation",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "welcome guests without a special invitation"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      }
+                    ]
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/10",
+              "type": "FixedExpression",
+              "article_id": 102923,
+              "lemmas": [
+                "gå hus forbi"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 102923
+                },
+                "lemmas": [
+                  {
+                    "lemma": "gå hus forbi",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1145750,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "gå hus forbi",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "go unnoticed (unnoticed, unperceived)"
+                        }
+                      ],
+                      "literal": "go past the house"
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 2,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "path": "0/0",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "ikke bli lagt merke til, ikke bli oppfattet",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "ikke bli lagt merke til, ikke bli oppfattet"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "go unnoticed; fail to register",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "go unnoticed; fail to register"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      },
+                      {
+                        "path": "0/1",
+                        "type": "Example",
+                        "quote": {
+                          "text": "navnet gikk meg hus forbi",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "navnet gikk meg hus forbi"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "the name escaped me",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "the name escaped me"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "path": "0/2",
+                        "type": "Example",
+                        "quote": {
+                          "text": "jentenes prestasjoner har gått hus forbi",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "jentenes prestasjoner har gått hus forbi"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "the girls' achievements have gone unnoticed",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "the girls' achievements have gone unnoticed"
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "sub_definition": false
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/11",
+              "type": "FixedExpression",
+              "article_id": 103869,
+              "lemmas": [
+                "gå mann av huse"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 103869
+                },
+                "lemmas": [
+                  {
+                    "lemma": "gå mann av huse",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1143113,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "gå mann av huse",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "turn out in force (turning out together)"
+                        }
+                      ],
+                      "literal": "go, every man out of the house"
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 2,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "path": "0/0",
+                        "type": "Explanation",
+                        "content": {
+                          "text": "gå ut alle som en (for å være med på noe)",
+                          "segments": [
+                            {
+                              "type": "Text",
+                              "text": "gå ut alle som en (for å være med på noe)"
+                            }
+                          ],
+                          "references": [],
+                          "translation_status": "generated",
+                          "translation": "turn out, every last person (to take part in something)",
+                          "english_segments": [
+                            {
+                              "type": "Text",
+                              "text": "turn out, every last person (to take part in something)"
+                            }
+                          ]
+                        },
+                        "role": "content"
+                      }
+                    ],
+                    "sub_definition": false
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/12",
+              "type": "FixedExpression",
+              "article_id": 102167,
+              "lemmas": [
+                "fullt hus"
+              ],
+              "intro": {
+                "text": "",
+                "segments": [],
+                "references": []
+              },
+              "display_article": {
+                "schema_version": 7,
+                "id": {
+                  "source": "ordbokene",
+                  "value": 102167
+                },
+                "lemmas": [
+                  {
+                    "lemma": "fullt hus",
+                    "hgno": 0,
+                    "pos": "EXPR",
+                    "source_lemma_id": 1145630,
+                    "is_sub_article": true,
+                    "paradigms": [],
+                    "pronunciation": [],
+                    "primary_display_form": "fullt hus",
+                    "alternative_forms": [],
+                    "translation_status": "generated",
+                    "headword": {
+                      "senses": [
+                        {
+                          "meaning_id": "0",
+                          "translation": "full house (capacity, poker, perfect result)"
+                        }
+                      ],
+                      "literal": null
+                    }
+                  }
+                ],
+                "definitions": [
+                  {
+                    "type": "Meaning",
+                    "source_id": 3,
+                    "path": "0",
+                    "elements": [
+                      {
+                        "type": "Meaning",
+                        "source_id": 2,
+                        "path": "0/0",
+                        "elements": [
+                          {
+                            "path": "0/0/0",
+                            "type": "Explanation",
+                            "content": {
+                              "text": "sal, rom eller lignende med alle plasser opptatt",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "sal, rom eller lignende med alle plasser opptatt"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "a hall, room, or similar venue with every seat taken",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "a hall, room, or similar venue with every seat taken"
+                                }
+                              ]
+                            },
+                            "role": "content"
+                          },
+                          {
+                            "path": "0/0/1",
+                            "type": "Example",
+                            "quote": {
+                              "text": "spille for fullt hus",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "spille for fullt hus"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "play to a full house",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "play to a full house"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "sub_definition": false
+                      },
+                      {
+                        "type": "Meaning",
+                        "source_id": 1,
+                        "path": "0/1",
+                        "elements": [
+                          {
+                            "path": "0/1/0",
+                            "type": "Explanation",
+                            "content": {
+                              "text": "i poker: tre kort med samme tallverdi i kombinasjon med et par kort med annen verdi",
+                              "segments": [
+                                {
+                                  "type": "Qualifier",
+                                  "segments": [
+                                    {
+                                      "type": "Text",
+                                      "text": "i poker:"
+                                    }
+                                  ],
+                                  "concept_ids": [],
+                                  "frame": "i poker:"
+                                },
+                                {
+                                  "type": "Text",
+                                  "text": " tre kort med samme tallverdi i kombinasjon med et par kort med annen verdi"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "in poker: three cards of the same rank combined with a pair of cards of a different rank",
+                              "english_segments": [
+                                {
+                                  "type": "Qualifier",
+                                  "text": "in poker:"
+                                },
+                                {
+                                  "type": "Text",
+                                  "text": " three cards of the same rank combined with a pair of cards of a different rank"
+                                }
+                              ]
+                            },
+                            "role": "content"
+                          }
+                        ],
+                        "sub_definition": false
+                      },
+                      {
+                        "type": "Meaning",
+                        "source_id": 4,
+                        "path": "0/2",
+                        "elements": [
+                          {
+                            "path": "0/2/0",
+                            "type": "Explanation",
+                            "content": {
+                              "text": "beste mulige resultat",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "beste mulige resultat"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "the best possible result",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "the best possible result"
+                                }
+                              ]
+                            },
+                            "role": "content"
+                          },
+                          {
+                            "path": "0/2/1",
+                            "type": "Example",
+                            "quote": {
+                              "text": "hun skåret fullt hus",
+                              "segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "hun skåret fullt hus"
+                                }
+                              ],
+                              "references": [],
+                              "translation_status": "generated",
+                              "translation": "she got the best possible score",
+                              "english_segments": [
+                                {
+                                  "type": "Text",
+                                  "text": "she got the best possible score"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "sub_definition": false
+                      }
+                    ],
+                    "sub_definition": false
+                  }
+                ],
+                "presentation": {
+                  "inflection_tables": []
+                },
+                "etymology": []
+              }
+            },
+            {
+              "path": "0/0/13",
+              "type": "CompoundList",
+              "intro": {
+                "text": "som etterledd i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "som etterledd i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "as the final element in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 24530,
+                  "lemmas": [
+                    {
+                      "lemma": "hundehus",
+                      "id": 28936,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "hundehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "hundehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 70589,
+                  "lemmas": [
+                    {
+                      "lemma": "kulturhus",
+                      "id": 117660,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "kulturhus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "kulturhus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 47956,
+                  "lemmas": [
+                    {
+                      "lemma": "rekkehus",
+                      "id": 55085,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "rekkehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "rekkehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 58939,
+                  "lemmas": [
+                    {
+                      "lemma": "sykehus",
+                      "id": 67470,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    },
+                    {
+                      "lemma": "sjukehus",
+                      "id": 59775,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "sykehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "sykehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 65387,
+                  "lemmas": [
+                    {
+                      "lemma": "uthus",
+                      "id": 74983,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "uthus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "uthus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 69318,
+                  "lemmas": [
+                    {
+                      "lemma": "våningshus",
+                      "id": 79906,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "våningshus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "våningshus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 8,
+          "path": "0/1",
+          "elements": [
+            {
+              "path": "0/1/0",
+              "type": "Explanation",
+              "content": {
+                "text": "bosted, hjem",
+                "segments": [
+                  {
+                    "type": "Reference",
+                    "reference_index": 0
+                  },
+                  {
+                    "type": "Text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "Reference",
+                    "reference_index": 1
+                  }
+                ],
+                "references": [
+                  {
+                    "article_id": 7136,
+                    "lemmas": [
+                      {
+                        "lemma": "bosted",
+                        "id": 8379,
+                        "hgno": 0,
+                        "type_": "lemma"
+                      }
+                    ],
+                    "anchor": {
+                      "text": "bosted",
+                      "segments": [
+                        {
+                          "type": "Text",
+                          "text": "bosted"
+                        }
+                      ],
+                      "references": []
+                    },
+                    "start": 0,
+                    "end": 6,
+                    "english_span": [
+                      0,
+                      9
+                    ]
+                  },
+                  {
+                    "article_id": 23742,
+                    "lemmas": [
+                      {
+                        "lemma": "hjem",
+                        "id": 27960,
+                        "hgno": 1,
+                        "type_": "lemma"
+                      },
+                      {
+                        "lemma": "heim",
+                        "id": 26765,
+                        "hgno": 2,
+                        "type_": "lemma"
+                      }
+                    ],
+                    "definition_id": 2,
+                    "definition_order": 1,
+                    "anchor": {
+                      "text": "hjem",
+                      "segments": [
+                        {
+                          "type": "Text",
+                          "text": "hjem"
+                        }
+                      ],
+                      "references": []
+                    },
+                    "start": 8,
+                    "end": 12,
+                    "english_span": [
+                      11,
+                      15
+                    ]
+                  }
+                ],
+                "translation": "residence, home",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Reference",
+                    "text": "residence",
+                    "reference_indices": [
+                      0
+                    ]
+                  },
+                  {
+                    "type": "Text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "Reference",
+                    "text": "home",
+                    "reference_indices": [
+                      1
+                    ]
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/1/1",
+              "type": "Example",
+              "quote": {
+                "text": "i pressområder er det vanskelig å skaffe seg hus",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "i pressområder er det vanskelig å skaffe seg "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "hus"
+                      }
+                    ]
+                  }
+                ],
+                "references": [],
+                "translation": "in areas with high housing demand, it is difficult to find a home",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "in areas with high housing demand, it is difficult to find a home"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/1/2",
+              "type": "Example",
+              "quote": {
+                "text": "husets folk",
+                "segments": [
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "husets"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "Text",
+                    "text": " folk"
+                  }
+                ],
+                "references": [],
+                "translation": "the household",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "the household"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/1/3",
+              "type": "Example",
+              "quote": {
+                "text": "barna i huset",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "barna i "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "huset"
+                      }
+                    ]
+                  }
+                ],
+                "references": [],
+                "translation": "the children in the house",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "the children in the house"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/1/4",
+              "type": "Example",
+              "quote": {
+                "text": "være herre i eget hus",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "være herre i eget hus"
+                  }
+                ],
+                "references": [],
+                "translation": "be master of one's own house",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "be master of one's own house"
+                  }
+                ]
+              }
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 12,
+          "path": "0/2",
+          "elements": [
+            {
+              "path": "0/2/0",
+              "type": "Explanation",
+              "content": {
+                "text": "personer som bor i et hus",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "personer som bor i et hus"
+                  }
+                ],
+                "references": [],
+                "translation": "people living in a house",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "people living in a house"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/2/1",
+              "type": "Explanation",
+              "content": {
+                "text": "husstand, familie",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "husstand, familie"
+                  }
+                ],
+                "references": [],
+                "translation": "household, family",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "household, family"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/2/2",
+              "type": "Example",
+              "quote": {
+                "text": "en venn av huset",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "en venn av "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "huset"
+                      }
+                    ]
+                  }
+                ],
+                "references": [],
+                "translation": "a friend of the family",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "a friend of the family"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/2/3",
+              "type": "Example",
+              "quote": {
+                "text": "vekke hele huset",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "vekke hele "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "huset"
+                      }
+                    ]
+                  }
+                ],
+                "references": [],
+                "translation": "wake the whole house",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "wake the whole house"
+                  }
+                ]
+              }
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 15,
+          "path": "0/3",
+          "elements": [
+            {
+              "path": "0/3/0",
+              "type": "Explanation",
+              "content": {
+                "text": "kongelig eller adelig familie eller slekt",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "kongelig eller adelig familie eller slekt"
+                  }
+                ],
+                "references": [],
+                "translation": "a royal or noble family or lineage",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "a royal or noble family or lineage"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/3/1",
+              "type": "CompoundList",
+              "intro": {
+                "text": "som etterledd i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "som etterledd i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "as the final element in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 18563,
+                  "lemmas": [
+                    {
+                      "lemma": "fyrstehus",
+                      "id": 21694,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "fyrstehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "fyrstehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 31181,
+                  "lemmas": [
+                    {
+                      "lemma": "kongehus",
+                      "id": 36700,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "kongehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "kongehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 16,
+          "path": "0/4",
+          "elements": [
+            {
+              "path": "0/4/0",
+              "type": "Explanation",
+              "content": {
+                "text": "del av nasjonalforsamling i visse land",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "del av nasjonalforsamling i visse land"
+                  }
+                ],
+                "references": [],
+                "translation": "a chamber of the national legislature in certain countries",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "a chamber of the national legislature in certain countries"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/4/1",
+              "type": "Example",
+              "quote": {
+                "text": "representantenes hus",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "representantenes "
+                  },
+                  {
+                    "type": "UsageNote",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "hus"
+                      }
+                    ]
+                  }
+                ],
+                "references": [],
+                "translation": "the House of Representatives",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "the House of Representatives"
+                  }
+                ]
+              }
+            },
+            {
+              "path": "0/4/2",
+              "type": "CompoundList",
+              "intro": {
+                "text": "som etterledd i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "som etterledd i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "as the final element in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 43621,
+                  "lemmas": [
+                    {
+                      "lemma": "overhus",
+                      "id": 50529,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "overhus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "overhus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 64319,
+                  "lemmas": [
+                    {
+                      "lemma": "underhus",
+                      "id": 73661,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "underhus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "underhus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 19,
+          "path": "0/5",
+          "elements": [
+            {
+              "path": "0/5/0",
+              "type": "Explanation",
+              "content": {
+                "text": "brukt som etterledd i sammensetninger som betegner noe som fungerer som overbygning",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "brukt som etterledd i sammensetninger som betegner noe som fungerer som overbygning"
+                  }
+                ],
+                "references": [],
+                "translation": "used as the final element in compounds denoting a superstructure",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "used as the final element in compounds denoting a superstructure"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/5/1",
+              "type": "CompoundList",
+              "intro": {
+                "text": "i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 111245,
+                  "lemmas": [
+                    {
+                      "lemma": "dekkshus",
+                      "id": 93593,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "dekkshus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "dekkshus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 18725,
+                  "lemmas": [
+                    {
+                      "lemma": "førerhus",
+                      "id": 21906,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "førerhus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "førerhus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 20,
+          "path": "0/6",
+          "elements": [
+            {
+              "path": "0/6/0",
+              "type": "Explanation",
+              "content": {
+                "text": "brukt som etterledd i sammensetninger som betegner større forretningstiltak",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "brukt som etterledd i sammensetninger som betegner større forretningstiltak"
+                  }
+                ],
+                "references": [],
+                "translation": "used as the final element in compounds denoting large business enterprises",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "used as the final element in compounds denoting large business enterprises"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/6/1",
+              "type": "CompoundList",
+              "intro": {
+                "text": "i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 22204,
+                  "lemmas": [
+                    {
+                      "lemma": "handelshus",
+                      "id": 25952,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "handelshus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "handelshus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 39234,
+                  "lemmas": [
+                    {
+                      "lemma": "motehus",
+                      "id": 45985,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "motehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "motehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 21,
+          "path": "0/7",
+          "elements": [
+            {
+              "path": "0/7/0",
+              "type": "Explanation",
+              "content": {
+                "text": "brukt som etterledd i sammensetninger som betegner en type beholder eller hylster",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "brukt som etterledd i sammensetninger som betegner en type beholder eller hylster"
+                  }
+                ],
+                "references": [],
+                "translation": "used as the final element in compounds denoting a type of container or case",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "used as the final element in compounds denoting a type of container or case"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/7/1",
+              "type": "CompoundList",
+              "intro": {
+                "text": "i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 6356,
+                  "lemmas": [
+                    {
+                      "lemma": "blekkhus",
+                      "id": 7487,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "blekkhus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "blekkhus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 110679,
+                  "lemmas": [
+                    {
+                      "lemma": "brillehus",
+                      "id": 162917,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "brillehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "brillehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 22,
+          "path": "0/8",
+          "elements": [
+            {
+              "path": "0/8/0",
+              "type": "Explanation",
+              "content": {
+                "text": "brukt som etterledd i sammensetninger som betegner noe som beskytter",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "brukt som etterledd i sammensetninger som betegner noe som beskytter"
+                  }
+                ],
+                "references": [],
+                "translation": "used as the second element in compounds denoting something that provides protection",
+                "translation_status": "editorial"
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/8/1",
+              "type": "CompoundList",
+              "intro": {
+                "text": "i ord som",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "i ord som"
+                  }
+                ],
+                "references": [],
+                "translation": "in words such as",
+                "translation_status": "editorial"
+              },
+              "references": [
+                {
+                  "article_id": 18296,
+                  "lemmas": [
+                    {
+                      "lemma": "frøhus",
+                      "id": 21413,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "frøhus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "frøhus"
+                      }
+                    ],
+                    "references": []
+                  }
+                },
+                {
+                  "article_id": 55080,
+                  "lemmas": [
+                    {
+                      "lemma": "sneglehus",
+                      "id": 63432,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    },
+                    {
+                      "lemma": "snilehus",
+                      "id": 63511,
+                      "hgno": 0,
+                      "type_": "lemma"
+                    }
+                  ],
+                  "anchor": {
+                    "text": "sneglehus",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "sneglehus"
+                      }
+                    ],
+                    "references": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sub_definition": false
+        },
+        {
+          "type": "Meaning",
+          "source_id": 1,
+          "path": "0/9",
+          "elements": [
+            {
+              "path": "0/9/0",
+              "type": "Explanation",
+              "content": {
+                "text": "i spill: kombinasjon av tre kort av én tallverdi og to kort med annen verdi i kortspill",
+                "segments": [
+                  {
+                    "type": "Qualifier",
+                    "segments": [
+                      {
+                        "type": "Text",
+                        "text": "i spill:"
+                      }
+                    ],
+                    "concept_ids": [],
+                    "frame": "i spill:"
+                  },
+                  {
+                    "type": "Text",
+                    "text": " kombinasjon av tre kort av én tallverdi og to kort med annen verdi i kortspill"
+                  }
+                ],
+                "references": [],
+                "translation": "in games: a combination of three cards of one rank and two cards of another rank in card games",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Qualifier",
+                    "text": "in games:"
+                  },
+                  {
+                    "type": "Text",
+                    "text": " a combination of three cards of one rank and two cards of another rank in card games"
+                  }
+                ]
+              },
+              "role": "content"
+            },
+            {
+              "path": "0/9/1",
+              "type": "Explanation",
+              "content": {
+                "text": "kombinasjon av tre terninger med samme antall øyne og to terninger med samme antall øyne i yatzy",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "kombinasjon av tre terninger med samme antall øyne og to terninger med samme antall øyne i yatzy"
+                  }
+                ],
+                "references": [],
+                "translation": "a combination of three dice showing the same number and two dice showing another matching number in Yahtzee",
+                "translation_status": "generated",
+                "english_segments": [
+                  {
+                    "type": "Text",
+                    "text": "a combination of three dice showing the same number and two dice showing another matching number in Yahtzee"
+                  }
+                ]
+              },
+              "role": "content"
+            }
+          ],
+          "sub_definition": false
+        }
+      ],
+      "sub_definition": false
+    }
+  ],
+  "presentation": {
+    "inflection_tables": [
+      {
+        "lemma_index": 0,
+        "tables": [
+          {
+            "kind": "noun",
+            "rows": [
+              {
+                "kind": "header",
+                "cells": [
+                  {
+                    "rowspan": 1,
+                    "colspan": 2,
+                    "alternatives": [
+                      {
+                        "text": "entall",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "entall",
+                            "origin": "render_rule"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 2,
+                    "alternatives": [
+                      {
+                        "text": "flertall",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "flertall",
+                            "origin": "render_rule"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "header",
+                "cells": [
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "ubestemt form",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "ubestemt form",
+                            "origin": "render_rule"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "bestemt form",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "bestemt form",
+                            "origin": "render_rule"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "ubestemt form",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "ubestemt form",
+                            "origin": "render_rule"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "bestemt form",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "bestemt form",
+                            "origin": "render_rule"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "body",
+                "cells": [
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "et hus",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "et ",
+                            "origin": "render_rule"
+                          },
+                          {
+                            "type": "Text",
+                            "text": "hus"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "huset",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "huset"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "hus",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "hus"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  },
+                  {
+                    "rowspan": 1,
+                    "colspan": 1,
+                    "alternatives": [
+                      {
+                        "text": "husa",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "husa"
+                          }
+                        ],
+                        "references": []
+                      },
+                      {
+                        "text": "husene",
+                        "segments": [
+                          {
+                            "type": "Text",
+                            "text": "husene"
+                          }
+                        ],
+                        "references": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "etymology": [
+    {
+      "path": "body/etymology/0",
+      "kind": "etymology_reference",
+      "content": {
+        "text": "norrønt hús",
+        "segments": [
+          {
+            "type": "Text",
+            "text": "norrønt",
+            "concept_id": "norr.",
+            "concept_class": "language"
+          },
+          {
+            "type": "Text",
+            "text": " "
+          },
+          {
+            "type": "UsageNote",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "hús"
+              }
+            ]
+          }
+        ],
+        "references": []
+      }
+    }
+  ]
+}

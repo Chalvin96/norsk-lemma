@@ -1,0 +1,66 @@
+{
+  "editorial_id": 134,
+  "lemma": "Altinn",
+  "pos": "NOUN",
+  "primary_translation": "Altinn",
+  "word_forms": [
+    {
+      "word_form": "Altinn",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈɑltˈɪn",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Altinns",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "offentlig nettjeneste for skjemaer og meldinger mellom innbyggere, virksomheter og myndigheter i Norge",
+      "translation": "Altinn, a public online service for forms and messages between individuals, businesses and authorities in Norway",
+      "examples": [
+        {
+          "no": "Det ligger en melding til deg i Altinn.",
+          "en": "There is a message for you in Altinn."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "4acc148310b7.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/4acc148310b7.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/4acc148310b7.mp3",
+      "text": "Altinn",
+      "source": "generated",
+      "content_sha256": "c7a097a68d261477bac4ac46020ced650fcc8d5d2ba1682f816a3f78429bc5e5",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

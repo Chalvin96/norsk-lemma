@@ -1,0 +1,64 @@
+{
+  "editorial_id": 101,
+  "lemma": "Pakistan",
+  "pos": "NOUN",
+  "primary_translation": "Pakistan",
+  "word_forms": [
+    {
+      "word_form": "Pakistan",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"pA:$kI$%stA:n",
+          "ipa": "ˈpɑːkɪˌstɑːn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Pakistans",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Sør-Asia, vest for India",
+      "translation": "Pakistan, a country in South Asia, west of India",
+      "examples": [
+        {
+          "no": "Han besøker bestemor i Pakistan.",
+          "en": "He is visiting his grandmother in Pakistan."
+        }
+      ],
+      "sense": "South Asian country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "326259e3daf6.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/326259e3daf6.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/326259e3daf6.mp3",
+      "text": "Pakistan",
+      "source": "generated",
+      "content_sha256": "485216fd44f3980023d857d94b7c7631082a4812c35a277e0153bf511650eda7",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

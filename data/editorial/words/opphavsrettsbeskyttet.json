@@ -1,0 +1,80 @@
+{
+  "editorial_id": 41,
+  "lemma": "opphavsrettsbeskyttet",
+  "pos": "ADJ",
+  "primary_translation": "copyright-protected",
+  "word_forms": [
+    {
+      "word_form": "opphavsrettsbeskyttet",
+      "tags_json": [
+        "a4",
+        "Pos",
+        "Masc/Fem",
+        "Ind",
+        "Sing",
+        "Neuter"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"Op$hA:vs$r@ts$b@$%SY$t@t",
+          "ipa": "ˈɔphɑːvsrətsbəˌʃʏtət",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "opphavsrettsbeskyttede",
+      "tags_json": [
+        "a4",
+        "Pos",
+        "Plur",
+        "Def",
+        "Sing"
+      ]
+    },
+    {
+      "word_form": "opphavsrettsbeskyttete",
+      "tags_json": [
+        "a4",
+        "Pos",
+        "Plur",
+        "Def",
+        "Sing"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "som er vernet av opphavsrett",
+      "translation": "protected by copyright",
+      "examples": [
+        {
+          "no": "Bildet er opphavsrettsbeskyttet.",
+          "en": "The picture is protected by copyright."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "e86746ef11ec.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e86746ef11ec.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e86746ef11ec.mp3",
+      "text": "opphavsrettsbeskyttet",
+      "source": "generated",
+      "content_sha256": "52f4764ad1673c39ccab3ef84d89ba91a225ff894b4e589db89decfbf644d2f8",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

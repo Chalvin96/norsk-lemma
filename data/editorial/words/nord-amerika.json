@@ -1,0 +1,66 @@
+{
+  "editorial_id": 123,
+  "lemma": "Nord-Amerika",
+  "pos": "NOUN",
+  "primary_translation": "North America",
+  "word_forms": [
+    {
+      "word_form": "Nord-Amerika",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "nˈuːrəmˌeːrɪkɑ",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Nord-Amerikas",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "nordlig del av Amerika, med blant annet Canada, USA og Mexico",
+      "translation": "North America, the northern part of the Americas, including Canada, the United States and Mexico",
+      "examples": [
+        {
+          "no": "Hun har familie i Nord-Amerika.",
+          "en": "She has family in North America."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "04d0ceb83204.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/04d0ceb83204.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/04d0ceb83204.mp3",
+      "text": "Nord-Amerika",
+      "source": "generated",
+      "content_sha256": "0042cb40c1c31fc2c129e6d6850c0b04c57c11e1d153f50f23cc48c843610d72",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

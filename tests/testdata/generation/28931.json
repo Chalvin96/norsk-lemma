@@ -1,0 +1,231 @@
+{
+  "article_id": 28931,
+  "packet": {
+    "approved_loanwords": [],
+    "article_id": 28931,
+    "concepts": {
+      "forh": {
+        "class": null,
+        "expansion": "forhold"
+      },
+      "fr.": {
+        "class": "language",
+        "expansion": "fransk"
+      },
+      "lat.": {
+        "class": "language",
+        "expansion": "latin"
+      },
+      "overf": {
+        "class": "rhetoric",
+        "expansion": "i overført betydning"
+      },
+      "port.": {
+        "class": "language",
+        "expansion": "portugisisk"
+      },
+      "saerl": {
+        "class": null,
+        "expansion": "særlig"
+      },
+      "ty.": {
+        "class": "language",
+        "expansion": "tysk"
+      }
+    },
+    "etymology": [
+      "gjennom tysk og fransk",
+      "fra portugisisk ‘ublandet rase’",
+      "av latin castus ‘ren’"
+    ],
+    "headword": [
+      "kaste"
+    ],
+    "is_fixed_expression": false,
+    "meanings": [
+      {
+        "definition_id": 3,
+        "examples": [],
+        "explanations": [],
+        "meaning_id": "0",
+        "meanings": [
+          {
+            "definition_id": 2,
+            "examples": [],
+            "explanations": [
+              "særlig om indiske forhold: hver av de arvelige og skarpt avgrensede sosiale ⟪1|klassene⟫"
+            ],
+            "meaning_id": "0/0",
+            "meanings": [],
+            "read_only": []
+          },
+          {
+            "definition_id": 4,
+            "examples": [
+              {
+                "clarification": "",
+                "quote": "den politiske kasten vil forsvare sine interesser"
+              }
+            ],
+            "explanations": [
+              "i overført betydning: avgrensa stand eller gruppe"
+            ],
+            "meaning_id": "0/1",
+            "meanings": [],
+            "read_only": []
+          }
+        ],
+        "read_only": []
+      }
+    ],
+    "pos": [
+      "Masc",
+      "NOUN"
+    ],
+    "slots": [
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"definition\",\"0/0\",0]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "klassene"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 29943,
+            "capped": false,
+            "definition_id": 5,
+            "etymology": [
+              "av latin classis ‘avdeling, gruppe’"
+            ],
+            "headword": [
+              "klasse"
+            ],
+            "meanings": [
+              {
+                "definition_id": 5,
+                "examples": [
+                  {
+                    "clarification": "",
+                    "quote": "de herskende klasser"
+                  }
+                ],
+                "explanations": [
+                  "gruppe mennesker som hører sammen ut fra økonomiske forhold, yrke, levevis og status",
+                  "samfunnsgruppe"
+                ],
+                "meaning_id": "0/2",
+                "meanings": [],
+                "read_only": [
+                  {
+                    "elements": [
+                      {
+                        "article_id": 2476,
+                        "text": "⟪1|arbeiderklasse⟫"
+                      },
+                      {
+                        "article_id": 49881,
+                        "text": "⟪1|samfunnsklasse⟫"
+                      }
+                    ],
+                    "intro": {
+                      "text": "som etterledd i ord som"
+                    }
+                  }
+                ]
+              }
+            ],
+            "source_hash": "5465b1d235e5941075b517d8a73fb611ded918b42baecd77e170a117c3481deb"
+          }
+        ],
+        "text": "særlig om indiske forhold: hver av de arvelige og skarpt avgrensede sosiale ⟪1|klassene⟫"
+      },
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"definition\",\"0/1\",0]",
+        "qualifiers": [
+          {
+            "concept_ids": [
+              "overf"
+            ],
+            "english": "figuratively:",
+            "frame": "$:",
+            "phrase": "i overført betydning:"
+          }
+        ],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "i overført betydning: avgrensa stand eller gruppe"
+      },
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"example\",\"0/1\",1]",
+        "qualifiers": [],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "den politiske kasten vil forsvare sine interesser"
+      },
+      {
+        "approved": "figuratively:",
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"qualifier\",\"f0db8fd3b6ec7e904685da269330dfbea0d6f0f425880fe97993c2a7bf013f01\",0]",
+        "text": "i overført betydning:"
+      }
+    ]
+  },
+  "response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"definition\",\"0/0\",0]",
+        "en": "especially in Indian contexts: each of the hereditary and sharply defined social ⟪1|classes⟫",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"definition\",\"0/1\",0]",
+        "en": "figuratively: a distinct estate or group",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"example\",\"0/1\",1]",
+        "en": "the political caste will defend its interests",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"qualifier\",\"f0db8fd3b6ec7e904685da269330dfbea0d6f0f425880fe97993c2a7bf013f01\",0]",
+        "en": "figuratively:",
+        "reason": null
+      }
+    ]
+  },
+  "rendered": {
+    "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"definition\",\"0/0\",0]": {
+      "text": "especially in Indian contexts: each of the hereditary and sharply defined social classes",
+      "reason": null,
+      "spans": [
+        [
+          81,
+          88
+        ]
+      ],
+      "headword": null
+    },
+    "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"definition\",\"0/1\",0]": {
+      "text": "figuratively: a distinct estate or group",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"example\",\"0/1\",1]": {
+      "text": "the political caste will defend its interests",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",28931,\"4e9825cede0fd7cc883d044a314ea0c6c98f6ff7a0749688efa8e28e333e37dc\",\"qualifier\",\"f0db8fd3b6ec7e904685da269330dfbea0d6f0f425880fe97993c2a7bf013f01\",0]": {
+      "text": "figuratively:",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    }
+  }
+}

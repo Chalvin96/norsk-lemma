@@ -1,0 +1,151 @@
+{
+  "article_id": 19849,
+  "packet": {
+    "approved_loanwords": [],
+    "article_id": 19849,
+    "concepts": {},
+    "etymology": [],
+    "headword": [
+      "gjennomse"
+    ],
+    "is_fixed_expression": false,
+    "meanings": [
+      {
+        "definition_id": 2,
+        "examples": [
+          {
+            "clarification": "",
+            "quote": "de har gjennomsett regnskapene"
+          }
+        ],
+        "explanations": [
+          "se gjennom for å ⟪1|kontrollere⟫"
+        ],
+        "meaning_id": "0",
+        "meanings": [],
+        "read_only": []
+      }
+    ],
+    "pos": [
+      "VERB"
+    ],
+    "slots": [
+      {
+        "id": "[\"ordbokene\",19849,\"cfa57d61a016705398df0d84c73f07a293e895133f55c5c5f473bad3d7ad7004\",\"definition\",\"0\",0]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "kontrollere"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 31481,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [],
+            "headword": [
+              "kontrollere"
+            ],
+            "meanings": [
+              {
+                "definition_id": 3,
+                "examples": [],
+                "explanations": [],
+                "meaning_id": "0",
+                "meanings": [
+                  {
+                    "definition_id": 2,
+                    "examples": [
+                      {
+                        "clarification": "",
+                        "quote": "kontrollere vekta"
+                      },
+                      {
+                        "clarification": "",
+                        "quote": "bilene ble grundig kontrollert"
+                      },
+                      {
+                        "clarification": "",
+                        "quote": "ved innreisen ble alle kontrollert på grensen"
+                      }
+                    ],
+                    "explanations": [
+                      "føre tilsyn",
+                      "se etter at noe er i orden",
+                      "⟪1|undersøke⟫"
+                    ],
+                    "meaning_id": "0/0",
+                    "meanings": [],
+                    "read_only": []
+                  },
+                  {
+                    "definition_id": 4,
+                    "examples": [
+                      {
+                        "clarification": "",
+                        "quote": "én mann kontrollerer hele virksomheten"
+                      }
+                    ],
+                    "explanations": [
+                      "ha herredømme over",
+                      "rå over"
+                    ],
+                    "meaning_id": "0/1",
+                    "meanings": [],
+                    "read_only": []
+                  }
+                ],
+                "read_only": []
+              }
+            ],
+            "source_hash": "d60290c8aefbeb98bfd3fbe1202d00d1985ca965c7fa00e3239d71cf4b1ae468"
+          }
+        ],
+        "text": "se gjennom for å ⟪1|kontrollere⟫"
+      },
+      {
+        "id": "[\"ordbokene\",19849,\"cfa57d61a016705398df0d84c73f07a293e895133f55c5c5f473bad3d7ad7004\",\"example\",\"0\",1]",
+        "qualifiers": [],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "de har gjennomsett regnskapene"
+      }
+    ]
+  },
+  "response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",19849,\"cfa57d61a016705398df0d84c73f07a293e895133f55c5c5f473bad3d7ad7004\",\"definition\",\"0\",0]",
+        "en": "go through in order to ⟪1|check⟫",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",19849,\"cfa57d61a016705398df0d84c73f07a293e895133f55c5c5f473bad3d7ad7004\",\"example\",\"0\",1]",
+        "en": "they have reviewed the accounts",
+        "reason": null
+      }
+    ]
+  },
+  "rendered": {
+    "[\"ordbokene\",19849,\"cfa57d61a016705398df0d84c73f07a293e895133f55c5c5f473bad3d7ad7004\",\"definition\",\"0\",0]": {
+      "text": "go through in order to check",
+      "reason": null,
+      "spans": [
+        [
+          23,
+          28
+        ]
+      ],
+      "headword": null
+    },
+    "[\"ordbokene\",19849,\"cfa57d61a016705398df0d84c73f07a293e895133f55c5c5f473bad3d7ad7004\",\"example\",\"0\",1]": {
+      "text": "they have reviewed the accounts",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    }
+  }
+}

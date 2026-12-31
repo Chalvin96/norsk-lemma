@@ -1,0 +1,84 @@
+{
+  "editorial_id": 43,
+  "lemma": "gymtime",
+  "pos": "NOUN",
+  "primary_translation": "PE lesson; gym class",
+  "word_forms": [
+    {
+      "word_form": "gymtime",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"gYm$%ti:$m@",
+          "ipa": "ˈgʏmˌtɪːmə",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "gymtimen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "gymtimer",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "gymtimene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "undervisningstime i kroppsøving",
+      "translation": "lesson in physical education",
+      "examples": [
+        {
+          "no": "Vi spilte volleyball i gymtimen.",
+          "en": "We played volleyball in PE."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "0f5fadc5e97d.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/0f5fadc5e97d.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/0f5fadc5e97d.mp3",
+      "text": "gymtime",
+      "source": "generated",
+      "content_sha256": "05833756d07ccd881a36a4634b426294fd91f1c526044aa098ec4f435add0b3c",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

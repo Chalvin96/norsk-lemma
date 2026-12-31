@@ -1,0 +1,207 @@
+{
+  "article_id": 48844,
+  "submitted": "2023-09-27 18:00:42",
+  "lemmas": [
+    {
+      "added_norm": false,
+      "final_lexeme": "mål",
+      "hgno": 0,
+      "id": 56083,
+      "inflection_class": "n1",
+      "initial_lexeme": "rom",
+      "is_standard": true,
+      "lemma": "rommål",
+      "mo_link": 0,
+      "paradigm_info": [
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "rommål"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "rommålet"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "rommål"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "rommåla"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 669,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Neuter"
+          ],
+          "to": null
+        },
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "rommål"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "rommålet"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "rommål"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "rommålene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 679,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Neuter"
+          ],
+          "to": null
+        }
+      ],
+      "split_inf": false,
+      "stress_vowel": 0
+    }
+  ],
+  "body": {
+    "definitions": [
+      {
+        "type_": "definition",
+        "elements": [
+          {
+            "type_": "explanation",
+            "content": "mål for plassen noe tar opp i en beholder $",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "e_l"
+              }
+            ]
+          },
+          {
+            "type_": "explanation",
+            "content": "$",
+            "items": [
+              {
+                "type_": "article_ref",
+                "article_id": 48838,
+                "lemmas": [
+                  {
+                    "type_": "lemma",
+                    "hgno": 0,
+                    "id": 56077,
+                    "lemma": "rominnhold"
+                  }
+                ],
+                "definition_id": null
+              }
+            ]
+          },
+          {
+            "type_": "explanation",
+            "content": "$ $",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "jf"
+              },
+              {
+                "type_": "article_ref",
+                "article_id": 69014,
+                "lemmas": [
+                  {
+                    "type_": "lemma",
+                    "hgno": 0,
+                    "id": 79652,
+                    "lemma": "volum"
+                  }
+                ],
+                "definition_id": 2,
+                "definition_order": 1
+              }
+            ]
+          },
+          {
+            "type_": "example",
+            "quote": {
+              "content": "den grunnleggende enheten for rommål er liter",
+              "items": []
+            },
+            "explanation": {
+              "content": "",
+              "items": []
+            }
+          }
+        ],
+        "id": 2,
+        "sub_definition": false
+      }
+    ]
+  },
+  "author": "Gunn Inger Lyse Samdal",
+  "edit_state": "Eksisterende",
+  "mo_article_ids": [
+    401317
+  ],
+  "referers": [
+    {
+      "article_id": 1203,
+      "hgno": 0,
+      "lemma": "åtting"
+    },
+    {
+      "article_id": 129074,
+      "hgno": 0,
+      "lemma": "romenhet"
+    },
+    {
+      "article_id": 48838,
+      "hgno": 0,
+      "lemma": "rominnhold"
+    },
+    {
+      "article_id": 57385,
+      "hgno": 0,
+      "lemma": "storfavn"
+    }
+  ],
+  "status": 8,
+  "updated": "2025-11-14 12:59:14"
+}

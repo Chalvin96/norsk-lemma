@@ -1,0 +1,66 @@
+{
+  "editorial_id": 150,
+  "lemma": "Hawaii",
+  "pos": "NOUN",
+  "primary_translation": "Hawaii",
+  "word_forms": [
+    {
+      "word_form": "Hawaii",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "hɑʋˈɑ͡ɪɪ",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Hawaiis",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "øygruppe og delstat i USA i Stillehavet",
+      "translation": "Hawaii, an island group and US state in the Pacific Ocean",
+      "examples": [
+        {
+          "no": "De skal på ferie til Hawaii.",
+          "en": "They are going on holiday to Hawaii."
+        }
+      ],
+      "sense": "archipelago and state"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "a0d121424057.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a0d121424057.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a0d121424057.mp3",
+      "text": "Hawaii",
+      "source": "generated",
+      "content_sha256": "419a9a693ca950b41581dc45f189e693e0da707bb1dd1dcd6e8997e06fa777cb",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

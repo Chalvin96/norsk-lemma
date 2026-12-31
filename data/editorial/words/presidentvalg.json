@@ -1,0 +1,86 @@
+{
+  "editorial_id": 57,
+  "lemma": "presidentvalg",
+  "pos": "NOUN",
+  "primary_translation": "presidential election",
+  "word_forms": [
+    {
+      "word_form": "presidentvalg",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "pr@$sI$\"dEn$%tvAlg",
+          "ipa": "prəsɪˈdɛnˌtvɑlg",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "presidentvalget",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "presidentvalga",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "presidentvalgene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "valg av president i et land",
+      "translation": "election of a country's president",
+      "examples": [
+        {
+          "no": "Hun stemte ved presidentvalget.",
+          "en": "She voted in the presidential election."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9b65b852c735.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9b65b852c735.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9b65b852c735.mp3",
+      "text": "presidentvalg",
+      "source": "generated",
+      "content_sha256": "e0ef451a99e335326ba6f8ced50af418a449116e65ebe2ddb68291c15bee0642",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

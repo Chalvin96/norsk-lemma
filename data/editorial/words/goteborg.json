@@ -1,0 +1,64 @@
+{
+  "editorial_id": 26,
+  "lemma": "Gøteborg",
+  "pos": "NOUN",
+  "primary_translation": "Gothenburg",
+  "word_forms": [
+    {
+      "word_form": "Gøteborg",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "j9$t@$\"bOrg",
+          "ipa": "jœtəˈbɔrg",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Gøteborgs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "by på vestkysten av Sverige",
+      "translation": "Gothenburg, a city on the west coast of Sweden",
+      "examples": [
+        {
+          "no": "Vi bytter tog i Gøteborg.",
+          "en": "We change trains in Gothenburg."
+        }
+      ],
+      "sense": "Swedish city"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "74d6d65ac696.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/74d6d65ac696.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/74d6d65ac696.mp3",
+      "text": "Gøteborg",
+      "source": "generated",
+      "content_sha256": "47c2d7ccd6cf156c9e32bc762091890350e9bfd8a66154068d77ed3e854aab6a",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

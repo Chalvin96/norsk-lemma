@@ -1,0 +1,17 @@
+{
+  "translator_a": {
+    "harness": "claude",
+    "model": "anthropic/claude-haiku-5-5",
+    "reasoning": "default"
+  },
+  "translator_b": {
+    "harness": "pi",
+    "model": "zai/glm-5.3-flash",
+    "reasoning": "default"
+  },
+  "judge": {
+    "harness": "pi",
+    "model": "cliproxy/gpt-6.1-sol",
+    "reasoning": "medium"
+  }
+}

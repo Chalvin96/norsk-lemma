@@ -1,0 +1,85 @@
+{
+  "editorial_id": 75,
+  "lemma": "kursmål",
+  "pos": "NOUN",
+  "primary_translation": "target price (of a share)",
+  "word_forms": [
+    {
+      "word_form": "kursmål",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"k}:$%s`mo:l",
+          "ipa": "ˈkʉːˌʂmoːl",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "kursmålet",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "kursmåla",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "kursmålene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "anslått framtidig pris på en aksje",
+      "translation": "estimated future price of a share",
+      "examples": [
+        {
+          "no": "Analytikeren satte kursmålet til 100 kroner.",
+          "en": "The analyst set the target price at 100 kroner."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9799074d34c0.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9799074d34c0.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9799074d34c0.mp3",
+      "text": "kursmål",
+      "source": "generated",
+      "content_sha256": "a0b2a0be9d9e35c0857a66edd109eb1cad27a3e505b0e0e3630bacfaf40b1b30",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

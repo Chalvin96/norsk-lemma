@@ -1,0 +1,95 @@
+{
+  "editorial_id": 76,
+  "lemma": "autofokus",
+  "pos": "NOUN",
+  "primary_translation": "autofocus",
+  "word_forms": [
+    {
+      "word_form": "autofokus",
+      "tags_json": [
+        "Neuter",
+        "n3",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"E*u0$tU$%fu:$ku0s",
+          "ipa": "ˈæ͡ʉtʊˌfuːkʉs",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "autofokuset",
+      "tags_json": [
+        "Neuter",
+        "n3",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "autofokuser",
+      "tags_json": [
+        "Neuter",
+        "n3",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "autofokusa",
+      "tags_json": [
+        "Neuter",
+        "n3",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "autofokusene",
+      "tags_json": [
+        "Neuter",
+        "n3",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "funksjon som automatisk stiller et kamera skarpt",
+      "translation": "function that automatically brings a camera image into focus",
+      "examples": [
+        {
+          "no": "Slå på autofokus før du tar bildet.",
+          "en": "Turn on autofocus before taking the picture."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "33be1b0ad587.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/33be1b0ad587.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/33be1b0ad587.mp3",
+      "text": "autofokus",
+      "source": "generated",
+      "content_sha256": "bbdeb3b9012bf459d32659efc44d16bb8607abfa24c9e9d96040a6fe0cd3a196",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

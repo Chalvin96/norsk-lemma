@@ -1,0 +1,61 @@
+{
+  "editorial_id": 9,
+  "lemma": "reg.",
+  "pos": "UNKNOWN",
+  "primary_translation": "register; registered (abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "reg.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "rˈeːg",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for register eller registrert",
+      "translation": "abbreviation for register or registered",
+      "examples": [
+        {
+          "no": "På skjemaet står det reg. dato.",
+          "en": "The form says registration date."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "cross_reference": {
+    "article_id": 47801,
+    "lemma": "register"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "f18bbc63b154.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/f18bbc63b154.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/f18bbc63b154.mp3",
+      "text": "reg.",
+      "source": "generated",
+      "content_sha256": "7155f4e7e4fa694b50f5a19cbd37fdd2f4567ce4c582153037f4cdae08bd9606",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

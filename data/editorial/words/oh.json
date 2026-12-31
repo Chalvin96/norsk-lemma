@@ -1,0 +1,55 @@
+{
+  "editorial_id": 170,
+  "lemma": "øh",
+  "pos": "INTERJ",
+  "primary_translation": "uh",
+  "word_forms": [
+    {
+      "word_form": "øh",
+      "tags_json": [],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈøː",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "brukt som nølelyd når en leter etter ord eller er usikker",
+      "translation": "used as a hesitation sound when searching for words or feeling unsure",
+      "examples": [
+        {
+          "no": "Øh, jeg husker ikke adressen.",
+          "en": "Uh, I don't remember the address."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "b70b4ce0c8b9.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b70b4ce0c8b9.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b70b4ce0c8b9.mp3",
+      "text": "øh",
+      "source": "generated",
+      "content_sha256": "381998d5c9faa00382eaa37b2b040b1585697e7b09c404e3d523dfccd46c039a",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

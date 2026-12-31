@@ -1,0 +1,64 @@
+{
+  "editorial_id": 18,
+  "lemma": "Irak",
+  "pos": "NOUN",
+  "primary_translation": "Iraq",
+  "word_forms": [
+    {
+      "word_form": "Irak",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "I$\"rA:k",
+          "ipa": "ɪˈrɑːk",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Iraks",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Midtøsten",
+      "translation": "Iraq, a country in the Middle East",
+      "examples": [
+        {
+          "no": "Han er født i Irak.",
+          "en": "He was born in Iraq."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "5ebad7a17961.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/5ebad7a17961.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/5ebad7a17961.mp3",
+      "text": "Irak",
+      "source": "generated",
+      "content_sha256": "8b17c75fef68619f2a431e34c51e6ce00deda95f1e8fef2b52f52c87dcd5821b",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

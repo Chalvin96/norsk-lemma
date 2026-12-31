@@ -1,0 +1,21 @@
+{
+  "articles": 93678,
+  "occurrences": 373618,
+  "selected": 696,
+  "accepted_headwords_changed": 676,
+  "rejected_headwords_unchanged": 20,
+  "outside_selected_occurrences_equal": 372922,
+  "newly_stale": 0,
+  "unintended_differences": 0,
+  "counts": {
+    "generated": 359242,
+    "editorial": 14351,
+    "pending": 7,
+    "legacy-unreviewed": 18
+  },
+  "changed_store_shards": 127,
+  "reviewed_code_changes": [
+    "src/norsk_lexicon/domain/panel/whole_word.py"
+  ],
+  "source_packets_and_dependencies_equal": true
+}

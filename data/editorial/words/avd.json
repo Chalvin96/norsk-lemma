@@ -1,0 +1,61 @@
+{
+  "editorial_id": 10,
+  "lemma": "avd.",
+  "pos": "UNKNOWN",
+  "primary_translation": "department (abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "avd.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈɑːʋd",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for avdeling",
+      "translation": "abbreviation for department",
+      "examples": [
+        {
+          "no": "Pakken skal til avd. 2.",
+          "en": "The parcel is for department 2."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "cross_reference": {
+    "article_id": 3400,
+    "lemma": "avdeling"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "ace295937367.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ace295937367.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ace295937367.mp3",
+      "text": "avd.",
+      "source": "generated",
+      "content_sha256": "6a7f2fb8f90149899660a9db50e1f7c5c00aa768e12a57ccaa62fb3a88e67a7c",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

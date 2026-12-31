@@ -1,0 +1,93 @@
+{
+  "editorial_id": 56,
+  "lemma": "utskriftsvennlig",
+  "pos": "ADJ",
+  "primary_translation": "printer-friendly",
+  "word_forms": [
+    {
+      "word_form": "utskriftsvennlig",
+      "tags_json": [
+        "a2",
+        "Pos",
+        "Masc/Fem",
+        "Ind",
+        "Sing",
+        "Neuter"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"}:t$skrIft$%svEn$lI",
+          "ipa": "ˈʉːtskrɪftˌsvɛnlɪ",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "utskriftsvennlige",
+      "tags_json": [
+        "a2",
+        "Pos",
+        "Plur",
+        "Def",
+        "Sing"
+      ]
+    },
+    {
+      "word_form": "utskriftsvennligere",
+      "tags_json": [
+        "a2",
+        "Cmp"
+      ]
+    },
+    {
+      "word_form": "utskriftsvennligst",
+      "tags_json": [
+        "a2",
+        "Sup",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "utskriftsvennligste",
+      "tags_json": [
+        "a2",
+        "Sup",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "som er tilpasset utskrift på papir",
+      "translation": "adapted for printing on paper",
+      "examples": [
+        {
+          "no": "Velg en utskriftsvennlig versjon.",
+          "en": "Choose a printer-friendly version."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "05f434400c5f.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/05f434400c5f.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/05f434400c5f.mp3",
+      "text": "utskriftsvennlig",
+      "source": "generated",
+      "content_sha256": "d5fa86ff9b37f4b724f4808af020e68f70a03ba99e2c495c243010e4b15ea821",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

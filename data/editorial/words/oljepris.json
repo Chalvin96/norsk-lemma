@@ -1,0 +1,85 @@
+{
+  "editorial_id": 32,
+  "lemma": "oljepris",
+  "pos": "NOUN",
+  "primary_translation": "oil price",
+  "word_forms": [
+    {
+      "word_form": "oljepris",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"Ol$j@$%pri:s",
+          "ipa": "ˈɔljəˌprɪːs",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "oljeprisen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "oljepriser",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "oljeprisene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "pris på råolje",
+      "translation": "price of crude oil",
+      "examples": [
+        {
+          "no": "Oljeprisen har gått opp.",
+          "en": "The oil price has risen."
+        }
+      ],
+      "sense": "crude petroleum"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "96e3244d47ba.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/96e3244d47ba.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/96e3244d47ba.mp3",
+      "text": "oljepris",
+      "source": "generated",
+      "content_sha256": "5ada8d77c648791a2764ee1f9a8559d47fa84de2b50a3f1dcbcee63c3bb212ef",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

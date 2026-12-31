@@ -1,0 +1,85 @@
+{
+  "editorial_id": 50,
+  "lemma": "landsforbund",
+  "pos": "NOUN",
+  "primary_translation": "national federation",
+  "word_forms": [
+    {
+      "word_form": "landsforbund",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"lAns$fOr$%bu0n",
+          "ipa": "ˈlɑnsfɔrˌbʉn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "landsforbundet",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "landsforbunda",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "landsforbundene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forbund som samler medlemmer eller organisasjoner fra hele landet",
+      "translation": "federation bringing together members or organisations from across a country",
+      "examples": [
+        {
+          "no": "Klubben er med i et landsforbund.",
+          "en": "The club belongs to a national federation."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "7b1630024a9e.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7b1630024a9e.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7b1630024a9e.mp3",
+      "text": "landsforbund",
+      "source": "generated",
+      "content_sha256": "55d470ba3dc0ff6d34c95606168ba394d6a88b94a82f139b59e537c3ebe9efbb",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

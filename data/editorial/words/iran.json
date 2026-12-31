@@ -1,0 +1,64 @@
+{
+  "editorial_id": 99,
+  "lemma": "Iran",
+  "pos": "NOUN",
+  "primary_translation": "Iran",
+  "word_forms": [
+    {
+      "word_form": "Iran",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "I$\"rA:n",
+          "ipa": "ɪˈrɑːn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Irans",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Vest-Asia med Teheran som hovedstad",
+      "translation": "Iran, a country in western Asia with Tehran as its capital",
+      "examples": [
+        {
+          "no": "Hun kommer fra Iran.",
+          "en": "She comes from Iran."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "3e4469f42c1a.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/3e4469f42c1a.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/3e4469f42c1a.mp3",
+      "text": "Iran",
+      "source": "generated",
+      "content_sha256": "9c8b1cdc23d2c3b24081e448016be63907fb68063a0d55b34504a6acbedbcc2a",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

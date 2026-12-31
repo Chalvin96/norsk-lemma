@@ -1,0 +1,392 @@
+{
+  "article_id": 1203,
+  "packet": {
+    "approved_loanwords": [],
+    "article_id": 1203,
+    "concepts": {
+      "el": {
+        "class": "relation",
+        "expansion": "eller"
+      },
+      "eldre": {
+        "class": "temporal",
+        "expansion": "eldre"
+      },
+      "forh": {
+        "class": null,
+        "expansion": "forhold"
+      },
+      "jf": {
+        "class": "relation",
+        "expansion": "jamfør"
+      },
+      "norr.": {
+        "class": "language",
+        "expansion": "norrønt"
+      }
+    },
+    "etymology": [
+      "av ⟪1|åtte⟫",
+      "jamfør norrønt áttungr ‘åttedel (av fylke eller bygd)'"
+    ],
+    "headword": [
+      "åtting"
+    ],
+    "is_fixed_expression": false,
+    "meanings": [
+      {
+        "definition_id": 2,
+        "examples": [],
+        "explanations": [],
+        "meaning_id": "0",
+        "meanings": [
+          {
+            "definition_id": 3,
+            "examples": [],
+            "explanations": [
+              "gammelt ⟪1|kornmål⟫ som tilsvarte 1/8 ⟪2|skjeppe⟫, ca. 2,17 liter"
+            ],
+            "meaning_id": "0/0",
+            "meanings": [],
+            "read_only": []
+          },
+          {
+            "definition_id": 4,
+            "examples": [],
+            "explanations": [
+              "gammelt ⟪1|rommål⟫ (for blant annet flytende varer, smør og fisk) som tilsvarte 1/8 ⟪2|tønne⟫, ca. 15–17 liter"
+            ],
+            "meaning_id": "0/1",
+            "meanings": [],
+            "read_only": []
+          },
+          {
+            "definition_id": 1,
+            "examples": [],
+            "explanations": [
+              "om eldre forhold: administrativ enhet som utgjorde 1/8 av et fylke (på Vestlandet)"
+            ],
+            "meaning_id": "0/2",
+            "meanings": [],
+            "read_only": []
+          }
+        ],
+        "read_only": []
+      }
+    ],
+    "pos": [
+      "Masc",
+      "NOUN"
+    ],
+    "slots": [
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/0\",0]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "kornmål"
+          },
+          {
+            "marker": 2,
+            "role": "english_anchor",
+            "source": "skjeppe"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 120522,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [],
+            "headword": [
+              "kornmål"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [],
+                "explanations": [
+                  "hulmål for ⟪1|korn⟫ i løs vekt"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "707f929044a9fbfb1db115a7e562b6f5edec9a56f47f7b977ee575a610e35d07"
+          },
+          {
+            "article_id": 53063,
+            "capped": false,
+            "definition_id": 2,
+            "etymology": [
+              "norrønt skeppa",
+              "beslektet med ⟪1|skap⟫"
+            ],
+            "headword": [
+              "skjeppe"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [],
+                "explanations": [
+                  "gammelt kornmål av varierende omfang, i middelalderen fra 24,3 til 32,4 l, senere ca. 17, 5 l (1/8 tønne)"
+                ],
+                "meaning_id": "0/0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "eeb5a5450f339e07a1ec22f3e2ff9ba360a9cf4493256ccf663749444fb6277b"
+          }
+        ],
+        "text": "gammelt ⟪1|kornmål⟫ som tilsvarte 1/8 ⟪2|skjeppe⟫, ca. 2,17 liter"
+      },
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/1\",0]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "rommål"
+          },
+          {
+            "marker": 2,
+            "role": "english_anchor",
+            "source": "tønne"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 48844,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [],
+            "headword": [
+              "rommål"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [
+                  {
+                    "clarification": "",
+                    "quote": "den grunnleggende enheten for rommål er liter"
+                  }
+                ],
+                "explanations": [
+                  "mål for plassen noe tar opp i en beholder eller lignende",
+                  "⟪1|rominnhold⟫",
+                  "jamfør ⟪1|volum⟫"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "64746726945a662525fec7c5b4dfe77c7a7409911bd9d07f46d4d931c44cad85"
+          },
+          {
+            "article_id": 63388,
+            "capped": false,
+            "definition_id": 4,
+            "etymology": [
+              "norrønt tunna",
+              "av middelalderlatin tunna ‘vinfat’",
+              "beslektet med ⟪1|tonn⟫ og ⟪2|tunnel / tunell⟫"
+            ],
+            "headword": [
+              "tønne"
+            ],
+            "meanings": [
+              {
+                "definition_id": 4,
+                "examples": [
+                  {
+                    "clarification": "",
+                    "quote": "en tønne poteter"
+                  }
+                ],
+                "explanations": [
+                  "om eldre forhold: mål for mengde som går i en ⟪1|tønne⟫ (mellom 115,8 og 139,4 liter, etter vareslag)"
+                ],
+                "meaning_id": "0/2",
+                "meanings": [],
+                "read_only": [
+                  {
+                    "article_id": 104884,
+                    "headword": [
+                      "som sild i tønne"
+                    ],
+                    "meanings": [
+                      {
+                        "definition_id": 2,
+                        "examples": [
+                          {
+                            "clarification": "",
+                            "quote": "passasjerene stod som sild i tønne"
+                          }
+                        ],
+                        "explanations": [
+                          "⟪1|tettpakket / tettpakka⟫"
+                        ],
+                        "meaning_id": "0",
+                        "meanings": []
+                      }
+                    ]
+                  },
+                  {
+                    "article_id": 125912,
+                    "headword": [
+                      "tomme tønner ramler mest"
+                    ],
+                    "meanings": [
+                      {
+                        "definition_id": 1,
+                        "examples": [],
+                        "explanations": [
+                          "de som kan og vet minst, er ofte de mest høyrøstede"
+                        ],
+                        "meaning_id": "0",
+                        "meanings": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "source_hash": "d0a172d1c2665e248da448977cd0078915c9f3694a413364fb4373d9ed797ab3"
+          }
+        ],
+        "text": "gammelt ⟪1|rommål⟫ (for blant annet flytende varer, smør og fisk) som tilsvarte 1/8 ⟪2|tønne⟫, ca. 15–17 liter"
+      },
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/2\",0]",
+        "qualifiers": [
+          {
+            "concept_ids": [
+              "eldre",
+              "forh"
+            ],
+            "english": "historical:",
+            "frame": "om $ $:",
+            "phrase": "om eldre forhold:"
+          }
+        ],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "om eldre forhold: administrativ enhet som utgjorde 1/8 av et fylke (på Vestlandet)"
+      },
+      {
+        "approved": "historical:",
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"qualifier\",\"56959d57c1b049b6ec86bd2a6fc2d7bd9eed8188bb9dfb8f978511e2021cfee9\",0]",
+        "text": "om eldre forhold:"
+      }
+    ]
+  },
+  "response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/0\",0]",
+        "en": "old ⟪1|grain measure⟫ equal to 1/8 ⟪2|skjeppe (historical grain measure)⟫, approximately 2.17 liters",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/1\",0]",
+        "en": "old ⟪1|measure of volume⟫ (for liquids, butter, and fish, among other goods) equal to 1/8 ⟪2|tønne (historical measure of capacity)⟫, approximately 15–17 liters",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/2\",0]",
+        "en": "historical: administrative unit constituting 1/8 of a county (in western Norway)",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"qualifier\",\"56959d57c1b049b6ec86bd2a6fc2d7bd9eed8188bb9dfb8f978511e2021cfee9\",0]",
+        "en": "historical:",
+        "reason": null
+      }
+    ]
+  },
+  "rendered": {
+    "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/0\",0]": {
+      "text": "old grain measure equal to 1/8 skjeppe (historical grain measure), approximately 2.17 liters",
+      "reason": null,
+      "spans": [
+        [
+          4,
+          17
+        ],
+        [
+          31,
+          65
+        ]
+      ],
+      "headword": null
+    },
+    "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/1\",0]": {
+      "text": "old measure of volume (for liquids, butter, and fish, among other goods) equal to 1/8 tønne (historical measure of capacity), approximately 15–17 liters",
+      "reason": null,
+      "spans": [
+        [
+          4,
+          21
+        ],
+        [
+          86,
+          124
+        ]
+      ],
+      "headword": null
+    },
+    "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"definition\",\"0/2\",0]": {
+      "text": "historical: administrative unit constituting 1/8 of a county (in western Norway)",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"qualifier\",\"56959d57c1b049b6ec86bd2a6fc2d7bd9eed8188bb9dfb8f978511e2021cfee9\",0]": {
+      "text": "historical:",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    }
+  },
+  "headword_response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"headword\",\"lemmas\",0]",
+        "en": [
+          {
+            "meaning_id": "0/0",
+            "description": "Historical grain measure",
+            "equivalent": null
+          },
+          {
+            "meaning_id": "0/1",
+            "description": "Historical volume measure",
+            "equivalent": null
+          },
+          {
+            "meaning_id": "0/2",
+            "description": "Historical county subdivision",
+            "equivalent": null
+          }
+        ],
+        "reason": null
+      }
+    ]
+  },
+  "headword_rendered": {
+    "[\"ordbokene\",1203,\"a25af81ceb98fc6e143e75566c4bd9aff47ea702941f43f039986f0b0eedac95\",\"headword\",\"lemmas\",0]": {
+      "text": "Historical grain measure; Historical volume measure; Historical county subdivision",
+      "reason": null,
+      "spans": [],
+      "headword": "{\"senses\": [{\"description\": \"Historical grain measure\", \"equivalent\": null, \"meaning_id\": \"0/0\"}, {\"description\": \"Historical volume measure\", \"equivalent\": null, \"meaning_id\": \"0/1\"}, {\"description\": \"Historical county subdivision\", \"equivalent\": null, \"meaning_id\": \"0/2\"}], \"gloss\": [\"Historical grain measure\", \"Historical volume measure\", \"Historical county subdivision\"]}"
+    }
+  }
+}

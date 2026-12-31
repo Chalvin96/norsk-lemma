@@ -1,0 +1,64 @@
+{
+  "editorial_id": 129,
+  "lemma": "NAV",
+  "pos": "NOUN",
+  "primary_translation": "Norwegian Labour and Welfare Administration",
+  "word_forms": [
+    {
+      "word_form": "NAV",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"nA:v",
+          "ipa": "ˈnɑːv",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "NAVs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "offentlig virksomhet i Norge som gir hjelp med arbeid og forvalter velferdsytelser; nå skrevet Nav",
+      "translation": "Norwegian Labour and Welfare Administration, a public organisation in Norway providing employment support and administering welfare benefits, now styled Nav",
+      "examples": [
+        {
+          "no": "Jeg har en avtale med NAV i morgen.",
+          "en": "I have an appointment with the Norwegian Labour and Welfare Administration tomorrow."
+        }
+      ],
+      "sense": "public welfare agency"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "42e0fdfdd861.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/42e0fdfdd861.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/42e0fdfdd861.mp3",
+      "text": "NAV",
+      "source": "generated",
+      "content_sha256": "90127e4e5cf9fc50a8067d0cc042f15685297726702681f2bd94d12ec1409adf",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

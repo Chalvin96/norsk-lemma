@@ -1,0 +1,64 @@
+{
+  "editorial_id": 98,
+  "lemma": "Syria",
+  "pos": "NOUN",
+  "primary_translation": "Syria",
+  "word_forms": [
+    {
+      "word_form": "Syria",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"sy:$rI$A",
+          "ipa": "ˈsyːrɪɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Syrias",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Vest-Asia ved Middelhavet",
+      "translation": "Syria, a country in western Asia on the Mediterranean Sea",
+      "examples": [
+        {
+          "no": "Han er født i Syria.",
+          "en": "He was born in Syria."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "8df6830a7da3.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/8df6830a7da3.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/8df6830a7da3.mp3",
+      "text": "Syria",
+      "source": "generated",
+      "content_sha256": "8fcc6f32297282657d691e7bea86905f10c330b953317475366d2097d610a3c5",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

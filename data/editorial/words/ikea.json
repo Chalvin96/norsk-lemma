@@ -1,0 +1,64 @@
+{
+  "editorial_id": 162,
+  "lemma": "IKEA",
+  "pos": "NOUN",
+  "primary_translation": "IKEA",
+  "word_forms": [
+    {
+      "word_form": "IKEA",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "I$\"ke:$A",
+          "ipa": "ɪˈkeːɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "IKEAs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "svensk varemerke for møbler og varer til hjemmet",
+      "translation": "IKEA, a Swedish brand of furniture and household goods",
+      "examples": [
+        {
+          "no": "Vi kjøpte et bord på IKEA.",
+          "en": "We bought a table at IKEA."
+        }
+      ],
+      "sense": "Swedish furniture brand"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "2decd938cb8a.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/2decd938cb8a.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/2decd938cb8a.mp3",
+      "text": "IKEA",
+      "source": "generated",
+      "content_sha256": "1a4afca2e8c891d3775441af83e8aa764d53d116fb9af3a7df682fc1ba900294",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

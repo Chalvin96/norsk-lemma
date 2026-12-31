@@ -1,0 +1,64 @@
+{
+  "editorial_id": 90,
+  "lemma": "Tyskland",
+  "pos": "NOUN",
+  "primary_translation": "Germany",
+  "word_forms": [
+    {
+      "word_form": "Tyskland",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"tY$%sklAn",
+          "ipa": "ˈtʏˌsklɑn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Tysklands",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Mellom-Europa med Berlin som hovedstad",
+      "translation": "Germany, a country in central Europe with Berlin as its capital",
+      "examples": [
+        {
+          "no": "Toget går til Tyskland.",
+          "en": "The train goes to Germany."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "1d4a35c18db2.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/1d4a35c18db2.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/1d4a35c18db2.mp3",
+      "text": "Tyskland",
+      "source": "generated",
+      "content_sha256": "9630d0d2fd0a8988bbb80943ef6ef869da644dbe83b0f1ac1e68bc4b71890816",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

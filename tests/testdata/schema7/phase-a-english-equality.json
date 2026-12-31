@@ -1,0 +1,27 @@
+{
+  "articles": 97732,
+  "decisions": 384409,
+  "counts": {
+    "generated": 382520,
+    "legacy-unreviewed": 1094,
+    "editorial": 786,
+    "pending": 9
+  },
+  "newly_stale": 0,
+  "equal": true,
+  "protected_bytes_equal": false,
+  "reviewed_code_changes": [
+    "src/norsk_lexicon/domain/english/occurrences.py",
+    "src/norsk_lexicon/domain/english/store.py",
+    "src/norsk_lexicon/domain/english/view.py",
+    "src/norsk_lexicon/domain/panel/packets.py",
+    "src/norsk_lexicon/domain/panel/whole_word.py"
+  ],
+  "reference_store_revision": "8fd7d8f8108",
+  "working_store_included": false,
+  "working_store_exclusion_reason": "Concurrent external deterministic restatement edits, audited separately.",
+  "baseline_manifest_sha256": {
+    "/tmp/schema7-baseline-before": "8b299ec8d1a8ae697959eaed4738cd023dfa17b5fbd60c56b15e3eec14cccafc",
+    "/tmp/schema7-phase-a-final-proof": "feea92138eb167676a0026df547eba5231894268b16cf6b361785ebf63f93bb7"
+  }
+}

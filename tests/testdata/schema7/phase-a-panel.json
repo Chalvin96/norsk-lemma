@@ -1,0 +1,1149 @@
+{
+  "complete": false,
+  "contract_conflict_resolved": true,
+  "commits": {
+    "export": "d0843bb4921",
+    "panel_support": "4cf533f6a00"
+  },
+  "restatements": {
+    "headwords": 224,
+    "senses": 230,
+    "fixed": 0,
+    "nulled": 0,
+    "blocked_headwords": 224
+  },
+  "structured_senses": {
+    "legacy": {
+      "selected": 448,
+      "filled": 0
+    },
+    "overrides": {
+      "selected": 161,
+      "filled": 0
+    },
+    "editorial": {
+      "selected": 171,
+      "filled": 0
+    }
+  },
+  "roles": [
+    {
+      "harness": "pi",
+      "model": "openai-codex/gpt-6.1-sol",
+      "reasoning": "low",
+      "reasons": "all"
+    },
+    {
+      "harness": "opencode",
+      "model": "opencode-go/muse-spark-1.3-contributor",
+      "reasoning": "default",
+      "reasons": "all"
+    },
+    {
+      "harness": "pi",
+      "model": "zai/glm-5.3",
+      "reasoning": "off",
+      "reasons": "all"
+    }
+  ],
+  "spend_cap_usd": 25.0,
+  "reported_spend_usd": 0,
+  "billing_note": "All three in-flight translator A attempts returned provider_quota before any accepted output. No numeric provider billing receipt was supplied for those failures; $0 is the response-reported run total, not an independently verified invoice.",
+  "accepted_panel_changes": [],
+  "transport_attempts": 3,
+  "failed_transport_receipts": [
+    {
+      "file": "translator_a-d33d4e60891a4df0a211f7a7fe18b96439b281e811142ca0592fd32696f27e4f-032edb0d4325f96ddd4873adec4be89990e1563aeffb64694cb9f1ebdad72366.json",
+      "receipt": {
+        "batch_membership": [
+          49543,
+          57991,
+          62343,
+          23048,
+          114184,
+          7049,
+          109706,
+          109706
+        ],
+        "model": "openai-codex/gpt-6.1-sol",
+        "prompt_version": "phase-a-editorial-1",
+        "request_hash": "fc7d9549c47469e41d636aa6410b4338fadad2dfcff052ddc2f20b9231db5bee",
+        "response_hash": "6e7185f27420072f9c2e52642f7d25ac6eaa268f89955da5fb41bcbea729e9b8",
+        "schema_version": "phase-a-editorial-1",
+        "settings": [
+          [
+            "harness",
+            "pi"
+          ],
+          [
+            "reasoning",
+            "low"
+          ],
+          [
+            "timeout",
+            "600"
+          ],
+          [
+            "retries",
+            "2"
+          ],
+          [
+            "reasons",
+            "all"
+          ],
+          [
+            "rate_limit_retries",
+            "5"
+          ],
+          [
+            "max_concurrency",
+            "None"
+          ],
+          [
+            "provider",
+            "openai-codex"
+          ]
+        ],
+        "usage": "{\"detail\":\"pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached\",\"error\":\"provider_quota\"}"
+      }
+    },
+    {
+      "file": "translator_a-d33d4e60891a4df0a211f7a7fe18b96439b281e811142ca0592fd32696f27e4f-1375f1a635d550b3d0ff1e6e37695d3ee4237ca385e50791250bddd567b4a29c.json",
+      "receipt": {
+        "batch_membership": [
+          23680,
+          65792,
+          66433,
+          66433,
+          22018,
+          26372,
+          26372,
+          10885
+        ],
+        "model": "openai-codex/gpt-6.1-sol",
+        "prompt_version": "phase-a-editorial-1",
+        "request_hash": "e749d9d271c3575b286965dfb96ea61c1a8a01a5e36f7523bb9be9e50be205cc",
+        "response_hash": "6e7185f27420072f9c2e52642f7d25ac6eaa268f89955da5fb41bcbea729e9b8",
+        "schema_version": "phase-a-editorial-1",
+        "settings": [
+          [
+            "harness",
+            "pi"
+          ],
+          [
+            "reasoning",
+            "low"
+          ],
+          [
+            "timeout",
+            "600"
+          ],
+          [
+            "retries",
+            "2"
+          ],
+          [
+            "reasons",
+            "all"
+          ],
+          [
+            "rate_limit_retries",
+            "5"
+          ],
+          [
+            "max_concurrency",
+            "None"
+          ],
+          [
+            "provider",
+            "openai-codex"
+          ]
+        ],
+        "usage": "{\"detail\":\"pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached\",\"error\":\"provider_quota\"}"
+      }
+    },
+    {
+      "file": "translator_a-d33d4e60891a4df0a211f7a7fe18b96439b281e811142ca0592fd32696f27e4f-82d08c048d46ac70f767ac53806e715d1107d62724d00ae0a8cb55b9fd439600.json",
+      "receipt": {
+        "batch_membership": [
+          10885,
+          23430,
+          31750,
+          57990,
+          68614,
+          117254,
+          7,
+          33031
+        ],
+        "model": "openai-codex/gpt-6.1-sol",
+        "prompt_version": "phase-a-editorial-1",
+        "request_hash": "62706c8ced2191a20dcaeeb4f51a975197572a2fa0de1248238bfd69e2c2d4f4",
+        "response_hash": "6e7185f27420072f9c2e52642f7d25ac6eaa268f89955da5fb41bcbea729e9b8",
+        "schema_version": "phase-a-editorial-1",
+        "settings": [
+          [
+            "harness",
+            "pi"
+          ],
+          [
+            "reasoning",
+            "low"
+          ],
+          [
+            "timeout",
+            "600"
+          ],
+          [
+            "retries",
+            "2"
+          ],
+          [
+            "reasons",
+            "all"
+          ],
+          [
+            "rate_limit_retries",
+            "5"
+          ],
+          [
+            "max_concurrency",
+            "None"
+          ],
+          [
+            "provider",
+            "openai-codex"
+          ]
+        ],
+        "usage": "{\"detail\":\"pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached\",\"error\":\"provider_quota\"}"
+      }
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23680,\"09acdac46c6b22d41ae4c75a592f5acfad35d7a582394283f1d89ae8a4040262\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",65792,\"d8dcc8158c084040b36021c65bd2feed1b257b905fccfa59070cf52f5578b7bb\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",66433,\"d7d2766480768aff54de16e8162ddb9ad5d0c9d39ee70fef647a8fcfea09adca\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",66433,\"d7d2766480768aff54de16e8162ddb9ad5d0c9d39ee70fef647a8fcfea09adca\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",22018,\"226b6281e262bca43d611f5a64d3405fcdebdb7dfbd93073aff2154b944bfa1b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",26372,\"9ae3db57962a17df85371560122a58f9ffe14b4b1836300a66e7766633b1b6f6\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",26372,\"9ae3db57962a17df85371560122a58f9ffe14b4b1836300a66e7766633b1b6f6\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",10885,\"0764541a061a9e0c649bf836f7e799dbe72b80373de4726b41827e67a334d6e8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",10885,\"0764541a061a9e0c649bf836f7e799dbe72b80373de4726b41827e67a334d6e8\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23430,\"5f7d566b09fb8c909bd4b4343489452c5a668da9e346227d34b42d59cab857c7\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",31750,\"4cfa1dcb9b91644ccd280249b8f62558124f9503c900b113a69e7d6b700f6d30\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",57990,\"97e17567e29d446e3818ee26e86d4c0a345438281d92df76d55d7cdbdfdd4b99\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",68614,\"ca039b9f420a80eeaf124e93f62a8eee7dc3bb42d149ac1a9a21c114b339391c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",117254,\"9bdde764b30e9883fc27914eaffcdfbb46bf4a5101dcf37c774004d700251176\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",7,\"db2f97f8741c660c86ecda4ae58efa335d91d0589483ecd98d9f913ac7794e88\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",33031,\"4c19bd49b1a5aba667e085fa289b40eda61fc556bb8ea4fbdfa016cea9abb0ad\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",49543,\"01f05b44b67a93259fdfa948e1d1314633820b1cebc826b2718b3fb825e35980\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",57991,\"ab62fb19ffa1d3dfe43840a6aa9c900db38607bac4d3b45af9663d9075bf0601\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",62343,\"6b7cde787616e5849e4b361f8fe2e069abe963a1bb24de6fd7f1e58374131198\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23048,\"6447fd2d3d305579b3bfa6cd5041d35561447ce0e81177ea162f341dfa0c6b0c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",114184,\"1307b29b56c3434792fd6d7aee4ec43ec1fa67947e89e07badf01eb4d55af55a\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",7049,\"0302dd4d338e03f0315cb8bfc838cfd3e14d062a1f420b9d899f92cad0daea32\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",109706,\"61bc7b651fc0ee8440eed1f6b576269716d212142091fccb2f2ee3f89e88733d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",109706,\"61bc7b651fc0ee8440eed1f6b576269716d212142091fccb2f2ee3f89e88733d\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4107,\"09ed24e304fe1633a36aac354d128ef9903acdfc0e3abcb93b3ddd0755b183fa\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",32139,\"7bcc0e7bce608ba45515f71f3507773d4db07edc079e43d3ca457872ec11b7bf\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",33419,\"6ad8fa73e47baee4dd6887a07d2e26cc88b7f64b32c208fd8269172d4e8459ba\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",50315,\"6caffdbd37791bdc3060e77721d360c343112305b87250ea442da8ed5f3a80a8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",46604,\"2b42f355a4ad5ad21387f4ef8c63b93eca2d2ec548479028771826a78f40d20d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",62348,\"77e5a609c3dcc02bfcf35e8cee9eda4e5a588cb996b418875324a61405c5dd00\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",62348,\"77e5a609c3dcc02bfcf35e8cee9eda4e5a588cb996b418875324a61405c5dd00\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",63884,\"8bec03cfddf8bdaaa28fc751fd8fb41ce3435fd8472f6257a1b395b83d6779aa\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",19853,\"7e42b98090199701e62bf2d92b73d9a21148c5c6f12a42cdfd25c2c7f2f3ea76\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",127501,\"5d5692f902ccfb9ead2e1eaedbabaf783f5a60d10855775e6386afd548dd8177\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",66830,\"cb2a190c5e224fe6885ae6444dd080ea00e4c8f56e45cf2790aa43fc9cd36507\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",120462,\"6223330643d4f0bf54ec8b61f327652f08f24bf2baf2d4cac17d889703be2137\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",32657,\"397537896becded7244271af8ed1111196e28f7605ed512eaadac0a6a90cab83\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",32657,\"397537896becded7244271af8ed1111196e28f7605ed512eaadac0a6a90cab83\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",30994,\"2610d66366bdc188865eeb0bf916fe5f969fd8fbee6bd4ba6be878bb69593f3d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",64274,\"a60649086e0502f768c9ade9f70c460dbe271059bd59b4c42907ce3a89a20c28\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",28563,\"f9b8cd060166631bb52e01deab4a9744a922c198bac839bc98771cf5713d9376\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",34835,\"195d1161784fc8e7dfac09f5e9a2fa10bd908bd0e4f59fda36f88e6b4a1d8aaf\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",54803,\"3ff7c9100c5665c748ffa192da9ebb2293830fb95a79c7f949029590cc399688\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",49173,\"829eba21cc93850ade9f41cc7a163ba1d698b976cb91f96a99ab17f24a6bf7fe\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",55573,\"4e4be080014c1a7e6caadde1f5dd1f7fc8243a7ff951f8eb68ff48a16d92d1d6\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",65302,\"d8b3fbfd77c326b7e8407dbb4a3c63906e54bf493f626fbe93268c02062433a0\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",7831,\"ccee1b702378d9f68dfe66aaf1c4022499df0e30ab4077b5c879471afe97cfd4\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4120,\"de9ed5955677b53a9353c4c47bc916a5e55e05d0322ac5c6575e3f438596006f\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",55576,\"a1572a18364c17ccfa5cb335a8f8fb4b054ec92f58eaad97505bdb0f7eb19c59\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",58776,\"703d1413b7270201ec29820566206cae1792b5e8e0902c88c1e1e98165eb9b57\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",46745,\"19bf5b2df1e4498e88a155669e36e8f1779dd56bdd6be0ffb770feec7da3e26e\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",57754,\"e567f1638522c0613f0807e69076da0dc44972cb54a035f26d22f37a8df5616c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",52764,\"c51b957f16627c549ba7e6b271868a57990ff9fe58eda9f9d1b5836c31326c6f\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",18205,\"92c56290ac981fdf10172c65059ad43b503017bfd204d90b87034f77f6cd56e5\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",52765,\"8fff7dceb9a1631f080de5b2416e0367c54c4645a8ae1137247ba5bff670010a\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",1952,\"ee9baef627a4112898e32b672910f4ed40fd779475203bb4bf040f8fe471b5ae\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",47393,\"3cbdb03027d588fcd8880386acbb549a1041b986d7ebe9a1daa032576d6390d6\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",59425,\"691e83763e07fee3cb74deb4e11f962b006124d0f5c8a95f6220edf75be9a9e2\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",2594,\"1dbd917b62763d42ab57dae2cc4f8f7b2ff6a8b9d5db1afe74d96caf24990c9e\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",54946,\"4f9c9d6b2366dc07692c04b0e36157b308b636cde4d8b4056c027dfcf3f3128b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",44195,\"a030a4bb4190319ae03fe9be49b17de2d35687e2c06603d428a420406409785d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",57379,\"be11915cd835984791d42887f0f44793bc0e02182b650ed0f19186e93edb0f63\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",54948,\"b60c6e92b100b3a780098a39de383e1b7ea42d1a9bfa2c0313279071e5f9c92c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",19749,\"d234e026e7ce5a939d5fbbdddb1619889ba00826e448114a3a5cdc2edcdb4b75\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",19749,\"d234e026e7ce5a939d5fbbdddb1619889ba00826e448114a3a5cdc2edcdb4b75\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",43813,\"8b1f98eefb0f6e61bb3c5256bee04777e06bbcce6acb11d22e7764786dffc556\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",70053,\"1633a8edfc6be4ea8fd034f6513170348ec3d7e25f6245d2a30a616f6e238554\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",70053,\"1633a8edfc6be4ea8fd034f6513170348ec3d7e25f6245d2a30a616f6e238554\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",19750,\"f3400cfba3ca6bdf7ad95c8403e00edade52950a4e723b63cbfaf147d2efa02c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",19750,\"f3400cfba3ca6bdf7ad95c8403e00edade52950a4e723b63cbfaf147d2efa02c\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",69031,\"f4fd796af78764a4d0771445d27709f27cc0395e0531cac1d7b24cffb92b00df\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",42536,\"13e81ce6a4dc92545abc78e76658ad509347d62749f45e707d4a8d7199d25c81\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",48168,\"f5db28ae4bc3ff79c3c0b92bf3b0b868af1ef5315a9ea767765568e3c0a0bee2\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",14505,\"f088307e4294ae67c614051445eb660e88f336404db6b2c3d9242f86c48a9722\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",33705,\"065549c22024093b0fa3b043133ce2ddf6c58bd76ed3106720154465fc53897e\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",118571,\"84d264134ee4c631e49f3de0fcd0a3f93b8e15d052d2b2c33e982572c07ac750\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",15916,\"3b3f3657ef83d38e69e4635a6154d15a3db81c345ebdcf29a0e64f2ef75191f5\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",29484,\"77cef9dc3a2e877319ac65369e3173b72d38a6616f84700e29be3c595bf90df1\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23085,\"b1055d490115960794f7035ef72d905fd71fd76e1f1babd8a1b996e4017c727c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",36526,\"388ccf9dbba4220a94e8b5900ad534a065033dd67bccf08bf08c282b50db5c99\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",64047,\"ec5187bd9a09cb3fe08b37cbd766dc82b32f9d726966f2d7e0cc3192a6d0ed84\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",63792,\"cf28e13c131cfc8e42f08b6e1d2acfb5a0b20ad45e1fa7a5977401b325222428\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",115632,\"2c12e4999f5329bffeaeb38dbff895e4a2057f89c62cf18418883cd608d4ee69\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",50097,\"e7ec51989331dbed29958ed88e39154295291bcfe3236559d14cd92f0f19b5b1\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",121649,\"c4c970323c0595b5954283e07a2562d7ed634e67a0fbafc6052f7967deb33674\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",99506,\"eed51a6c1e6c9eaed86b7caf38985cfa4d9bf8509f5b7befafaf2c4575c518dd\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",5555,\"b2db22cf84deea1140dc36cb3fe875e7bdbaa6691206d047a02873000f3a45f7\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",14771,\"1cf43a735c279185a201533039670969e9c0af8a8078a92b4e672d0271abb3c8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",49459,\"7921d6420a02ca598cac1ff53c51c7df2ed3e20e923bfc2f009b69745d8025e9\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",57395,\"1317d33112da87fe329ebadcdc632d88d360200eaec484a57b4006ea0769df22\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",122291,\"93fcb9b71f25de63898a65adbd3235f9f8c231a1de000a59e24c5969d3447425\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",7860,\"7abb2d7113ef7d808378ce00beed7431f9f3e4ab861651bd62ebee79650065a6\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",8628,\"845d5a44c232fe9bb7be2b7bab924c6cdf477f01d3413f7e713a7962f9d07b5b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",70580,\"ad2f12f08631c23d7f349a480ff07ef9de202270b9cd94e54140b6c588ea1643\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",35253,\"e584a167b9c82c2d728e7150d46619f1d7d3c80ee3cc0b737614b4b5e7ccf0b1\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",48437,\"ad9a03a7315d60f8a0fe3bc08ae81cf607104032512856767d322ec8d52e53a0\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",48437,\"ad9a03a7315d60f8a0fe3bc08ae81cf607104032512856767d322ec8d52e53a0\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",2742,\"90e578c7839937cc46bef968c5935a37fe4eda84c832eadb8201ff375e4e1976\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",65206,\"7e1e64e84f33c617566a1f91bdd2c576b8a748af50e9184cf29e4c653b1af658\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",50488,\"2612ba2f14a45bec6a832cfd01d94e2e2193e0c43d2b530b76192553ca12483c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",66233,\"7a10bfc8e4fc92ce23700bf4c4fcb205674b28617124878ef98018e9d851ee81\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",18874,\"38ab57290d28c5becf101decafb94dc746a874e96c22a7fc141ba9675b910c80\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",52795,\"e2350d9f8869045da85e9260eb08bc7f6d6f046a3153130acb28963599b73509\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",14268,\"11814a77c5065bfda097775df4667247358062be60d1885ff4887ef91949030b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",3133,\"079f893acab167016ab64af3ea3bf93903ca086096b7e32e1aad6882ed7194b4\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",110270,\"88d40b6e830f912d4610e1a762ddef5a138d1c7983108edcb5d30065218e291d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",64575,\"e0cab55b66ad2b023bc9a8a7f19bc428a5e35810ac2bee3e2a33ae1c5a6af259\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",35520,\"1f7438b865c3641a64715b4706f356d77900f425f93881a63b3e41355fdbfcdf\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",61504,\"3d41f59adfa84282ea607e25c61af3ae2c7f8f64037ccca69c2c1b21c25b71d1\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",11585,\"333fa83292d2f5d6e1d25ed7a2d18e0d40b8fc587b17ea68c4ef4ea485284fab\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",17346,\"5fa7dbbbd160cc2957f85ef683f818990c0818df2f87814b559e3209228ebb0b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",51138,\"af10f8b436c0f5109af766f83b484cfa7d1e199803f0ccf1c36c1fd368106508\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",106948,\"c96f5ecd581f1a5a757e8fe65101288f70c2374f09c7f57b17ed2938e6b33f76\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",50629,\"2aa65b346f4c8b5e8e82fd9d7b9dcf79461baf05e2ca28ab27fdaea9a7802ea1\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",50629,\"2aa65b346f4c8b5e8e82fd9d7b9dcf79461baf05e2ca28ab27fdaea9a7802ea1\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4550,\"d3e1feb9d06cf14b647e644d3979f34b9b4cf3266482a27b68bc08d4002dfec7\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4550,\"d3e1feb9d06cf14b647e644d3979f34b9b4cf3266482a27b68bc08d4002dfec7\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",59206,\"2f5904251f072e0deea6cc5ea633f9268ad05972be0b2e02eabb6121ca908d2e\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",134983,\"67e77f161582be5abfb9a0f21d41d161dcac917f3915f30ff99ceee79bce3b3c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",32456,\"e35279fc83f29ef120570b4e59ace8543886dcf01fb59f3fa3ceb7ecdb23eb78\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4425,\"bfa34df46c34eb4cc5ca0f2efc042869da7d66c48a1fa9c872b9dea75bde06de\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",67657,\"fa5cb23b04b0c0b918d90570709f6e3ebfb74cbbb8816897f6b53341a4841ff3\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",3402,\"26fa4fa91285abd24cfd294dddeef5378de84a564c2fac842042405e069396bd\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",117195,\"734d68e25beb798f4e5b9ecbca3560612ab98582b83d95437f8f3b00b63b1de3\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",3404,\"21e4c7587d2df18773e6b20fd788235a2f87f71b93d4853a5d5046ab0fa86419\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",13773,\"f71a8fe41ccc51eba502556db36467f20c61e17eb4f232a33dfe956b2a7c02aa\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",47693,\"801ef4465328d86eeb086061964372f5caee869b9680080509b12748b9372b82\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",19150,\"9ca071b57839a6012724e71368b0e0d557a7e66a1c22d94f7eda3bb4acab9242\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",36688,\"f833083644b25580934dc4333a10edc0d305c8aee114423e5ac8179b9ac75634\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",48592,\"ac54bcc5a886538daaa97095dcb6011636f047e1438ac5a04d04d0fa8378ce2c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23761,\"bd43adedc054cf1db93d45c6c0e69fe47c70b1e9278c8a74c7e5d59f93a43374\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23761,\"bd43adedc054cf1db93d45c6c0e69fe47c70b1e9278c8a74c7e5d59f93a43374\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",34513,\"273215b6e3a648e71532e2d8a240b763b011cdab9661014269358e359a9c4ee5\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",24018,\"a1d709a2b990f9d6fd82ada136ec6f9867df5236760e518b1d2282dd71a16982\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",24018,\"a1d709a2b990f9d6fd82ada136ec6f9867df5236760e518b1d2282dd71a16982\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",53714,\"55ebe5278a14ecce40930139df690cd6bec278c71e73f989bc2e5a0ccbb680cb\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",64466,\"95febb5ffca6294c01385c454f69460f1c59261c581ec9de15564a3d0bdedb0d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4435,\"c6a59922997b01a621b692588b9b86c8c0689ab699e3dac10edcb02f4c8b61e8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",60755,\"d8e6e33f96ec427c50b73733093c16c609cd8b1f2fde2664feb5a8c08a26f71c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4564,\"f48574b34d8e485cf963f47bde5a4516380f8d416c6e6a4ddb1e6d476d3e9961\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",44756,\"85cbb379f69176857c44ece96e158e4267d02cba7bdc0eb6c248c63d0b681628\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",47828,\"9074be7ad60f2355c603f9451e30d31337d4bc692d39e5c72d04c3e24d1d21ba\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",99412,\"d41f6b45661c6f86486ff52f1e007986def86adcb35c61708c13b747fa546672\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",37846,\"99aa91e06db2681830a447a3987ad10b28ec677ec50fcce22ed2d2505dcffdee\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",136022,\"f53732f6cbc8460f3f5139c4250195b7c368f579be33c7b13432616667b8f73e\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",32599,\"a0dc332507dd87cf0977e2b4fa0ec3151f0c6bedbf3449d287af21f4f85bd557\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",4184,\"1c1be0ebed8c3deff2b2b9202ee135af774c86eef7dc75be5620c9b899877d13\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",56280,\"4ddc67a54067e762d300997d8ebb4ce4b174b1f8d1cf90c1175f19fe84895b1b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",732,\"1fba29b90a0ecd7efb603f7c9ae64fd3c7cc29a69f0ac7aa0aa9e558a519c926\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",9820,\"86c82021190e4aa5293e25e2e2bb7a7d70d3e12840da2f7a373aa826d5c38470\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",35676,\"5f684bf6e7ac488f2cc0f2f2022b4a908056b72be677acf1613445debecf4dd9\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",7261,\"c99b1f8c7cf06cbb598abd34f32495b6984dc786a9c3db983ee510be0ff13fec\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",54237,\"5789a55553077496d1e4077fbe97ef30f8ef0f42ce2a6c4d0f675ee6f75ba777\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",134877,\"380e0d173405dbf00d306f151d5b3fd9b82eaae244e7f240171d4fc1fbce0343\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",69214,\"d998d72533b519463f57f50d089e4d69d3232714e13a6b7140a5b86ba54d44ad\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",70366,\"724020a50fec7a5846a9c583dbf98db853c36aea15afc0bf16e3cc884c3c40be\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",5215,\"42317243b34fcd52178705a9a06c4e692fedd5b0cfea4ebe096cc7f3d6d4565b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",11231,\"af9a0e98a13db01fcab078bff5f8b14c6500a7b5d4390069b16dc6a344104f14\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",97889,\"3c7d31f98224c4d86eb32bbbbb81938e2030cf827607ff9bdd837b24c6f9ffd8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",5858,\"736811a03ea4daffc9ebffa59ae4dcba05a9a2d56351101654935da27d952ec3\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",18274,\"a43398da398f78dc279fca188dac60c1078e418ebb557432f4ee5c81ef43a1d7\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",42594,\"c3540ff21322e156441cbff4bbf005e4b68e41e972d9e215c8df6dedf7fe4762\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",57187,\"b7ddaae5e308eab700f0be16d925f65184879c2d2c439df1b9149a58a7bc7277\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",58852,\"9c656b7650fa2f7a5debc63a72e7d7ed6416d5160ce91644c8bd89f172d69f4b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",110181,\"6b575915e1199520e9a680efd863e739ce8a3f7b53a107f21aac7b4487c163fa\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",119781,\"504840fe38ee007d410886c9a3b4f8c0a8c8908d7923b793be5c2bda02b9c376\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",15974,\"1e7a6facff3efd59c6f6c8259aedc0858ea40a290886b072a856ec04059cd283\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",121702,\"3a2b9a21915cd4193155e0a481640f20cabbbfac7e118892202fedd6f78bffc5\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",11239,\"e38f5f4293eeafd8bd94f1b6829fa83c7f20394366f54b1fc8361fff0b1be724\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",13287,\"6e0cb22ff55700c771243bf4735c5e08daba171d136e964b74fe0ccd78c95b94\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23783,\"337ab5d4afb3ba73e4fdaf4626731283d6698dd8402722a84bc9251b8f472ed6\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23783,\"337ab5d4afb3ba73e4fdaf4626731283d6698dd8402722a84bc9251b8f472ed6\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",40167,\"da8e3dce1f0c5d067dbc97e4156838f89091e057afed1721b7db376284db6ee6\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",68327,\"f7e4ac8a0faa8d008a42312253a8be950f507bd7de140d807bb1897620fea38a\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",17640,\"65306447cf96c21551981ccc033537389c92f2f2ddd46ac3a576966cba3f0919\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",17640,\"65306447cf96c21551981ccc033537389c92f2f2ddd46ac3a576966cba3f0919\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",21224,\"1757014c36344c4b239ce8de51aab26ceaf84f63920eeb71da1b3f696762f800\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",25577,\"b59295671509891893a5c5060e9d675ed42e0167b15a3a299f28c13d2ea43136\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",12394,\"8b16be52f7d0af11ee2fef54b60dceeeb7cc309da599a87fdb4ede9e8a6ccc03\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",27754,\"4913f5174565b2ef9f25fdd2ea40763deefdbb0c29e37692401eafa39d09a7df\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",56682,\"5832b2b284d308de4a430402556eaa9cd07c105eeba612467d9f5d416be41e2c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",27115,\"7252665717198603b72dbb2cb62fc0e9a40bccb2c6c40dcf7410e7d68163c863\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",44779,\"8c57c6c202de4511783687b03a0c6f46c262d207b478c612658d2d8e15eb446c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",65003,\"ef5a06e63d5762a22905825c928588ef62e5e1f34ba3c9a7b6795536b4102797\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",65003,\"ef5a06e63d5762a22905825c928588ef62e5e1f34ba3c9a7b6795536b4102797\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",68587,\"5a72a6cefcfce8a3a15910b423e9f58c2e9b9f37052ac794f6aab3530c8c9045\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",2541,\"fdc6e7cee687655b740ec1e8ecadd674693f1f4077176213a22408655a9284df\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",22509,\"cf6433cf6f3e975c4420866f72e3fe61508d18544424e2e158d2d87f9e650ee5\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",22893,\"c3a5d12a142cf9c496d03b4d1f4bce51173d261d3b49316f71fb4166c5dd4a18\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",52078,\"315985a12fc714f418330d6a23b6d445057bab86f37c87efef2159f82a82750a\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",128494,\"779e3a1248713833552d65cdb15190d887f13bef434519fa7b14f92877ab369f\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23535,\"ce97c538678c3e236be0b5ffdfe7ce2ac7cb310918cff39a4befb15a4a2654c9\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",59887,\"ffb14cd5bad887bb30f30d8b2fa82987b7f342241f13f3506d8864d89c80b60c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23664,\"2cc55978e5c0d5edb7f142cac171182c4d05f971d32fb367de1f43fafa1018c8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",52593,\"ec238767983497552bd4f2dfb6620b3991e9f8f4c15b5ad61c23f12f46d1434b\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",52721,\"9f1f806c51dd060c586500c28c922928bc1c555f4abcafd9494f376e28bb2cb8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",16882,\"e494f1c2b38ca896b5624366c583acdfec05af2da7d0c6f80c4ab029cb2bf8ac\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",16882,\"e494f1c2b38ca896b5624366c583acdfec05af2da7d0c6f80c4ab029cb2bf8ac\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",26610,\"b0b748723e7b08a88ba0d8ea0a69a6f27012b47bffd188d628c2434bcbb26259\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",62834,\"552b1b6c6cf1577f891c4dc198e250979a25f3eddd40c6cd01c7cfc2f2a7946d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",11507,\"dbebe4ad8c96d66aabf2a80318cbe99ef81d4f04f58f8afcb808cf2757c33cb4\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",39923,\"7ca95e00656e9316e4af794d3cb1ac5a11f778435c01b5b73db99bd7dcf978d4\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",23412,\"f871e63e8bf6187db138a3f66b6f1f65e26cd1ab55c8c332afa767c5e0b09493\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",47220,\"bc15f2348b4a21e09524d74985cb912cf3cfd1980a8e53a55ae5f5dd950ae58a\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",3829,\"60223191e5df92d5cf048b6aa103a3f9ac1897a6667d46d47fd3f78b23786bf2\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",46965,\"803093639bd5b75862758bfd9b4a549d16e34a39630527ed5ee51b447bd973da\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",55157,\"a4fcbe503cbd6455f48c39cffbc1475da1290e6fc417b91d19ceac029de97897\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",67573,\"f6b46715f6c43b69af23ef5033e4d02afd44748f792201d883bfc746715e692d\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",109301,\"dba975bca8ebfcb8f7a1c62ec97f42a75453a12c5acc393616b088fa1138c296\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",120693,\"4b7a6624acaa9743aec8cd9eb282516cac3dffe9a107dc254466e72379aaa86a\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",1270,\"1252fd5aa3091b03995d26ada57cedf25167c28825beb77f5889f466e6789a46\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",50038,\"121ab4b5fd3db9a423c03f177ff7bab08826b2ffbcc6efba9e2f5fc8ef42eb45\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",35575,\"9ef52d3b110c8f66216f16fc440e3228af310c6b0f35626a1c8e6b48ad1f3e23\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",3832,\"b87c6337aed8d5f067963c76641aa110ac0bf9baffb0b4bdd5b9154b6f7c047f\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",59896,\"f1a0b87fa6ea28169a33641ebd1207fd122ea45762092290dec47d6b024b494c\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",12665,\"962e06ee4f93167f68e0c6bfb3f84dc8d5e95bd13fc4c4f07fbbfda4dfcab4e7\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",12665,\"962e06ee4f93167f68e0c6bfb3f84dc8d5e95bd13fc4c4f07fbbfda4dfcab4e7\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",56057,\"088ff32e1a0ae6f959c9f58ca44c977d61c864e1e7fe73cfa44200f3ebfb7687\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",56057,\"088ff32e1a0ae6f959c9f58ca44c977d61c864e1e7fe73cfa44200f3ebfb7687\",\"headword\",\"lemmas\",1]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",68219,\"66c4c833e0fdee717129c80eb02e8320d25dd551d9e7d5eeaed398701fc14933\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",636,\"1f83611ef123b8a04a3e99a5e78916d3ac4c91bcf21cd51385c7ac5a07eb2446\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",55420,\"92df07d43d8288dcc20a2c6a05c0130d6f20b0a538a241089d37ff8e04d2adca\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",56319,\"aaba933a202e5c7fbc18adba76bd03ffc3476ea620f854453ec20822ea7dcbc8\",\"headword\",\"lemmas\",0]"
+    },
+    {
+      "error": "provider_quota: pi provider entry openai-codex: ProviderError : Codex error: The usage limit has been reached",
+      "id": "[\"ordbokene\",56319,\"aaba933a202e5c7fbc18adba76bd03ffc3476ea620f854453ec20822ea7dcbc8\",\"headword\",\"lemmas\",1]"
+    }
+  ],
+  "unattempted_headwords": 780,
+  "stop_reason": "provider_quota: openai-codex usage limit reached. Translator B and judge were never called.",
+  "journal": "/tmp/schema7-phase-a-panel/restatements",
+  "external_edits": {
+    "not_committed_by_this_session": true,
+    "headwords": 224,
+    "senses_nulled": 230,
+    "shards": 108,
+    "audit": "tests/testdata/schema7/phase-a-external-edits.json"
+  },
+  "raw_freeze": {
+    "files": 98180,
+    "equal": true,
+    "changed_files": []
+  },
+  "verification": {
+    "pytest": {
+      "passed": 1203,
+      "skipped": 2,
+      "live_model_guard": true
+    },
+    "focused_after_review": 105,
+    "ruff_check": "passed",
+    "ruff_format_tracked_files": "passed",
+    "ruff_format_worktree": "fails only on the concurrent untracked scripts/schema7_clean_restatements.py; left untouched"
+  },
+  "baseline_store_revision": "8fd7d8f8108",
+  "baseline_store": "/tmp/schema7-phase-a-original/data/english",
+  "baseline_before": "/tmp/schema7-baseline-before",
+  "baseline_after": "/tmp/schema7-phase-a-final-proof"
+}

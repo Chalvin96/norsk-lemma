@@ -1,0 +1,64 @@
+{
+  "editorial_id": 23,
+  "lemma": "Marokko",
+  "pos": "NOUN",
+  "primary_translation": "Morocco",
+  "word_forms": [
+    {
+      "word_form": "Marokko",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "mA$\"rO$kU",
+          "ipa": "mɑˈrɔkʊ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Marokkos",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Nordvest-Afrika",
+      "translation": "Morocco, a country in northwestern Africa",
+      "examples": [
+        {
+          "no": "De besøkte Marokko i fjor.",
+          "en": "They visited Morocco last year."
+        }
+      ],
+      "sense": "Northwest African country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "64530badbf27.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/64530badbf27.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/64530badbf27.mp3",
+      "text": "Marokko",
+      "source": "generated",
+      "content_sha256": "1ef0119deb8168301f4c245b07fa480ba8d05eaa8049319a63afe242775729fd",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

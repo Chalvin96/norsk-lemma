@@ -1,0 +1,960 @@
+{
+  "article_id": 29943,
+  "submitted": "2024-12-04 11:35:09",
+  "suggest": [
+    "klasse"
+  ],
+  "lemmas": [
+    {
+      "added_norm": false,
+      "final_lexeme": "klasse",
+      "hgno": 1,
+      "id": 35338,
+      "inflection_class": "m1, f1",
+      "lemma": "klasse",
+      "paradigm_info": [
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "klasse"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "klassa"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "klasser"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "klassene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 762,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Fem"
+          ],
+          "to": null
+        },
+        {
+          "from": "1996-01-01",
+          "inflection": [
+            {
+              "tags": [
+                "Sing",
+                "Ind"
+              ],
+              "word_form": "klasse"
+            },
+            {
+              "tags": [
+                "Sing",
+                "Def"
+              ],
+              "word_form": "klassen"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Ind"
+              ],
+              "word_form": "klasser"
+            },
+            {
+              "tags": [
+                "Plur",
+                "Def"
+              ],
+              "word_form": "klassene"
+            }
+          ],
+          "inflection_group": "NOUN_regular",
+          "paradigm_id": 566,
+          "standardisation": "STANDARD",
+          "tags": [
+            "NOUN",
+            "Masc"
+          ],
+          "to": null
+        }
+      ],
+      "split_inf": false
+    }
+  ],
+  "body": {
+    "etymology": [
+      {
+        "type_": "etymology_reference",
+        "content": "av $ $ ‘avdeling, gruppe’",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "lat."
+          },
+          {
+            "type_": "usage",
+            "text": "classis"
+          }
+        ]
+      }
+    ],
+    "definitions": [
+      {
+        "type_": "definition",
+        "elements": [
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "gruppe av egenskaper, ting $ begreper med visse felles kjennetegn",
+                "items": [
+                  {
+                    "type_": "entity",
+                    "id": "el"
+                  }
+                ],
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "dele inn i klasser",
+                  "items": []
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              }
+            ],
+            "id": 3,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "i $: gruppe av organismer med felles kjennetegn; $ $ og $",
+                "items": [
+                  {
+                    "type_": "entity",
+                    "id": "bio"
+                  },
+                  {
+                    "type_": "entity",
+                    "id": "jf"
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 47950,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 1,
+                        "id": 55082,
+                        "lemma": "rekke"
+                      }
+                    ],
+                    "definition_id": 4,
+                    "definition_order": 2
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 43220,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 50076,
+                        "lemma": "orden"
+                      }
+                    ],
+                    "definition_id": 6,
+                    "definition_order": 4
+                  }
+                ],
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "mosene deles inn i $ levermoser og bladmoser",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klassene"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "pattedyrene er den høyeststående $ av virveldyrene",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klassen"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              }
+            ],
+            "id": 4,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "gruppe mennesker som hører sammen ut fra økonomiske forhold, yrke, levevis og status",
+                "items": [],
+                "attest": []
+              },
+              {
+                "type_": "explanation",
+                "content": "samfunnsgruppe",
+                "items": [],
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "de herskende $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasser"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "compound_list",
+                "elements": [
+                  {
+                    "type_": "article_ref",
+                    "article_id": 2476,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 3008,
+                        "lemma": "arbeiderklasse"
+                      }
+                    ]
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 49881,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 57229,
+                        "lemma": "samfunnsklasse"
+                      }
+                    ]
+                  }
+                ],
+                "intro": {
+                  "content": "som etterledd i ord som",
+                  "items": []
+                }
+              }
+            ],
+            "id": 5,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "elevgruppe på samme undervisningstrinn",
+                "items": [],
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "læreren kom inn i $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klassen"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "en vanskelig $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "gå i fjerde $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "compound_list",
+                "elements": [
+                  {
+                    "type_": "article_ref",
+                    "article_id": 3468,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 4117,
+                        "lemma": "avgangsklasse"
+                      }
+                    ]
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 53345,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 61483,
+                        "lemma": "skoleklasse"
+                      }
+                    ]
+                  }
+                ],
+                "intro": {
+                  "content": "som etterledd i ord som",
+                  "items": []
+                }
+              }
+            ],
+            "id": 6,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "gruppe som noen eller noe plasseres i etter alder, kjønn, dyktighet, vekt, størrelse, pris, kvalitet $",
+                "items": [
+                  {
+                    "type_": "entity",
+                    "id": "o_l"
+                  }
+                ],
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "være ridder av første $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "reise på første $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "det var virkelig $ over det hoppet",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "en skuespiller av første $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "sette en i $ med",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "stå i en $ for seg",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "vinne $ for 14-åringer",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klassen"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "bilen har den mest økonomiske motoren i sin $",
+                  "items": [
+                    {
+                      "type_": "usage",
+                      "text": "klasse"
+                    }
+                  ]
+                },
+                "explanation": {
+                  "content": "",
+                  "items": []
+                },
+                "attest": []
+              },
+              {
+                "type_": "compound_list",
+                "elements": [
+                  {
+                    "type_": "article_ref",
+                    "article_id": 107049,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 93283,
+                        "lemma": "dameklasse"
+                      }
+                    ]
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 107050,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 95498,
+                        "lemma": "eliteklasse"
+                      }
+                    ]
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 28024,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 33218,
+                        "lemma": "juniorklasse"
+                      }
+                    ]
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 62876,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 71951,
+                        "lemma": "tungvektsklasse"
+                      },
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 71949,
+                        "lemma": "tungvektklasse"
+                      }
+                    ]
+                  },
+                  {
+                    "type_": "article_ref",
+                    "article_id": 62923,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 71999,
+                        "lemma": "turistklasse"
+                      }
+                    ]
+                  }
+                ],
+                "intro": {
+                  "content": "som etterledd i ord som",
+                  "items": []
+                }
+              }
+            ],
+            "id": 7,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "$: gruppe ord med felles bøying eller funksjon",
+                "items": [
+                  {
+                    "type_": "entity",
+                    "id": "i_gramm"
+                  }
+                ],
+                "attest": []
+              },
+              {
+                "type_": "compound_list",
+                "elements": [
+                  {
+                    "type_": "article_ref",
+                    "article_id": 43256,
+                    "lemmas": [
+                      {
+                        "type_": "lemma",
+                        "hgno": 0,
+                        "id": 50115,
+                        "lemma": "ordklasse"
+                      }
+                    ]
+                  }
+                ],
+                "intro": {
+                  "content": "som etterledd i ord som",
+                  "items": []
+                }
+              }
+            ],
+            "id": 8,
+            "sub_definition": false
+          },
+          {
+            "type_": "definition",
+            "elements": [
+              {
+                "type_": "sub_article",
+                "article_id": 103327,
+                "lemmas": [
+                  "gjennomgå klasse"
+                ],
+                "article": {
+                  "type_": "article",
+                  "article_id": 103327,
+                  "lemmas": [
+                    {
+                      "type_": "lemma",
+                      "hgno": 0,
+                      "id": 1142138,
+                      "lemma": "gjennomgå klasse"
+                    }
+                  ],
+                  "body": {
+                    "pronunciation": [],
+                    "definitions": [
+                      {
+                        "type_": "definition",
+                        "elements": [
+                          {
+                            "type_": "explanation",
+                            "content": "om skip: bli kontrollert, inspisert",
+                            "items": []
+                          }
+                        ],
+                        "id": 2
+                      }
+                    ]
+                  },
+                  "article_type": "SUB_ARTICLE",
+                  "author": "162",
+                  "dict_id": "BM",
+                  "frontpage": false,
+                  "latest_status": 8,
+                  "owner": "12",
+                  "properties": {
+                    "edit_state": "Eksisterende"
+                  },
+                  "referenced_by": [
+                    {
+                      "art_id": 29943,
+                      "hgno": 1,
+                      "word_form": "klasse"
+                    }
+                  ],
+                  "updated": null,
+                  "version": 2,
+                  "word_class": "EXPR"
+                },
+                "intro": {
+                  "content": "",
+                  "items": []
+                }
+              }
+            ],
+            "id": 9,
+            "sub_definition": false
+          }
+        ],
+        "id": 2,
+        "sub_definition": false
+      }
+    ]
+  },
+  "to_index": [
+    "classis",
+    "klassene",
+    "klassen",
+    "klasser",
+    "klassen",
+    "klasse",
+    "klasse",
+    "klasse",
+    "klasse",
+    "klasse",
+    "klasse",
+    "klasse",
+    "klasse",
+    "klassen",
+    "klasse"
+  ],
+  "author": "27",
+  "edit_state": "Eksisterende",
+  "referers": [
+    {
+      "article_id": 107286,
+      "hgno": 0,
+      "lemma": "aldersklasse"
+    },
+    {
+      "article_id": 5238,
+      "hgno": 0,
+      "lemma": "bendelorm"
+    },
+    {
+      "article_id": 6364,
+      "hgno": 0,
+      "lemma": "blekksprut"
+    },
+    {
+      "article_id": 7785,
+      "hgno": 0,
+      "lemma": "bruskfisk"
+    },
+    {
+      "article_id": 111365,
+      "hgno": 0,
+      "lemma": "businessklasse"
+    },
+    {
+      "article_id": 107049,
+      "hgno": 0,
+      "lemma": "dameklasse"
+    },
+    {
+      "article_id": 107050,
+      "hgno": 0,
+      "lemma": "eliteklasse"
+    },
+    {
+      "article_id": 118614,
+      "hgno": 0,
+      "lemma": "fådelt skole"
+    },
+    {
+      "article_id": 13859,
+      "hgno": 0,
+      "lemma": "fareklasse"
+    },
+    {
+      "article_id": 118613,
+      "hgno": 0,
+      "lemma": "femdelt skole"
+    },
+    {
+      "article_id": 132487,
+      "hgno": 0,
+      "lemma": "førsteklasse"
+    },
+    {
+      "article_id": 110975,
+      "hgno": 0,
+      "lemma": "herreklasse"
+    },
+    {
+      "article_id": 28931,
+      "hgno": 1,
+      "lemma": "kaste"
+    },
+    {
+      "article_id": 28996,
+      "hgno": 0,
+      "lemma": "kategori"
+    },
+    {
+      "article_id": 29850,
+      "hgno": 0,
+      "lemma": "kl."
+    },
+    {
+      "article_id": 29946,
+      "hgno": 0,
+      "lemma": "klasseavis"
+    },
+    {
+      "article_id": 29947,
+      "hgno": 0,
+      "lemma": "klassebevisst"
+    },
+    {
+      "article_id": 29948,
+      "hgno": 0,
+      "lemma": "klasseforræder"
+    },
+    {
+      "article_id": 29963,
+      "hgno": 0,
+      "lemma": "-klasses"
+    },
+    {
+      "article_id": 29965,
+      "hgno": 0,
+      "lemma": "klassetrinn"
+    },
+    {
+      "article_id": 30704,
+      "hgno": 0,
+      "lemma": "koffertklasse"
+    },
+    {
+      "article_id": 33071,
+      "hgno": 0,
+      "lemma": "kvastfinnefisk"
+    },
+    {
+      "article_id": 117082,
+      "hgno": 0,
+      "lemma": "kvinneklasse"
+    },
+    {
+      "article_id": 42681,
+      "hgno": 0,
+      "lemma": "økonomiklasse"
+    },
+    {
+      "article_id": 41947,
+      "hgno": 0,
+      "lemma": "old boys-klasse"
+    },
+    {
+      "article_id": 129036,
+      "hgno": 0,
+      "lemma": "old girls-klasse"
+    },
+    {
+      "article_id": 43220,
+      "hgno": 0,
+      "lemma": "orden"
+    },
+    {
+      "article_id": 46253,
+      "hgno": 0,
+      "lemma": "prisklasse"
+    },
+    {
+      "article_id": 47950,
+      "hgno": 1,
+      "lemma": "rekke"
+    },
+    {
+      "article_id": 59218,
+      "hgno": 0,
+      "lemma": "særklasse"
+    },
+    {
+      "article_id": 49881,
+      "hgno": 0,
+      "lemma": "samfunnsklasse"
+    },
+    {
+      "article_id": 50911,
+      "hgno": 0,
+      "lemma": "seniorklasse"
+    },
+    {
+      "article_id": 53345,
+      "hgno": 0,
+      "lemma": "skoleklasse"
+    },
+    {
+      "article_id": 125510,
+      "hgno": 0,
+      "lemma": "størrelseklasse"
+    },
+    {
+      "article_id": 61991,
+      "hgno": 0,
+      "lemma": "tredjeklasses"
+    },
+    {
+      "article_id": 64331,
+      "hgno": 0,
+      "lemma": "underklasse"
+    },
+    {
+      "article_id": 67384,
+      "hgno": 0,
+      "lemma": "vektklasse"
+    },
+    {
+      "article_id": 15510,
+      "hgno": 0,
+      "lemma": "fluevektsklasse"
+    },
+    {
+      "article_id": 62973,
+      "hgno": 0,
+      "lemma": "tusenbein"
+    }
+  ],
+  "status": 8,
+  "updated": "2024-12-04 11:36:31"
+}

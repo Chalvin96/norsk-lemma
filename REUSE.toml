@@ -1,0 +1,79 @@
+version = 1
+
+# Code, tests, schemas, configuration, and repository documentation
+[[annotations]]
+path = [
+    ".env.example",
+    ".gitattributes",
+    ".gitignore",
+    ".gitleaks.toml",
+    ".public-mirror/**",
+    ".pre-commit-config.yaml",
+    ".github/**",
+    "CONTEXT.md",
+    "LICENSE",
+    "LICENSE-DATA.md",
+    "NOTICE",
+    "README.md",
+    "REUSE.toml",
+    "docs/**",
+    "openspec/**",
+    "pyproject.toml",
+    "ruff.toml",
+    "scripts/**",
+    "src/**",
+    "tests/**",
+    "uv.lock",
+    "data/README.md",
+    "data/source.json",
+    "data/release-metadata.json",
+    "data/articles/.gitkeep",
+]
+SPDX-FileCopyrightText = "2026 Chalvin"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Test fixtures containing Ordbøkene / Bokmålsordboka dictionary excerpts
+[[annotations]]
+path = [
+    "tests/testdata/article_model/**",
+    "tests/testdata/schema7/raw/**",
+    "tests/testdata/schema7/live/**",
+    "tests/testdata/schema7/pa_huset/**",
+]
+precedence = "override"
+SPDX-FileCopyrightText = [
+    "Bokmålsordboka and Norsk ordbank, Universitetet i Bergen og Språkrådet",
+    "2026 Chalvin",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Dictionary enrichments, frequency ranks, editorial words, English translations, and Ordbøkene policy tables
+[[annotations]]
+path = [
+    "data/editorial/**",
+    "data/english/**",
+    "data/frequency/**",
+    "data/samples/**",
+    "src/norsk_lexicon/resources/policy/**",
+]
+SPDX-FileCopyrightText = [
+    "2026 Chalvin",
+    "Bokmålsordboka and Norsk ordbank, Universitetet i Bergen og Språkrådet",
+]
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Pronunciation overlays derived from NB Uttale and nb-g2p
+[[annotations]]
+path = [
+    "data/pronunciation/**",
+]
+SPDX-FileCopyrightText = "Nasjonalbiblioteket / Språkbanken (NB Uttale, nb-g2p)"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Audio manifest metadata for Google Cloud Text-to-Speech (Chirp 3 HD — NOT CC BY 4.0)
+[[annotations]]
+path = [
+    "data/export/audio/**",
+]
+SPDX-FileCopyrightText = "2026 Chalvin; audio synthesized by Google LLC (Google Cloud Text-to-Speech Chirp 3 HD)"
+SPDX-License-Identifier = "LicenseRef-Google-Cloud-Service-Terms"

@@ -1,0 +1,143 @@
+{
+  "schema_version": 7,
+  "id": {
+    "source": "editorial",
+    "value": 151
+  },
+  "presentation": {
+    "inflection_tables": []
+  },
+  "etymology": [],
+  "lemmas": [
+    {
+      "lemma": "BankID",
+      "hgno": 1,
+      "pos": "NOUN",
+      "is_sub_article": false,
+      "headword": {
+        "senses": [
+          {
+            "meaning_id": "0",
+            "translation": "BankID (electronic identity brand)"
+          }
+        ]
+      },
+      "translation_status": "editorial",
+      "source_lemma_id": null,
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "bˈɑŋkˈiːdˈeː",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ],
+      "paradigms": [
+        {
+          "path": "word_forms",
+          "paradigm_id": null,
+          "tags": [],
+          "rows": [
+            {
+              "path": "word_forms/0",
+              "word_form": "BankID",
+              "tags": [
+                "prop",
+                "Sing"
+              ],
+              "pronunciation": [
+                {
+                  "sampa": null,
+                  "ipa": "bˈɑŋkˈiːdˈeː",
+                  "tone": 1,
+                  "source": "nb_g2p",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1",
+                  "prosody_trusted": false,
+                  "needs_review": true
+                }
+              ]
+            },
+            {
+              "path": "word_forms/1",
+              "word_form": "BankIDs",
+              "tags": [
+                "prop",
+                "Sing",
+                "Gen"
+              ],
+              "pronunciation": []
+            }
+          ]
+        }
+      ],
+      "audio": {
+        "lemma": [
+          {
+            "type": "tts",
+            "provider": "google",
+            "voice": "nb-NO-Chirp3-HD-Aoede",
+            "language_code": "nb-NO",
+            "format": "mp3",
+            "source": "generated",
+            "file": "aa6f133bbb0f.mp3",
+            "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/aa6f133bbb0f.mp3",
+            "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/aa6f133bbb0f.mp3",
+            "text": "BankID",
+            "content_sha256": "9f66dda26076ff8facdc7f7d41fbf30a27e13fcfa6b1db0352539257e489eb98",
+            "pronunciation_source": "nb_g2p",
+            "tone_status": "known",
+            "tone": 1
+          }
+        ]
+      },
+      "frequency_rank": null
+    }
+  ],
+  "definitions": [
+    {
+      "type": "Meaning",
+      "source_id": null,
+      "path": "0",
+      "elements": [
+        {
+          "type": "Explanation",
+          "path": "0/0",
+          "role": "content",
+          "content": {
+            "text": "varemerke for elektronisk ID som brukes til innlogging og digital signering",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "varemerke for elektronisk ID som brukes til innlogging og digital signering"
+              }
+            ],
+            "references": [],
+            "translation": "BankID, a brand of electronic identity used for login and digital signing",
+            "translation_status": "editorial"
+          }
+        },
+        {
+          "type": "Example",
+          "path": "0/1",
+          "quote": {
+            "text": "Jeg signerer avtalen med BankID.",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "Jeg signerer avtalen med BankID."
+              }
+            ],
+            "references": [],
+            "translation": "I sign the agreement with BankID.",
+            "translation_status": "editorial"
+          }
+        }
+      ]
+    }
+  ]
+}

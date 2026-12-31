@@ -1,0 +1,66 @@
+{
+  "editorial_id": 16,
+  "lemma": "Afrika",
+  "pos": "NOUN",
+  "primary_translation": "Africa",
+  "word_forms": [
+    {
+      "word_form": "Afrika",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈɑːfrɪkɑ",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Afrikas",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "verdensdel sør for Europa",
+      "translation": "Africa, a continent south of Europe",
+      "examples": [
+        {
+          "no": "Marokko ligger i Afrika.",
+          "en": "Morocco is in Africa."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9b40e1d500aa.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9b40e1d500aa.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9b40e1d500aa.mp3",
+      "text": "Afrika",
+      "source": "generated",
+      "content_sha256": "5f6c551588b45de8139d4e36f664db262db6c86874ef1002e071a5f0e172fd4d",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

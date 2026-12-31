@@ -1,0 +1,87 @@
+{
+  "editorial_id": 168,
+  "lemma": "pisspreik",
+  "pos": "NOUN",
+  "primary_translation": "bullshit (vulgar)",
+  "word_forms": [
+    {
+      "word_form": "pisspreik",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "pˈɪsprˈæ͡ɪk",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "pisspreiket",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "pisspreika",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "pisspreikene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "vulgært: meningsløst eller usant snakk",
+      "translation": "vulgar: nonsense or untrue talk",
+      "examples": [
+        {
+          "no": "Det der er bare pisspreik.",
+          "en": "That's just bullshit."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "69829473f90d.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/69829473f90d.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/69829473f90d.mp3",
+      "text": "pisspreik",
+      "source": "generated",
+      "content_sha256": "b08119ca49ba7dc4e6517bf0ed143d803751759243d3be16aa28f397f9eab8f6",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

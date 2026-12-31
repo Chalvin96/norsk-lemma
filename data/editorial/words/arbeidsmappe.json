@@ -1,0 +1,99 @@
+{
+  "editorial_id": 70,
+  "lemma": "arbeidsmappe",
+  "pos": "NOUN",
+  "primary_translation": "work folder; portfolio",
+  "word_forms": [
+    {
+      "word_form": "arbeidsmappe",
+      "tags_json": [
+        "Masc",
+        "m1, f1",
+        "Sing",
+        "Ind",
+        "Fem"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈɑrbæ͡ɪdsmˌɑpə",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "arbeidsmappen",
+      "tags_json": [
+        "Masc",
+        "m1, f1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "arbeidsmappa",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "arbeidsmapper",
+      "tags_json": [
+        "Masc",
+        "m1, f1",
+        "Plur",
+        "Ind",
+        "Fem"
+      ]
+    },
+    {
+      "word_form": "arbeidsmappene",
+      "tags_json": [
+        "Masc",
+        "m1, f1",
+        "Plur",
+        "Def",
+        "Fem"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "mappe med dokumenter eller oppgaver en arbeider med",
+      "translation": "folder containing documents or assignments being worked on",
+      "examples": [
+        {
+          "no": "Legg utkastet i arbeidsmappa.",
+          "en": "Put the draft in the work folder."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "b7eb38761515.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b7eb38761515.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b7eb38761515.mp3",
+      "text": "arbeidsmappe",
+      "source": "generated",
+      "content_sha256": "e4044be6fb31dcadf5625998d9086903ba3e319f2881bab8e5b3a9d6d1ce967d",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

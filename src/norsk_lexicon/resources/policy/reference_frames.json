@@ -1,0 +1,844 @@
+{
+  "inventory_command": "PYTHONPATH=scripts uv run --offline python -m ordbokene.reference_frames --articles-dir /hdd/relocated/lexicon-pr0/freeze/articles --output /tmp/reference-frame-inventory.json",
+  "approval": "Owner link-anchor brief; English frame translations reviewed during implementation",
+  "relations": {
+    "jf": 5235,
+    "mots": 439,
+    "t_forsk_f": 823,
+    "t_forskj_fra": 72
+  },
+  "separators": {
+    "og": "and",
+    "eller": "or",
+    ", og": ", and",
+    ", eller": ", or",
+    "og/eller": "and/or"
+  },
+  "frames": [
+    {
+      "phrase": "se:",
+      "occurrences": 9931,
+      "examples": [
+        {
+          "article_id": 100583,
+          "definition": "Se: A",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100586,
+          "definition": "Se: absolutt, flertall",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100587,
+          "definition": "Se: absolutt",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100589,
+          "definition": "Se: absolutt, nullpunkt",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100590,
+          "definition": "Se: absolutt, temperatur",
+          "concept_ids": []
+        }
+      ],
+      "english": "See:"
+    },
+    {
+      "phrase": "jamfør",
+      "occurrences": 5309,
+      "examples": [
+        {
+          "article_id": 1,
+          "definition": "jamfør A-dur og a-moll",
+          "concept_ids": [
+            "jf"
+          ]
+        },
+        {
+          "article_id": 6,
+          "definition": "jamfør à jour / a jour, à la carte / a la carte og vis-à-vis / vis-a-vis",
+          "concept_ids": [
+            "jf"
+          ]
+        },
+        {
+          "article_id": 7,
+          "definition": "jamfør a cappella og a konto",
+          "concept_ids": [
+            "jf"
+          ]
+        },
+        {
+          "article_id": 23,
+          "definition": "jamfør abc-krigføring",
+          "concept_ids": [
+            "jf"
+          ]
+        },
+        {
+          "article_id": 46,
+          "definition": "jamfør abonnementspris",
+          "concept_ids": [
+            "jf"
+          ]
+        }
+      ],
+      "english": "cf."
+    },
+    {
+      "phrase": "til forskjell fra",
+      "occurrences": 1542,
+      "examples": [
+        {
+          "article_id": 49,
+          "definition": "til forskjell fra løssalg / laussalg",
+          "concept_ids": [
+            "t_forsk_f"
+          ]
+        },
+        {
+          "article_id": 337,
+          "definition": "til forskjell fra eros",
+          "concept_ids": [
+            "t_forsk_f"
+          ]
+        },
+        {
+          "article_id": 375,
+          "definition": "til forskjell fra kognat",
+          "concept_ids": []
+        },
+        {
+          "article_id": 376,
+          "definition": "til forskjell fra kognatisk",
+          "concept_ids": []
+        },
+        {
+          "article_id": 467,
+          "definition": "til forskjell fra timelønn",
+          "concept_ids": []
+        }
+      ],
+      "english": "as distinct from"
+    },
+    {
+      "phrase": "i ord som",
+      "occurrences": 679,
+      "examples": [
+        {
+          "article_id": 4,
+          "definition": "i ord som A-lag / a-lag og A-kjendis / a-kjendis",
+          "concept_ids": []
+        },
+        {
+          "article_id": 9,
+          "definition": "i ord som a-bombe og a-våpen",
+          "concept_ids": []
+        },
+        {
+          "article_id": 10,
+          "definition": "i ord som ahistorisk og atypisk",
+          "concept_ids": []
+        },
+        {
+          "article_id": 28,
+          "definition": "i ord som diskutabel, kapabel og variabel",
+          "concept_ids": []
+        },
+        {
+          "article_id": 313,
+          "definition": "i ord som afroamerikaner, afroasiatisk og afrofrisyre",
+          "concept_ids": []
+        }
+      ],
+      "english": "in words such as"
+    },
+    {
+      "phrase": "motsatt",
+      "occurrences": 544,
+      "examples": [
+        {
+          "article_id": 98,
+          "definition": "motsatt konkret",
+          "concept_ids": [
+            "mots"
+          ]
+        },
+        {
+          "article_id": 143,
+          "definition": "motsatt subtrahere",
+          "concept_ids": [
+            "mots"
+          ]
+        },
+        {
+          "article_id": 270,
+          "definition": "motsatt anaerob",
+          "concept_ids": [
+            "mots"
+          ]
+        },
+        {
+          "article_id": 346,
+          "definition": "motsatt patiens",
+          "concept_ids": [
+            "mots"
+          ]
+        },
+        {
+          "article_id": 510,
+          "definition": "motsatt retardasjon",
+          "concept_ids": [
+            "mots"
+          ]
+        }
+      ],
+      "english": "opposite of"
+    },
+    {
+      "phrase": "eldre betegnelse for",
+      "occurrences": 252,
+      "examples": [
+        {
+          "article_id": 31,
+          "definition": "eldre betegnelse for etiopier",
+          "concept_ids": []
+        },
+        {
+          "article_id": 280,
+          "definition": "eldre betegnelse for fly",
+          "concept_ids": []
+        },
+        {
+          "article_id": 795,
+          "definition": "eldre betegnelse for base",
+          "concept_ids": []
+        },
+        {
+          "article_id": 1119,
+          "definition": "eldre betegnelse for trafikkforsikringsavgift",
+          "concept_ids": []
+        },
+        {
+          "article_id": 1838,
+          "definition": "eldre betegnelse for angstlidelse",
+          "concept_ids": []
+        }
+      ],
+      "english": "older term for"
+    },
+    {
+      "phrase": "forkorting for",
+      "occurrences": 237,
+      "examples": [
+        {
+          "article_id": 3,
+          "definition": "forkorting for anno",
+          "concept_ids": [
+            "fork"
+          ]
+        },
+        {
+          "article_id": 9,
+          "definition": "forkorting for atom",
+          "concept_ids": [
+            "fork"
+          ]
+        },
+        {
+          "article_id": 11,
+          "definition": "forkorting for avbetaling, i ord som ab-kjøp, ab-kontrakt",
+          "concept_ids": [
+            "fork"
+          ]
+        },
+        {
+          "article_id": 36,
+          "definition": "forkorting for avbetalingskontrakt",
+          "concept_ids": [
+            "fork"
+          ]
+        },
+        {
+          "article_id": 44,
+          "definition": "forkorting for atombombe",
+          "concept_ids": [
+            "fork"
+          ]
+        }
+      ],
+      "english": "abbreviation for"
+    },
+    {
+      "phrase": "sjå:",
+      "occurrences": 222,
+      "examples": [
+        {
+          "article_id": 100617,
+          "definition": "Sjå: akter",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100744,
+          "definition": "Sjå: assistere",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100936,
+          "definition": "Sjå: beslå",
+          "concept_ids": []
+        },
+        {
+          "article_id": 100937,
+          "definition": "Sjå: beslå",
+          "concept_ids": []
+        },
+        {
+          "article_id": 101011,
+          "definition": "Sjå: bite",
+          "concept_ids": []
+        }
+      ],
+      "english": "See:"
+    },
+    {
+      "phrase": "kortform av",
+      "occurrences": 126,
+      "examples": [
+        {
+          "article_id": 1508,
+          "definition": "kortform av amfiteater",
+          "concept_ids": []
+        },
+        {
+          "article_id": 3697,
+          "definition": "kortform av audiovisuelt hjelpemiddel, oftest brukt i flertall",
+          "concept_ids": []
+        },
+        {
+          "article_id": 4714,
+          "definition": "kortform av kontrabass, elbass",
+          "concept_ids": []
+        },
+        {
+          "article_id": 4775,
+          "definition": "kortform av bautastein",
+          "concept_ids": []
+        },
+        {
+          "article_id": 4781,
+          "definition": "kortform av bayerøl",
+          "concept_ids": []
+        }
+      ],
+      "english": "short form of"
+    },
+    {
+      "phrase": "se",
+      "occurrences": 5,
+      "examples": [
+        {
+          "article_id": 31331,
+          "definition": "se konstituere",
+          "concept_ids": []
+        },
+        {
+          "article_id": 35582,
+          "definition": "se logaritme",
+          "concept_ids": []
+        },
+        {
+          "article_id": 45887,
+          "definition": "se ildkvede",
+          "concept_ids": []
+        },
+        {
+          "article_id": 49303,
+          "definition": "se rød",
+          "concept_ids": []
+        },
+        {
+          "article_id": 104437,
+          "definition": "se panne",
+          "concept_ids": []
+        }
+      ],
+      "english": "see"
+    },
+    {
+      "phrase": "kortord for",
+      "occurrences": 47,
+      "examples": [
+        {
+          "article_id": 794,
+          "definition": "kortord for aluminiumindustri / aluminiumsindustri",
+          "concept_ids": []
+        },
+        {
+          "article_id": 1754,
+          "definition": "kortord for anestesiologi",
+          "concept_ids": []
+        },
+        {
+          "article_id": 1778,
+          "definition": "kortord for angina pectoris",
+          "concept_ids": []
+        },
+        {
+          "article_id": 9007,
+          "definition": "kortord for cabincruiser",
+          "concept_ids": []
+        },
+        {
+          "article_id": 9296,
+          "definition": "kortord for datateknologi",
+          "concept_ids": []
+        }
+      ],
+      "english": "short form of"
+    },
+    {
+      "phrase": "foreldet betegnelse for",
+      "occurrences": 18,
+      "examples": [
+        {
+          "article_id": 1027,
+          "definition": "foreldet betegnelse for psykisk utviklingshemmet",
+          "concept_ids": []
+        },
+        {
+          "article_id": 1067,
+          "definition": "foreldet betegnelse for dement",
+          "concept_ids": []
+        },
+        {
+          "article_id": 4574,
+          "definition": "foreldet betegnelse for poliomyelitt",
+          "concept_ids": []
+        },
+        {
+          "article_id": 11645,
+          "definition": "foreldet betegnelse for dataanlegg",
+          "concept_ids": []
+        },
+        {
+          "article_id": 13137,
+          "definition": "foreldet betegnelse for inuitt",
+          "concept_ids": []
+        }
+      ],
+      "english": "obsolete term for"
+    },
+    {
+      "phrase": "tidligere betegnelse for",
+      "occurrences": 15,
+      "examples": [
+        {
+          "article_id": 4338,
+          "definition": "tidligere betegnelse for ortopediingeniør",
+          "concept_ids": []
+        },
+        {
+          "article_id": 21205,
+          "definition": "tidligere betegnelse for determinativ som uttrykker antall",
+          "concept_ids": []
+        },
+        {
+          "article_id": 21830,
+          "definition": "tidligere betegnelse for gartnerskole",
+          "concept_ids": [
+            "tidl"
+          ]
+        },
+        {
+          "article_id": 37696,
+          "definition": "tidligere betegnelse for mekler / megler",
+          "concept_ids": []
+        },
+        {
+          "article_id": 50855,
+          "definition": "tidligere betegnelse for lektor som er tilsatt (på åremål) for å undervise i norsk ved et utenlandsk universitet",
+          "concept_ids": []
+        }
+      ],
+      "english": "former term for"
+    },
+    {
+      "phrase": "utdatert betegnelse for",
+      "occurrences": 14,
+      "examples": [
+        {
+          "article_id": 27081,
+          "definition": "utdatert betegnelse for funksjonshemmet / funksjonshemma",
+          "concept_ids": []
+        },
+        {
+          "article_id": 27085,
+          "definition": "utdatert betegnelse for uførhet",
+          "concept_ids": []
+        },
+        {
+          "article_id": 33881,
+          "definition": "utdatert betegnelse for reindriftsagronom",
+          "concept_ids": []
+        },
+        {
+          "article_id": 33888,
+          "definition": "utdatert betegnelse for samisk",
+          "concept_ids": []
+        },
+        {
+          "article_id": 38965,
+          "definition": "utdatert betegnelse for Downs syndrom",
+          "concept_ids": []
+        }
+      ],
+      "english": "outdated term for"
+    },
+    {
+      "phrase": "eldre betegnelse på",
+      "occurrences": 10,
+      "examples": [
+        {
+          "article_id": 3080,
+          "definition": "eldre betegnelse på kjernefysikk",
+          "concept_ids": []
+        },
+        {
+          "article_id": 3096,
+          "definition": "eldre betegnelse på atommasse",
+          "concept_ids": []
+        },
+        {
+          "article_id": 9363,
+          "definition": "eldre betegnelse på dato",
+          "concept_ids": []
+        },
+        {
+          "article_id": 9461,
+          "definition": "eldre betegnelse på forsvarer i en straffesak",
+          "concept_ids": []
+        },
+        {
+          "article_id": 9462,
+          "definition": "eldre betegnelse på forsvar i en straffesak",
+          "concept_ids": []
+        }
+      ],
+      "english": "older term for"
+    },
+    {
+      "phrase": "utdatert og nedsettende betegnelse for",
+      "occurrences": 6,
+      "examples": [
+        {
+          "article_id": 11590,
+          "definition": "utdatert og nedsettende betegnelse for døv",
+          "concept_ids": []
+        },
+        {
+          "article_id": 13821,
+          "definition": "utdatert og nedsettende betegnelse for tater",
+          "concept_ids": []
+        },
+        {
+          "article_id": 27535,
+          "definition": "utdatert og nedsettende betegnelse for japaner",
+          "concept_ids": []
+        },
+        {
+          "article_id": 33878,
+          "definition": "utdatert og nedsettende betegnelse for same",
+          "concept_ids": []
+        },
+        {
+          "article_id": 55383,
+          "definition": "utdatert og nedsettende betegnelse for homoseksualitet",
+          "concept_ids": []
+        }
+      ],
+      "english": "outdated and derogatory term for"
+    },
+    {
+      "phrase": "forkortet",
+      "occurrences": 5,
+      "examples": [
+        {
+          "article_id": 61983,
+          "definition": "forkortet 3D",
+          "concept_ids": []
+        },
+        {
+          "article_id": 64137,
+          "definition": "forkortet UV",
+          "concept_ids": []
+        },
+        {
+          "article_id": 64439,
+          "definition": "forkortet ubåt",
+          "concept_ids": []
+        },
+        {
+          "article_id": 67204,
+          "definition": "forkortet v.",
+          "concept_ids": []
+        },
+        {
+          "article_id": 126270,
+          "definition": "forkortet PTSD",
+          "concept_ids": []
+        }
+      ],
+      "english": "abbreviated"
+    },
+    {
+      "phrase": "eldre benevnelse for",
+      "occurrences": 3,
+      "examples": [
+        {
+          "article_id": 29950,
+          "definition": "eldre benevnelse for kontaktlærer",
+          "concept_ids": []
+        },
+        {
+          "article_id": 30019,
+          "definition": "eldre benevnelse for klesdrakt",
+          "concept_ids": []
+        },
+        {
+          "article_id": 119846,
+          "definition": "eldre benevnelse for kontaktlærer",
+          "concept_ids": []
+        }
+      ],
+      "english": "older term for"
+    },
+    {
+      "phrase": "forkorting",
+      "occurrences": 3,
+      "examples": [
+        {
+          "article_id": 15171,
+          "definition": "forkorting før Kristus",
+          "concept_ids": [
+            "fork"
+          ]
+        },
+        {
+          "article_id": 106610,
+          "definition": "forkorting p.a.",
+          "concept_ids": [
+            "fork"
+          ]
+        },
+        {
+          "article_id": 136625,
+          "definition": "forkorting LIS",
+          "concept_ids": [
+            "fork"
+          ]
+        }
+      ],
+      "english": "abbreviation"
+    },
+    {
+      "phrase": "forkortelse for",
+      "occurrences": 2,
+      "examples": [
+        {
+          "article_id": 134299,
+          "definition": "forkortelse for utgave, utgitt og utgiver",
+          "concept_ids": []
+        },
+        {
+          "article_id": 134445,
+          "definition": "forkortelse for ved",
+          "concept_ids": []
+        }
+      ],
+      "english": "abbreviation for"
+    },
+    {
+      "phrase": "kortform for",
+      "occurrences": 2,
+      "examples": [
+        {
+          "article_id": 19673,
+          "definition": "kortform for giroblankett",
+          "concept_ids": []
+        },
+        {
+          "article_id": 23949,
+          "definition": "kortform for homogenisert melk",
+          "concept_ids": []
+        }
+      ],
+      "english": "short form of"
+    },
+    {
+      "phrase": "brukt som forsterket form av",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 27762,
+          "definition": "brukt som forsterket form av jo",
+          "concept_ids": []
+        }
+      ],
+      "english": "used as an emphatic form of"
+    },
+    {
+      "phrase": "eldre nemning for",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 53164,
+          "definition": "eldre nemning for skjønnsmedlem",
+          "concept_ids": []
+        }
+      ],
+      "english": "older term for"
+    },
+    {
+      "phrase": "etterledd i slektskapsord som",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 37943,
+          "definition": "etterledd i slektskapsord som firmenning og tremenning",
+          "concept_ids": []
+        }
+      ],
+      "english": "final element in kinship terms such as"
+    },
+    {
+      "phrase": "flertall av",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 9412,
+          "definition": "flertall av den eller det",
+          "concept_ids": [
+            "fl"
+          ]
+        }
+      ],
+      "english": "plural of"
+    },
+    {
+      "phrase": "flertallsform av",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 13625,
+          "definition": "flertallsform av faktum",
+          "concept_ids": []
+        }
+      ],
+      "english": "plural form of"
+    },
+    {
+      "phrase": "foreldet og nedsettende betegnelse for",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 24275,
+          "definition": "foreldet og nedsettende betegnelse for khoi-khoi (person som hører til en folkegruppe i det sørlige Afrika)",
+          "concept_ids": []
+        }
+      ],
+      "english": "obsolete and derogatory term for"
+    },
+    {
+      "phrase": "forkorting af",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 127906,
+          "definition": "forkorting af minimum",
+          "concept_ids": []
+        }
+      ],
+      "english": "abbreviation for"
+    },
+    {
+      "phrase": "i forkortede titler som",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 2770,
+          "definition": "i forkortede titler som dr.art. og mag.art.",
+          "concept_ids": []
+        }
+      ],
+      "english": "in abbreviated titles such as"
+    },
+    {
+      "phrase": "i ord om",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 52973,
+          "definition": "i ord om finnskjegg, haukeskjegg og olavsskjegg",
+          "concept_ids": []
+        }
+      ],
+      "english": "in words for"
+    },
+    {
+      "phrase": "kortform av for eksempel",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 70235,
+          "definition": "kortform av for eksempel dokumentarfilm, dokumentarprogram, dokumentarroman",
+          "concept_ids": []
+        }
+      ],
+      "english": "short form of, for example"
+    },
+    {
+      "phrase": "ordet",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 24377,
+          "definition": "ordet huff",
+          "concept_ids": []
+        }
+      ],
+      "english": "the word"
+    },
+    {
+      "phrase": "se for eksempel",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 1580,
+          "definition": "se for eksempel gripe an, gå an, kom an!, komme an på, legge an på noen og ligge an",
+          "concept_ids": []
+        }
+      ],
+      "english": "see for example"
+    },
+    {
+      "phrase": "tidligere betegnelse på",
+      "occurrences": 1,
+      "examples": [
+        {
+          "article_id": 43719,
+          "definition": "tidligere betegnelse på advokat",
+          "concept_ids": [
+            "tidl"
+          ]
+        }
+      ],
+      "english": "former term for"
+    }
+  ],
+  "review": "Independent corpus-frame review; general category/material/game variants remain meaning anchors"
+}

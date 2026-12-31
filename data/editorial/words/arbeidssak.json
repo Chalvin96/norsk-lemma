@@ -1,0 +1,99 @@
+{
+  "editorial_id": 86,
+  "lemma": "arbeidssak",
+  "pos": "NOUN",
+  "primary_translation": "employment case; labour dispute",
+  "word_forms": [
+    {
+      "word_form": "arbeidssak",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Sing",
+        "Ind",
+        "Masc"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈɑrbæ͡ɪdssˌɑːk",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "arbeidssaka",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "arbeidssaken",
+      "tags_json": [
+        "Masc",
+        "m1, f1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "arbeidssaker",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Plur",
+        "Ind",
+        "Masc"
+      ]
+    },
+    {
+      "word_form": "arbeidssakene",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Plur",
+        "Def",
+        "Masc"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "sak som gjelder et arbeidsforhold, særlig en tvist mellom arbeidstaker og arbeidsgiver",
+      "translation": "case concerning an employment relationship, especially a dispute between employee and employer",
+      "examples": [
+        {
+          "no": "Advokaten hjalp henne med en arbeidssak.",
+          "en": "The lawyer helped her with an employment case."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "91b60b4c959e.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/91b60b4c959e.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/91b60b4c959e.mp3",
+      "text": "arbeidssak",
+      "source": "generated",
+      "content_sha256": "5c6d7afe894984a27cb3efe2898ae9d91a569a21affe4d28cc022de11e2dab1a",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

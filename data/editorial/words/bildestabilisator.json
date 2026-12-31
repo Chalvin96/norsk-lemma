@@ -1,0 +1,85 @@
+{
+  "editorial_id": 85,
+  "lemma": "bildestabilisator",
+  "pos": "NOUN",
+  "primary_translation": "image stabiliser",
+  "word_forms": [
+    {
+      "word_form": "bildestabilisator",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"bIl$d@$stA$bI$lI$%sA:$tUr",
+          "ipa": "ˈbɪldəstɑbɪlɪˌsɑːtʊr",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "bildestabilisatoren",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "bildestabilisatorer",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "bildestabilisatorene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "innretning som motvirker uskarpe bilder ved å kompensere for kamerabevegelser",
+      "translation": "device that reduces image blur by compensating for camera movement",
+      "examples": [
+        {
+          "no": "Kameraet har innebygd bildestabilisator.",
+          "en": "The camera has a built-in image stabiliser."
+        }
+      ],
+      "sense": "camera blur compensation"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "f57de6402e95.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/f57de6402e95.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/f57de6402e95.mp3",
+      "text": "bildestabilisator",
+      "source": "generated",
+      "content_sha256": "1084356f43993a285aa0d9c0758afece3b56e7aa620fc2061d0f44cb5bcfe5b8",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

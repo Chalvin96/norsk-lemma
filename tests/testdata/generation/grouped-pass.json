@@ -1,0 +1,54 @@
+{
+  "article": {
+    "article_id": 5578,
+    "lemmas": [
+      {
+        "lemma": "bestå"
+      }
+    ],
+    "body": {
+      "definitions": [
+        {
+          "type_": "definition",
+          "id": 1,
+          "elements": [
+            {
+              "type_": "explanation",
+              "content": "$, $, $",
+              "items": [
+                {
+                  "type_": "article_ref",
+                  "article_id": 1,
+                  "lemmas": [
+                    {
+                      "lemma": "greie"
+                    }
+                  ]
+                },
+                {
+                  "type_": "article_ref",
+                  "article_id": 2,
+                  "lemmas": [
+                    {
+                      "lemma": "klare"
+                    }
+                  ]
+                },
+                {
+                  "type_": "article_ref",
+                  "article_id": 3,
+                  "lemmas": [
+                    {
+                      "lemma": "stå"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "marked_english": "⟪1,2,3|pass⟫"
+}

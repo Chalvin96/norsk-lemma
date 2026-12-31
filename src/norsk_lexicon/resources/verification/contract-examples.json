@@ -1,0 +1,639 @@
+{
+  "Article": {
+    "schema_version": 7,
+    "id": {
+      "source": "ordbokene",
+      "value": 102616
+    },
+    "lemmas": [
+      {
+        "lemma": "harske seg",
+        "source_lemma_id": 1144774,
+        "hgno": 0,
+        "pos": "EXPR",
+        "is_sub_article": true,
+        "primary_display_form": "harske seg",
+        "alternative_forms": [],
+        "paradigms": [
+          {
+            "paradigm_id": 2470,
+            "tags": [
+              "EXPR"
+            ],
+            "inflection_group": "EXPR",
+            "standardisation": "REGISTERED",
+            "from": "2019-01-01",
+            "to": null,
+            "path": "lemmas/0/paradigm_info/0",
+            "rows": []
+          }
+        ],
+        "pronunciation": []
+      }
+    ],
+    "definitions": [
+      {
+        "type": "Meaning",
+        "source_id": 2,
+        "path": "0",
+        "elements": [
+          {
+            "type": "Explanation",
+            "path": "0/0",
+            "role": "content",
+            "content": {
+              "text": "morske seg",
+              "segments": [
+                {
+                  "type": "Text",
+                  "text": "morske seg"
+                }
+              ],
+              "references": []
+            }
+          }
+        ]
+      }
+    ],
+    "presentation": {
+      "inflection_tables": [
+        {
+          "lemma_index": 0,
+          "tables": []
+        }
+      ]
+    },
+    "etymology": []
+  },
+  "ArticleId": {
+    "source": "ordbokene",
+    "value": 123558
+  },
+  "Lemma": {
+    "lemma": "være [uvenn|uvenner] med",
+    "source_lemma_id": 3096242,
+    "hgno": 0,
+    "pos": "EXPR",
+    "is_sub_article": true,
+    "primary_display_form": "være uvenn med",
+    "alternative_forms": [
+      "være uvenner med"
+    ],
+    "paradigms": [
+      {
+        "paradigm_id": 2470,
+        "tags": [
+          "EXPR"
+        ],
+        "inflection_group": "EXPR",
+        "standardisation": "REGISTERED",
+        "from": "2026-08-27",
+        "to": null,
+        "path": "lemmas/0/paradigm_info/0",
+        "rows": [
+          {
+            "path": "lemmas/0/paradigm_info/0/inflection/0",
+            "tags": [],
+            "word_form": "være [uvenn|uvenner] med"
+          }
+        ]
+      }
+    ],
+    "pronunciation": []
+  },
+  "Paradigm": {
+    "paradigm_id": 2470,
+    "tags": [
+      "EXPR"
+    ],
+    "inflection_group": "EXPR",
+    "standardisation": "REGISTERED",
+    "from": "2022-06-29",
+    "to": null,
+    "path": "lemmas/0/paradigm_info/0",
+    "rows": [
+      {
+        "path": "lemmas/0/paradigm_info/0/inflection/0",
+        "tags": [],
+        "word_form": "treffe en nerve"
+      }
+    ]
+  },
+  "ParadigmRow": {
+    "path": "lemmas/0/paradigm_info/0/inflection/4",
+    "tags": [],
+    "word_form": null
+  },
+  "Presentation": {
+    "inflection_tables": [
+      {
+        "lemma_index": 0,
+        "tables": []
+      }
+    ]
+  },
+  "LemmaTables": {
+    "lemma_index": 0,
+    "tables": []
+  },
+  "InflectionTable": {
+    "kind": "VERB_regular",
+    "rows": [
+      {
+        "kind": "body",
+        "cells": [
+          {
+            "rowspan": 1,
+            "colspan": 1,
+            "alternatives": [
+              {
+                "text": "har harska",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "har ",
+                    "origin": "render_rule"
+                  },
+                  {
+                    "type": "Text",
+                    "text": "harska"
+                  }
+                ],
+                "references": []
+              },
+              {
+                "text": "har harsket",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "har ",
+                    "origin": "render_rule"
+                  },
+                  {
+                    "type": "Text",
+                    "text": "harsket"
+                  }
+                ],
+                "references": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "InflectionTableRow": {
+    "kind": "body",
+    "cells": [
+      {
+        "rowspan": 1,
+        "colspan": 1,
+        "alternatives": [
+          {
+            "text": "har harska",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "har ",
+                "origin": "render_rule"
+              },
+              {
+                "type": "Text",
+                "text": "harska"
+              }
+            ],
+            "references": []
+          },
+          {
+            "text": "har harsket",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "har ",
+                "origin": "render_rule"
+              },
+              {
+                "type": "Text",
+                "text": "harsket"
+              }
+            ],
+            "references": []
+          }
+        ]
+      }
+    ]
+  },
+  "InflectionTableCell": {
+    "rowspan": 1,
+    "colspan": 1,
+    "alternatives": [
+      {
+        "text": "har harska",
+        "segments": [
+          {
+            "type": "Text",
+            "text": "har ",
+            "origin": "render_rule"
+          },
+          {
+            "type": "Text",
+            "text": "harska"
+          }
+        ],
+        "references": []
+      },
+      {
+        "text": "har harsket",
+        "segments": [
+          {
+            "type": "Text",
+            "text": "har ",
+            "origin": "render_rule"
+          },
+          {
+            "type": "Text",
+            "text": "harsket"
+          }
+        ],
+        "references": []
+      }
+    ]
+  },
+  "InflectionTableAlternative": {
+    "text": "har harska",
+    "segments": [
+      {
+        "type": "Text",
+        "text": "har ",
+        "origin": "render_rule"
+      },
+      {
+        "type": "Text",
+        "text": "harska"
+      }
+    ],
+    "references": []
+  },
+  "EtymologyEntry": {
+    "path": "body/etymology/0",
+    "kind": "etymology_language",
+    "content": {
+      "text": "fra engelsk",
+      "segments": [
+        {
+          "type": "Text",
+          "text": "fra "
+        },
+        {
+          "type": "LanguageTag",
+          "concept_id": "eng.",
+          "text": "engelsk"
+        }
+      ],
+      "references": []
+    }
+  },
+  "Meaning": {
+    "type": "Meaning",
+    "source_id": 2,
+    "path": "0",
+    "elements": [
+      {
+        "type": "Explanation",
+        "path": "0/0",
+        "role": "content",
+        "content": {
+          "text": "morske seg",
+          "segments": [
+            {
+              "type": "Text",
+              "text": "morske seg"
+            }
+          ],
+          "references": []
+        }
+      }
+    ]
+  },
+  "Explanation": {
+    "type": "Explanation",
+    "path": "0/2",
+    "role": "pointer",
+    "pointer": {
+      "relation": "see",
+      "target_joins": []
+    },
+    "content": {
+      "text": "Se: nerve",
+      "segments": [
+        {
+          "type": "Text",
+          "text": "Se: "
+        },
+        {
+          "type": "Reference",
+          "reference_index": 0
+        }
+      ],
+      "references": [
+        {
+          "article_id": 40655,
+          "definition_id": null,
+          "lemmas": [
+            {
+              "lemma": "nerve"
+            }
+          ],
+          "word_form": null,
+          "start": 4,
+          "end": 9,
+          "english_span": [
+            5,
+            10
+          ],
+          "anchor": {
+            "text": "nerve",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "nerve"
+              }
+            ],
+            "references": []
+          }
+        }
+      ],
+      "translation": "See: nerve",
+      "translation_status": "generated",
+      "english_segments": [
+        {
+          "type": "Text",
+          "text": "See: "
+        },
+        {
+          "type": "Reference",
+          "text": "nerve",
+          "reference_indices": [
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "Pointer": {
+    "relation": "see",
+    "target_joins": []
+  },
+  "Example": {
+    "type": "Example",
+    "path": "0/1",
+    "quote": {
+      "text": "filmen traff en nerve i befolkningen",
+      "segments": [
+        {
+          "type": "Text",
+          "text": "filmen traff en nerve i befolkningen"
+        }
+      ],
+      "references": [],
+      "translation": "the movie struck a chord with the public",
+      "translation_status": "generated",
+      "english_segments": [
+        {
+          "type": "Text",
+          "text": "the movie struck a chord with the public"
+        }
+      ]
+    }
+  },
+  "CompoundList": {
+    "type": "CompoundList",
+    "path": "0/1/2",
+    "intro": {
+      "text": "som etterledd i ord som",
+      "segments": [
+        {
+          "type": "Text",
+          "text": "som etterledd i ord som"
+        }
+      ],
+      "references": [],
+      "translation": "as the final element in words such as",
+      "translation_status": "editorial"
+    },
+    "references": [
+      {
+        "article_id": 12169,
+        "lemmas": [
+          {
+            "type_": "lemma",
+            "hgno": 0,
+            "id": 14206,
+            "lemma": "ekstranummer"
+          }
+        ],
+        "anchor": {
+          "text": "ekstranummer",
+          "segments": [
+            {
+              "type": "Text",
+              "text": "ekstranummer"
+            }
+          ],
+          "references": []
+        }
+      },
+      {
+        "article_id": 20094,
+        "lemmas": [
+          {
+            "type_": "lemma",
+            "hgno": 0,
+            "id": 23425,
+            "lemma": "glansnummer"
+          }
+        ],
+        "anchor": {
+          "text": "glansnummer",
+          "segments": [
+            {
+              "type": "Text",
+              "text": "glansnummer"
+            }
+          ],
+          "references": []
+        }
+      }
+    ]
+  },
+  "FixedExpression": {
+    "type": "FixedExpression",
+    "path": "0/0",
+    "article_id": 102616,
+    "lemmas": [
+      "harske seg"
+    ],
+    "intro": {
+      "text": "refleksivt",
+      "segments": [
+        {
+          "type": "Text",
+          "text": "refleksivt",
+          "concept_id": "refl",
+          "concept_class": "grammar"
+        }
+      ],
+      "references": []
+    },
+    "display_article": {
+      "schema_version": 7,
+      "id": {
+        "source": "ordbokene",
+        "value": 102616
+      },
+      "lemmas": [
+        {
+          "lemma": "harske seg",
+          "source_lemma_id": 1144774,
+          "hgno": 0,
+          "pos": "EXPR",
+          "is_sub_article": true,
+          "primary_display_form": "harske seg",
+          "alternative_forms": [],
+          "paradigms": [
+            {
+              "paradigm_id": 2470,
+              "tags": [
+                "EXPR"
+              ],
+              "inflection_group": "EXPR",
+              "standardisation": "REGISTERED",
+              "from": "2019-01-01",
+              "to": null,
+              "path": "lemmas/0/paradigm_info/0",
+              "rows": []
+            }
+          ],
+          "pronunciation": []
+        }
+      ],
+      "definitions": [
+        {
+          "type": "Meaning",
+          "source_id": 2,
+          "path": "0",
+          "elements": [
+            {
+              "type": "Explanation",
+              "path": "0/0",
+              "role": "content",
+              "content": {
+                "text": "morske seg",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "morske seg"
+                  }
+                ],
+                "references": []
+              }
+            }
+          ]
+        }
+      ],
+      "presentation": {
+        "inflection_tables": [
+          {
+            "lemma_index": 0,
+            "tables": []
+          }
+        ]
+      },
+      "etymology": []
+    }
+  },
+  "Inline": {
+    "text": "CO2",
+    "segments": [
+      {
+        "type": "Text",
+        "text": "CO"
+      },
+      {
+        "type": "Subscript",
+        "segments": [
+          {
+            "type": "Text",
+            "text": "2"
+          }
+        ]
+      }
+    ],
+    "references": []
+  },
+  "TranslatedInline": {
+    "text": "treffe noe viktig",
+    "segments": [
+      {
+        "type": "Text",
+        "text": "treffe noe viktig"
+      }
+    ],
+    "references": [],
+    "translation": "to hit on something important",
+    "translation_status": "generated",
+    "english_segments": [
+      {
+        "type": "Text",
+        "text": "to hit on something important"
+      }
+    ]
+  },
+  "Subscript": {
+    "type": "Subscript",
+    "segments": [
+      {
+        "type": "Text",
+        "text": "2"
+      }
+    ]
+  },
+  "Reference": {
+    "article_id": 31249,
+    "definition_id": 2,
+    "definition_order": 1,
+    "lemmas": [
+      {
+        "type_": "lemma",
+        "hgno": 3,
+        "id": 36772,
+        "lemma": "konkret"
+      }
+    ],
+    "anchor": {
+      "text": "konkret",
+      "segments": [
+        {
+          "type": "Text",
+          "text": "konkret"
+        }
+      ],
+      "references": []
+    },
+    "start": 8,
+    "end": 15
+  },
+  "HeadwordEnglish": {
+    "senses": [
+      {
+        "meaning_id": "0",
+        "translation": "be on bad terms with (strained relationship)"
+      }
+    ],
+    "literal": null
+  },
+  "PointsTo": {
+    "article_id": 102616,
+    "lemma": "harske seg"
+  }
+}

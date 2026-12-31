@@ -1,0 +1,366 @@
+{
+  "article_id": 42755,
+  "packet": {
+    "approved_loanwords": [],
+    "article_id": 42755,
+    "concepts": {
+      "e": {
+        "class": "temporal",
+        "expansion": "eldre"
+      },
+      "fl": {
+        "class": "grammar",
+        "expansion": "flertall"
+      },
+      "forh": {
+        "class": null,
+        "expansion": "forhold"
+      },
+      "g": {
+        "class": null,
+        "expansion": "g"
+      },
+      "lat.": {
+        "class": "language",
+        "expansion": "latin"
+      },
+      "norr.": {
+        "class": "language",
+        "expansion": "norrønt"
+      }
+    },
+    "etymology": [
+      "norrønt eyrir, flertall aurar",
+      "fra latin aureus ‘gullmynt’, av aurum ‘gull’"
+    ],
+    "headword": [
+      "øre"
+    ],
+    "is_fixed_expression": false,
+    "meanings": [
+      {
+        "definition_id": 3,
+        "examples": [],
+        "explanations": [],
+        "meaning_id": "0",
+        "meanings": [
+          {
+            "definition_id": 2,
+            "examples": [
+              {
+                "clarification": "",
+                "quote": "i 1972 kostet en liter bensin en krone og femti øre"
+              }
+            ],
+            "explanations": [
+              "myntenhet verdt 1/100 krone"
+            ],
+            "meaning_id": "0/0",
+            "meanings": [],
+            "read_only": [
+              {
+                "article_id": 106421,
+                "headword": [
+                  "på øret"
+                ],
+                "meanings": [
+                  {
+                    "definition_id": 2,
+                    "examples": [
+                      {
+                        "clarification": "",
+                        "quote": "det stemmer på øret"
+                      }
+                    ],
+                    "explanations": [
+                      "nøyaktig",
+                      "Se: ⟪1|øre⟫"
+                    ],
+                    "meaning_id": "0",
+                    "meanings": []
+                  }
+                ]
+              },
+              {
+                "article_id": 135939,
+                "headword": [
+                  "ikke et øre"
+                ],
+                "meanings": [
+                  {
+                    "definition_id": 1,
+                    "examples": [
+                      {
+                        "clarification": "",
+                        "quote": "jeg betalte ikke et øre"
+                      },
+                      {
+                        "clarification": "",
+                        "quote": "vi eide ikke et øre"
+                      }
+                    ],
+                    "explanations": [
+                      "ingen betaling",
+                      "ingenting",
+                      "Se: ⟪1|øre⟫"
+                    ],
+                    "meaning_id": "0",
+                    "meanings": []
+                  }
+                ]
+              },
+              {
+                "article_id": 135940,
+                "headword": [
+                  "ikke verdt fem øre"
+                ],
+                "meanings": [
+                  {
+                    "definition_id": 1,
+                    "examples": [
+                      {
+                        "clarification": "",
+                        "quote": "avtalen er ikke verdt fem øre"
+                      },
+                      {
+                        "clarification": "",
+                        "quote": "det er ikke verdt fem øre"
+                      }
+                    ],
+                    "explanations": [
+                      "uten verdi",
+                      "Se: ⟪1|øre⟫"
+                    ],
+                    "meaning_id": "0",
+                    "meanings": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "definition_id": 4,
+            "examples": [],
+            "explanations": [
+              "om eldre forhold: nordisk vekt- og myntenhet, om lag 25 g, verdt 1/8 mark"
+            ],
+            "meaning_id": "0/1",
+            "meanings": [],
+            "read_only": []
+          },
+          {
+            "definition_id": 1,
+            "examples": [],
+            "explanations": [
+              "brukt som etterledd: gods, eiendom",
+              "i ord som ⟪1|løsøre / lausøre⟫ og ⟪2|skattøre⟫"
+            ],
+            "meaning_id": "0/2",
+            "meanings": [],
+            "read_only": []
+          }
+        ],
+        "read_only": []
+      }
+    ],
+    "pos": [
+      "Masc",
+      "NOUN",
+      "Neuter"
+    ],
+    "slots": [
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/0\",0]",
+        "qualifiers": [],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "myntenhet verdt 1/100 krone"
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"example\",\"0/0\",1]",
+        "qualifiers": [],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "i 1972 kostet en liter bensin en krone og femti øre"
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/1\",0]",
+        "qualifiers": [
+          {
+            "concept_ids": [
+              "e",
+              "forh"
+            ],
+            "english": "historical:",
+            "frame": "om $ $:",
+            "phrase": "om eldre forhold:"
+          }
+        ],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "om eldre forhold: nordisk vekt- og myntenhet, om lag 25 g, verdt 1/8 mark"
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/2\",0]",
+        "qualifiers": [],
+        "reference_anchors": [],
+        "target_context": [],
+        "text": "brukt som etterledd: gods, eiendom"
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/2\",1]",
+        "qualifiers": [],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "norwegian_anchor",
+            "source": "løsøre / lausøre"
+          },
+          {
+            "marker": 2,
+            "role": "norwegian_anchor",
+            "source": "skattøre"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 34559,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [
+              "jamfør ⟪1|øre⟫"
+            ],
+            "headword": [
+              "løsøre",
+              "lausøre"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [
+                  {
+                    "clarification": "",
+                    "quote": "mobiltelefoner, lommebøker og annet løsøre er stjålet"
+                  }
+                ],
+                "explanations": [
+                  "rørlig gods, ting som kan flyttes"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "5e34f6625794c85125d7c582de5e92dfd667a29f51ea9ea0e59118dde69e484e"
+          },
+          {
+            "article_id": 52651,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [
+              "jamfør ⟪1|øre⟫"
+            ],
+            "headword": [
+              "skattøre"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [],
+                "explanations": [
+                  "skatteprosent som den kommunale inntektsskatten beregnes etter"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "927a7456fca71e8c84be1a4f155aff2f6d2369b574ed189e6ccec7bf9643cfde"
+          }
+        ],
+        "text": "i ord som ⟪1|løsøre / lausøre⟫ og ⟪2|skattøre⟫"
+      },
+      {
+        "approved": "historical:",
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"qualifier\",\"577684c842d5c2e279e19b311aef8a004d72940007165059c6253f40c1ac274b\",0]",
+        "text": "om eldre forhold:"
+      }
+    ]
+  },
+  "response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/0\",0]",
+        "en": "monetary unit worth 1/100 of a krone (Norwegian currency unit)",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"example\",\"0/0\",1]",
+        "en": "in 1972, a liter of gasoline cost one krone (Norwegian currency unit) and fifty øre (1/100 of a krone each)",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/1\",0]",
+        "en": "historical: Nordic unit of weight and currency, approximately 25 g, worth 1/8 mark (historical monetary unit)",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/2\",0]",
+        "en": "used as the final element in compounds: goods, property",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"qualifier\",\"577684c842d5c2e279e19b311aef8a004d72940007165059c6253f40c1ac274b\",0]",
+        "en": "historical:",
+        "reason": null
+      }
+    ]
+  },
+  "rendered": {
+    "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/0\",0]": {
+      "text": "monetary unit worth 1/100 of a krone (Norwegian currency unit)",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"example\",\"0/0\",1]": {
+      "text": "in 1972, a liter of gasoline cost one krone (Norwegian currency unit) and fifty øre (1/100 of a krone each)",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/1\",0]": {
+      "text": "historical: Nordic unit of weight and currency, approximately 25 g, worth 1/8 mark (historical monetary unit)",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/2\",0]": {
+      "text": "used as the final element in compounds: goods, property",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    },
+    "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"definition\",\"0/2\",1]": {
+      "text": "in words such as løsøre / lausøre and skattøre",
+      "reason": null,
+      "spans": [
+        [
+          17,
+          33
+        ],
+        [
+          38,
+          46
+        ]
+      ],
+      "headword": null
+    },
+    "[\"ordbokene\",42755,\"910a2e0eb671b545ba8983a35a144ad3d3ae9504e5f89ce0f2229d09d84c12dd\",\"qualifier\",\"577684c842d5c2e279e19b311aef8a004d72940007165059c6253f40c1ac274b\",0]": {
+      "text": "historical:",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    }
+  }
+}

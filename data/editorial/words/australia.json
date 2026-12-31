@@ -1,0 +1,64 @@
+{
+  "editorial_id": 149,
+  "lemma": "Australia",
+  "pos": "NOUN",
+  "primary_translation": "Australia",
+  "word_forms": [
+    {
+      "word_form": "Australia",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "E*u0$\"strA:$lI$A",
+          "ipa": "æ͡ʉˈstrɑːlɪɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Australias",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Oseania som omfatter kontinentet Australia, Tasmania og mindre øyer",
+      "translation": "Australia, a country in Oceania comprising the Australian continent, Tasmania and smaller islands",
+      "examples": [
+        {
+          "no": "Broren min har flyttet til Australia.",
+          "en": "My brother has moved to Australia."
+        }
+      ],
+      "sense": "country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "7108eb6e760f.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7108eb6e760f.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7108eb6e760f.mp3",
+      "text": "Australia",
+      "source": "generated",
+      "content_sha256": "7fb136d5d875e4aefe3746552fa69f70971f7196616af9abe57a4d84d322a704",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

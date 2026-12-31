@@ -1,0 +1,64 @@
+{
+  "editorial_id": 100,
+  "lemma": "Afghanistan",
+  "pos": "NOUN",
+  "primary_translation": "Afghanistan",
+  "word_forms": [
+    {
+      "word_form": "Afghanistan",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "Af$\"gA:$nI$%stA:n",
+          "ipa": "ɑfˈgɑːnɪˌstɑːn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Afghanistans",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Asia mellom Iran og Pakistan",
+      "translation": "Afghanistan, a country in Asia between Iran and Pakistan",
+      "examples": [
+        {
+          "no": "Familien hans kommer fra Afghanistan.",
+          "en": "His family comes from Afghanistan."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "76e0e4393338.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/76e0e4393338.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/76e0e4393338.mp3",
+      "text": "Afghanistan",
+      "source": "generated",
+      "content_sha256": "d878138cd364a201e48b0a062e7296a90c74fcc56ad4dfffac7f4ddaf1a11cf7",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

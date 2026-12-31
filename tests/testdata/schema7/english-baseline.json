@@ -1,0 +1,1338 @@
+{
+  "counts": {
+    "generated": 382520,
+    "articles": 97732,
+    "legacy-unreviewed": 1094,
+    "editorial": 786,
+    "pending": 9
+  },
+  "manifest_sha256": "8b299ec8d1a8ae697959eaed4738cd023dfa17b5fbd60c56b15e3eec14cccafc",
+  "protected": {
+    "src/norsk_lexicon/domain/source/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/norsk_lexicon/domain/source/audio.py": "feb24178c6d1b43c8018d911b9cb3669b1dde39dc8d022a0d83cc3b6d8326a0d",
+    "src/norsk_lexicon/domain/source/concepts.py": "211adc8531425c15deb7e46eb6771fa0bf1cff36e04017d601cff7799f4905aa",
+    "src/norsk_lexicon/domain/source/constants.py": "16366b559a962b5a8b8322dc1f63c32c29515b168af90a2fe0dbbb73f3c89771",
+    "src/norsk_lexicon/domain/source/definition_order.py": "72d3dbee36e87425ca7143d653fac8261361f8bb6bf3b662bc8df3509878f4ac",
+    "src/norsk_lexicon/domain/source/errors.py": "55d57302c6d1922a6cbcd21bdf11ac0158b3fd24726beba9936c4a38396181c5",
+    "src/norsk_lexicon/domain/source/interpret.py": "b8c22e93c2149951939bcc57baebc823408a16148835dfd8f3a26886f942d1df",
+    "src/norsk_lexicon/domain/source/io.py": "48a11a6269cd0d0e95fd0fcc491a9aefaf32e9d2eef9154280645e17bfbff3ec",
+    "src/norsk_lexicon/domain/source/meanings.py": "af2ced1487542f5323e6e17f50546ef548dcf1f48cf5d05383fbace7b51794e5",
+    "src/norsk_lexicon/domain/source/model.py": "f99b256f1afb7c06d56eb0ea4a0c797fce86a8c47ab5d0c06f2b5add9554fd4c",
+    "src/norsk_lexicon/domain/source/reference_anchors.py": "adbf30c4e92deb65685edb6c34c254b675ba456b1fe4b984a6c5d8ed88922f29",
+    "src/norsk_lexicon/domain/source/reference_frames.py": "19bf2cf45e6fa4a1f70da3d82050b03fecc82763a62dcda05885a4535b7c01f1",
+    "src/norsk_lexicon/domain/source/segments.py": "9f0f5fd8a89532f95b5f8d2810a67b97688a88164c230dd01b436ade0b036f7d",
+    "src/norsk_lexicon/domain/source/shell.py": "1f4a71fed11f7b0c400d96a2dcc9dd4125d6cd40089c82891fd847cb374661b2",
+    "src/norsk_lexicon/domain/source/source.py": "14a8eb7f45aa7cd69358187986830a65b5924d5e45345a73d2e88d8f60f32b19",
+    "src/norsk_lexicon/domain/source/spelling_aliases.py": "4339f5a905fa74ac06e1b4a75195789dbcdecbbe1fb28cfb2c749d605d8f7292",
+    "src/norsk_lexicon/domain/panel/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/norsk_lexicon/domain/panel/agreement.py": "1ca594115f35ce856f49a4e604daa2243bd383576dc3e1a45a4322f57cce6a01",
+    "src/norsk_lexicon/domain/panel/headword_reuse.py": "a525d95cd0b35bba1f732f37ff8673b2a694104f2ff5b49dbaa409525d8710b2",
+    "src/norsk_lexicon/domain/panel/judge.py": "0c909c6b859466b4394883ff78f3843c99b8c3b3354bca5a6c0f7049d7c17843",
+    "src/norsk_lexicon/domain/panel/packets.py": "c405ef5e52702295388364e5b24e3e56b91fa2669cd90683d0675f61d5f5a553",
+    "src/norsk_lexicon/domain/panel/policy.py": "59fa9d89f266ff2b6bc57bdcbbc161493295726e9728ee5c86776368515781fa",
+    "src/norsk_lexicon/domain/panel/qualifier_reviews.py": "998795698afe551c2fe804e54882bcf0904f002bf7e33886f1a833860519d72f",
+    "src/norsk_lexicon/domain/panel/qualifiers.py": "2350bbdc815d5da565fd664a959aa577edc139b2f8ea67aaa505d739164fd330",
+    "src/norsk_lexicon/domain/panel/reference_overrides.py": "867b4f3a36291edd7543c1d6add571a3dc46846ff55bf2b8921329c0da030f4c",
+    "src/norsk_lexicon/domain/panel/request_format.py": "c9ec5cb7027e3bff9e1aa7c31480245b04f43aedfe28a1e2c3b55a5fae48ceb8",
+    "src/norsk_lexicon/domain/panel/roles.py": "d0b38682aaa2f7312f94c1d7016618e50922d54aaf2ec132e860ef5f2a0f816d",
+    "src/norsk_lexicon/domain/english/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/norsk_lexicon/domain/english/markers.py": "d5d8058f3bd4a802d67352608b0bd13630d919708b4f052c554960430bad5d1b",
+    "src/norsk_lexicon/domain/english/occurrences.py": "cdc335d20fd114f5bc1e279a5df433bfc86588b50c271b292aa6140d4c1ad1d1",
+    "src/norsk_lexicon/domain/english/quantities.py": "6972d72ed9553acdec28f9137ff9a1ff4e39218372179494cb3c3038dca42885",
+    "src/norsk_lexicon/domain/english/receipts.py": "3c794e8aa342e353d54e2fd558d07a96d3f3893f5cdc2d9f71fdcdbfefbd1db3",
+    "src/norsk_lexicon/domain/english/rendering.py": "971965538de6e3c68d19bbaacdad385e6a5d78ebcfac265667d807cffedd5bee",
+    "src/norsk_lexicon/domain/english/store.py": "b96388e67abe4d421a6fe399bb2899f75ff9ccaf6dadaee532bc81f528a2c742",
+    "src/norsk_lexicon/domain/english/validation.py": "50e0703a2d05456d2bb8b38f0cbb925bd659aca642fbe549f02474b3c012686a",
+    "src/norsk_lexicon/domain/english/view.py": "6b8bbfbc8d84e351d2f93dd4d5559ff8ebf1f312be0001a982f3c33fdf3f4800",
+    "data/policy/approved_loanwords.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/policy/ordbokene_concepts_bm.json": "bb8f22fa43ff6b12fe54816a12980edd57b3cc4a29bd2249d7211a85ac343068",
+    "data/policy/ordbokene_concepts_bm_enriched.json": "e581a7eecb306e1fd78d66409867e91c37d3e779a2ce00dfad05aa0488a27824",
+    "data/policy/ordbokene_qualifier_reviews.json": "93c115464ab83ef7d6c3db2b41b8b1d353cee55b3fabb86a7209111f32ab43a1",
+    "data/policy/ordbokene_qualifiers.json": "7569764f6e5fbd4cb7b216ce4fc0cac4e6dc28844646840b0606ea18f9fdadc3",
+    "data/policy/reference_frames.json": "c1504511a4774ae0da96f5f2e9d2f1c44395a778da094f5a3d6bd1582d1f1814",
+    "data/english/.7f.jsonl.r4elfwcf": "205e6b5f503d59abb930911967d02907e93799e44a64c0aaab732b42b1f30a37",
+    "data/english/00.jsonl": "cc4b3ce4674c2ad6433a4fdb59a003f55a2332dd2c506cd678f85969c59c23ff",
+    "data/english/01.jsonl": "79e262391eb54291173c535daf98109c26e743b68ce67c917b38ebae6ecff2c9",
+    "data/english/02.jsonl": "2b2b9277bb4b3651055299b11a4947dc3caa4f99fe60bc9764f72cca8a8a41b8",
+    "data/english/03.jsonl": "3d480aec6854a6bfc8670d7203d05003a59cfa497a630f9dd3a7949bb0dc66a7",
+    "data/english/04.jsonl": "d0e964aef524a77e205dc8cfb5c65aa5b5fe676d789a1ad4965f85e664b5de53",
+    "data/english/05.jsonl": "623791bab4f3da076fd66e5cfa712ad651fe19181a8699983e139c5296e4d1c2",
+    "data/english/06.jsonl": "ea7c6871aa92480976cd2d5cdace24bac4e2f84db427090f38692861c1c12ccf",
+    "data/english/07.jsonl": "f1e7a097b8efd9530a89da3f7fcb4638adb8d3c7331bb0cb8a486bfc565ae94f",
+    "data/english/08.jsonl": "21e24aee29150517d4d75658738e960053f44ffa99cecc0ff672c81765fb4269",
+    "data/english/09.jsonl": "bd1124671c75d46ca8f4828182c7b1b1720e36f178cbff0dcfd60f4a1cba94c9",
+    "data/english/0a.jsonl": "b8744052f61c10c3b3719d5246809c753cc8086c40a47f3242070ba34b2f237c",
+    "data/english/0b.jsonl": "5b8fea1c107e575bdda8d3f54bb8d6d91092a02c880b35ab0aaa3c0ab0fc7fb4",
+    "data/english/0c.jsonl": "c2e864148fc06cdb9e2614b26dfe1487b192e4fea742e0c95dfe17ce5a7a08c8",
+    "data/english/0d.jsonl": "78e937b17ceea847f2bd130ec1eda25301fe1539b7f316f4b0bcecdf2db4e68d",
+    "data/english/0e.jsonl": "eac25fcfdcb8759d139889944c01143d464b72507e71b90ae9feef74351f67e1",
+    "data/english/0f.jsonl": "32f9fa23be8523b7842f684fccb3bf135c10e828f5c572491890368265003a83",
+    "data/english/10.jsonl": "a80be8eab2e1073d5baa72733e28b3cd989e29449df1670dfb84056acf8b5362",
+    "data/english/11.jsonl": "9c5bfda4bfef476ec0c66a0ebeaee04682c4d504793f5866dac75a69ea454b9c",
+    "data/english/12.jsonl": "f99dbe28abea353b36344242389dbda9365a7069a2da834307b6d5b1b964d99b",
+    "data/english/13.jsonl": "b52156b7928379a8e82eb94ce68f82dbd3c19580948eabdd943a45774b801431",
+    "data/english/14.jsonl": "bdfd0fc9313c3db7a41e793c695496b681cea2b3d95bd9a3dbcd96d01ea6d293",
+    "data/english/15.jsonl": "cd2ba06170c67efb1009d055d70aefbc9cfc8c799ce8cf19d5b759048ba3c3df",
+    "data/english/16.jsonl": "0116f39f7681af790e3043f54206e35cd7de697c4369a772b600c8bc5f681b93",
+    "data/english/17.jsonl": "63f3646ee86505e74eeb00976f461cb37f7163eaa08e4548be0f664914971271",
+    "data/english/18.jsonl": "63617c75338502f721a8e415cdbf059593231ab4d1d31c2c6cc5324e86ffd09a",
+    "data/english/19.jsonl": "423df1ce0a3bb1d30f2ff4f2c7d3ff8e23964877c7201ecccf75b099f3637466",
+    "data/english/1a.jsonl": "c4a6a5f87580f3d0eabdd2937d194685264502cf46e4c080a283968c8da91d04",
+    "data/english/1b.jsonl": "ba490297077b0815ca04e875354b0c7aec946abd7c7ed38c5384a72805078e28",
+    "data/english/1c.jsonl": "eb3c2963984a7ae186d2a547848e94f10b932b6caf56ebb3869e17386f3a9287",
+    "data/english/1d.jsonl": "357f5936c43a018d1b9e177ba0ba2069c74283df6ac8b3796b05502ec6e1bd9b",
+    "data/english/1e.jsonl": "7e04f3931d7ebd61b77749d38949d8cccade4b8032531766b69a503de3ba08c8",
+    "data/english/1f.jsonl": "1e149b7796ebe9c10edf849889a32d71025f7ceea817afc484605f6e6fac720a",
+    "data/english/20.jsonl": "b1f0909de6f67fadc4932806d1cdd32ee73f62f87e7e51c1904c1aeeda8ef590",
+    "data/english/21.jsonl": "14fcddc650b4be5de66befeeed575281465184485ba58666aa00515a69a819bb",
+    "data/english/22.jsonl": "d9e54f62accf669f37019c739817da74eddfe7aa44b7199af94294848fce9f6f",
+    "data/english/23.jsonl": "51275b00d7e78bcc1e1bf4d2e3d6f1e52dd2bb0cfd021ccd05b9688b2cbdf655",
+    "data/english/24.jsonl": "a9d2c7384f470b71085f2ad4a8a1d31a08abff699aa68caebab955317e358d8c",
+    "data/english/25.jsonl": "ba74c3d2c8add78e640f8c382816817565e6c7fc39f7a9002d394822048e9aef",
+    "data/english/26.jsonl": "d29d9c177b386e44662836259760ba4ee1eeee672e200811eeb827bd8e7b85a1",
+    "data/english/27.jsonl": "1b0b65ccde9afc75e95d98b0680b07bfd5b283c577d06db6aa93b9cab05f6c75",
+    "data/english/28.jsonl": "a32a4877d7136e37969017a9d89ff5fff94c249ea1afcb07d5e723048b23e547",
+    "data/english/29.jsonl": "410dfa9ad7a3df90e8ebaeb445b4920f58d066a03d55cceb9aeb103eb23e350c",
+    "data/english/2a.jsonl": "4d0d011576854c5ef6ab5e89d6ff04bc10848fe476a5bb8909205a3d29630e0b",
+    "data/english/2b.jsonl": "87c6e89af24966ce5d1b2158a4a88a49461356eb7ec1f063d55ff89adf5d2980",
+    "data/english/2c.jsonl": "9a5baed454b9724befc64e9e6ac287c6562b4ee365880055bb7b02eebd251c95",
+    "data/english/2d.jsonl": "cb65d350226da3656170238a40aa770dd4adfed9673814e5744fb9420ed773b2",
+    "data/english/2e.jsonl": "e54ca945800fdf494fe2c886ecae5edc6bd74258ea028b64e1538429c246e04e",
+    "data/english/2f.jsonl": "e3a8b6a52860ea7e7b917cb3242d595a222851a9481517f9b82561c8da2e3dda",
+    "data/english/30.jsonl": "a697d3bf9fafa27b00f595cb00b9a953d333bb83aba78088d02d354ab2604461",
+    "data/english/31.jsonl": "5dbb805acb6cff2b0aed9bd85b95587c41d0aff1245ba5604ccb91b8c7be33f4",
+    "data/english/32.jsonl": "0613518fa5592af9dad72a1644afa314e652aee610058aced06c4a320fb72518",
+    "data/english/33.jsonl": "5dce523bc738d4ef92afe0feb3055927145b7d3ff99541855d0baf20021055f7",
+    "data/english/34.jsonl": "bf3f60bcbd90e15189328300446213c58d0e715653af363edccfae2f80936766",
+    "data/english/35.jsonl": "e037ebc62a54e1ae2613fd73418a08f062bdb2140af4ca93e480d719e2639665",
+    "data/english/36.jsonl": "449d26929fb083d5db0bbc01a4029ee0680161d1c35cee1fc0e4aaf21139c932",
+    "data/english/37.jsonl": "dc28f5c3a1482834d36ef3bd0e6395cf9c8c88cd29820a43573254f23135c069",
+    "data/english/38.jsonl": "7c6ed7fb9602e14638ee62137a08c247cad424d71e75631bd6f538c574d9e742",
+    "data/english/39.jsonl": "1346377dfc25041992ab7d689dcd6ea0e3be2be17b1b5fb7c2c3ea31cccdcfb9",
+    "data/english/3a.jsonl": "a7e056d2896783d9e143054aa946409c9fefff2ed7e6c2fc4bc91814a33eb48d",
+    "data/english/3b.jsonl": "d69a3777815e5f7e6a62517ca261b31e5a0f435fc3f8e5c0ff2ddc64b691b619",
+    "data/english/3c.jsonl": "9ca63f76b5a72fc7a7a848c1b5f551a328cbbb977e218604c476f9a1950820dd",
+    "data/english/3d.jsonl": "d78feab21e154fd02c553fd5a335c3dd6ffc362f9d6e2a13574e0a4f45b1d02a",
+    "data/english/3e.jsonl": "6a07346796ef5ebd8f5827747c9eeb8bbda6a019e5a0eda1f392ab979f70cb0b",
+    "data/english/3f.jsonl": "41edb085c5a9fd759ebd138f08c35f475556b047d23a6feb8a82486dae9e22ac",
+    "data/english/40.jsonl": "f87c30e86b2f1daeb45672907bbb00252063a80ddea29dd01324ca74747e0774",
+    "data/english/41.jsonl": "8e3e5dfcb3a742b9e6fa947bc3ce5a2e24f93d2eb7b068d793fe37536f25f0ad",
+    "data/english/42.jsonl": "63bbaeae2244fa39de28b1d3825dc6596000dd61622235a6b15be93e39d9bf40",
+    "data/english/43.jsonl": "4ce983231186c58398be81ff21f1a3e8317ef598a5f45000f0a9bd1abb98643b",
+    "data/english/44.jsonl": "ce5a7de470ef2dc71b35343256148d1b92ac0ab9418fd9410f39a56289ffbaa7",
+    "data/english/45.jsonl": "f93efeffe85cf621f51ac0cacccfb50b0f3b634ba43f51260ad350b47069af69",
+    "data/english/46.jsonl": "04382658af1876c40262ab6fd7b7c25da2454617b5a915cfecafa705a8221cf9",
+    "data/english/47.jsonl": "3854e74e77eddcbf40b5819c24708b5fec9b282c083e271d7f276cc0a3bcb798",
+    "data/english/48.jsonl": "20ef253ac14a02191e21547a76ef7acb50fe0db0b6f79b0f0242f211f54fd868",
+    "data/english/49.jsonl": "7a69ac108da69c08b29aeece7d37bdfbd6503157b0f4af5aee9814032061ea57",
+    "data/english/4a.jsonl": "4d11b1459255d4b67fe83935167d39b5ddbaea31b8d908047a363b09075508f3",
+    "data/english/4b.jsonl": "669839b8d31e2d7d181448a34a673e28699be3e0d6e564b418913a8ca5ce6385",
+    "data/english/4c.jsonl": "ccd3aa759ddcc7c396cefe17659cbd617f38ab645a7035f3936c6ab3deef78ad",
+    "data/english/4d.jsonl": "cc0a337e197815b50d991a23b2c266295b2ccdd0d6f8cc5ebb52426ee80e8e63",
+    "data/english/4e.jsonl": "dbe2ad45b266faffeb5f782808e2518f96083dae9e94141c93e9e163e28e430c",
+    "data/english/4f.jsonl": "7984ccfb86fd81d28c460b7cbc04dad583e895c86de887c1986c9fa2bf41b3ba",
+    "data/english/50.jsonl": "d4321699db17d6ea46da9e1eed6723be70daba8c95f9c429578096aa3a762a71",
+    "data/english/51.jsonl": "fd964ff8d3b458e232fa7758c5071da10824089bcbadc4fdb9ebb4ba1f4cadd8",
+    "data/english/52.jsonl": "aa9f267a6fadc562f9a136461a3690a4b4015a2b50e95ade1fdaa0bd5968e63b",
+    "data/english/53.jsonl": "dc424049dcd90a1f4b6a2d326deb95c5574d102b5132ca7c6726a16c5032a5db",
+    "data/english/54.jsonl": "e5ecf72764580085bc3476428aaffed33781f833d0690531e6e04b7d8542a379",
+    "data/english/55.jsonl": "cc98a9bf45feb169cd2138ea9bfb5328f8a53efc19262f96682a84d0d01a5fab",
+    "data/english/56.jsonl": "c433287a38eb84ed1da598031f288c98d33dc3b9e163eabd1becb2300f637695",
+    "data/english/57.jsonl": "a145051f40a66eef333fca0c6b2dcaea786bf68166d4676ae54f163a543df78e",
+    "data/english/58.jsonl": "088f08aaa3d1a4310f84f6840670b24d29e9a41671d3f9e7f722ea9b69a8e28d",
+    "data/english/59.jsonl": "2631358b236173213c8fc076fbbda5745dda28402ebc1c83b9086ed5c05a75df",
+    "data/english/5a.jsonl": "5951c8bd0bf49e18481b8251f8e001d5901a312ba42dcdee3e76c40ff9cbe8fb",
+    "data/english/5b.jsonl": "8acf0e1b4ee7574c1b68a0ae4c19cec4cae3fea016aed7cbaac5654888a41ebc",
+    "data/english/5c.jsonl": "c165dc39760a3f82d34467b504fdf93bd36f5c27c7c76f02702e67100bd1e318",
+    "data/english/5d.jsonl": "b756f609306edede4526c4b3c44bc2a82478188aaaa5ff500b9e2d64fe8dcf57",
+    "data/english/5e.jsonl": "862656e22cdb8c836de68a6a1c3b668d71f73c2ee16bc89a71d9731115d883d1",
+    "data/english/5f.jsonl": "e509d7ffb12ed8dcb0e7f4e7a4e414f048c2302253613fc07971a1a35b5e2188",
+    "data/english/60.jsonl": "68c21cca036a0f6db4718e38a4eb5df33f696bbe3cf5407788d5efb5058fc43c",
+    "data/english/61.jsonl": "3d30d10674fe8871ac4e33aef51b39232c1b253750b69a25eed912efa0a4fbdb",
+    "data/english/62.jsonl": "d83c847f876039232efef6b180449254281038d32df02f3087f65647f44a527f",
+    "data/english/63.jsonl": "6ed6363bf3989b6a8d5b73cfbe84425b75f92cb4fc9bf4a9881cc60d1ce21276",
+    "data/english/64.jsonl": "37aadce7b90c04e9f32d88d583c2043df01f4dc6f0fa0a01e958d67dc3ae42cf",
+    "data/english/65.jsonl": "1e4ca90a2592b23b1bcb8b27beae9df89fa958b45b731927df9e0a832a13ef7c",
+    "data/english/66.jsonl": "bbcd3e2c850954d5c767930fcb6beb7bf902e8fc714c11c454c30894e5d60ce7",
+    "data/english/67.jsonl": "d1f53ce6feabac7ec4c9c6c7ae3442e3ae914f2290511c5f18a89cafe5447df3",
+    "data/english/68.jsonl": "6ee58fe2967d5daa308ad9e2ea27025c71f36fef3f90c64693b1351a9a7ab665",
+    "data/english/69.jsonl": "397ee58bf9b5fa69389971250c030c52eb729dd0d0e8786fc3d38b50820d6eca",
+    "data/english/6a.jsonl": "289a2a21791849202048d8264371a56557c4c948c61b5af910cc7328ddab8dcd",
+    "data/english/6b.jsonl": "babbc073ba66b11279e8c5cfc9dda8b64f24377175ffd565d62c3fa610a56fe5",
+    "data/english/6c.jsonl": "dea73adb287b8f9e044457fb4ead255a732157ad7da8b2ab1ea6f695f3723347",
+    "data/english/6d.jsonl": "8c204d28e7eb5ece231eb67da9441089a15c20e271862d63141e8a86e81eca4c",
+    "data/english/6e.jsonl": "c0f9f43e57e2a5de0c568e4cee6d322e33b948aa134ee224c1656e3a6a6ace8d",
+    "data/english/6f.jsonl": "2435cdd6545a60ebd9ec54b2290334ac54cab1157c8416cfdb20776972ae45f2",
+    "data/english/70.jsonl": "edb7b42be7aa58dc34cb34957caded4881a42f5af03df52b705558ee9dddf234",
+    "data/english/71.jsonl": "bf32e56a458c3907cace2815eefa3c253d8d19f1fc53f43899e7d61fb1fa459a",
+    "data/english/72.jsonl": "c03ccbd3925289a5551b4ea8da04b1d2c6e7f7cceed5e61746f4ef2fdb3e79a9",
+    "data/english/73.jsonl": "daf63d80f8457617cab07a103683ccc1e9c3f4928fb9f7880ceb6e5eb3180365",
+    "data/english/74.jsonl": "7bda6e90410d5c79effd9b854687c1bb2f7f6bfa1f2f60bb332f988953872980",
+    "data/english/75.jsonl": "e697689d92d66cd0c48c733442398f0a533ed032e575d491e02e7b1c7f56b961",
+    "data/english/76.jsonl": "732ff007bf0a558b9f95c697aba95c62a380161a7ccf1799c12698a7118c9e12",
+    "data/english/77.jsonl": "af5d3088cd26ada083b21887be930375bf308c9736cffe0535cd1ece01f11d4d",
+    "data/english/78.jsonl": "2ee1a317c515d743585fb62cd578494e252bd5a8052f3703819d96cbdd39148c",
+    "data/english/79.jsonl": "dd52cbf665ce139e1ec32aa6686f3e92fd8d713efe4bfbb52ea49ef4420baba2",
+    "data/english/7a.jsonl": "9f23fb4f5f0a80faf4d9ed1ddb71aee2776bef217d66fa171df60a6a9b96d869",
+    "data/english/7b.jsonl": "b92f2c03b6b67a63b312bb2a44b95310648fe55901ae21f0e96ce7eed1f8f40d",
+    "data/english/7c.jsonl": "987eb16417c185985cab754bf5a646bb7373a3c4170163c4d1420c25e3843fc2",
+    "data/english/7d.jsonl": "77006fcc147c9b43c4d252ff902995b105d5cc1d6546fd8310be9e80e0526c17",
+    "data/english/7e.jsonl": "07ed9c993365241b82108a93ead454dcf8f5c8ca8a328ccb6ec846e113b8ae73",
+    "data/english/7f.jsonl": "293ee4d2bde9f2f89b674561c5c0ebf6d4c3618f7554e747ff72be9db7f7f455",
+    "data/english/README.md": "a875563647f012162bb5209c384a284b546d5984eafd18a5dd122f483294896e"
+  },
+  "shards": {
+    "0": {
+      "sha256": "d12a5a3ce74666feedbf62eb0578c13e6b45d392956fa2140a99f73d14ec4958",
+      "counts": {
+        "generated": 2962,
+        "articles": 750,
+        "legacy-unreviewed": 9,
+        "editorial": 3
+      }
+    },
+    "1": {
+      "sha256": "88eac043b1fe488464c2b808dfd5b2ecd67040f146f3701bde31a97c5a2c7826",
+      "counts": {
+        "generated": 2905,
+        "articles": 753,
+        "legacy-unreviewed": 10,
+        "pending": 1
+      }
+    },
+    "2": {
+      "sha256": "83494b4ef375375653b00fb901d0510c312ca5b60bc2fd44fd0888d83fcc5297",
+      "counts": {
+        "generated": 2977,
+        "articles": 766,
+        "legacy-unreviewed": 8,
+        "editorial": 1
+      }
+    },
+    "3": {
+      "sha256": "d459c1c0a39b0970ab28c078bfa693365c4213676f7fe8a16ac5f41c0a5801e8",
+      "counts": {
+        "generated": 2909,
+        "articles": 767,
+        "editorial": 2,
+        "legacy-unreviewed": 9
+      }
+    },
+    "4": {
+      "sha256": "8dabcb9086047767a7f3849455b36985b9e1df75bfddb2e8e983a44214a9ca99",
+      "counts": {
+        "generated": 3128,
+        "articles": 753,
+        "legacy-unreviewed": 7,
+        "editorial": 1
+      }
+    },
+    "5": {
+      "sha256": "8410c4616e0ed40fa0ea52461a3c5aff37bb92143a0c0b009a2e955ee14907f1",
+      "counts": {
+        "generated": 3092,
+        "articles": 752,
+        "legacy-unreviewed": 12,
+        "editorial": 3
+      }
+    },
+    "6": {
+      "sha256": "f4075f7367295ea96d8cd906706c95c8995dfcfe33536a0d6ce823b9a86df0cf",
+      "counts": {
+        "generated": 3064,
+        "articles": 757,
+        "editorial": 3,
+        "legacy-unreviewed": 10
+      }
+    },
+    "7": {
+      "sha256": "13ec9f77040dad3cf382a9a1cc349aa46c38e7be0410d37540c2cf06f2f6a079",
+      "counts": {
+        "generated": 2815,
+        "articles": 759,
+        "legacy-unreviewed": 7,
+        "editorial": 3,
+        "pending": 1
+      }
+    },
+    "8": {
+      "sha256": "648506620610c68869dd9ebd08b4fea6d28bdd591e7cd6e27a0106685fdf8f6f",
+      "counts": {
+        "generated": 2944,
+        "articles": 752,
+        "legacy-unreviewed": 10,
+        "editorial": 1
+      }
+    },
+    "9": {
+      "sha256": "a6d0913512ce3410609386a3562a7740bd3ab924b4854b423a40ed92174ca264",
+      "counts": {
+        "generated": 2859,
+        "articles": 750,
+        "editorial": 4,
+        "legacy-unreviewed": 10
+      }
+    },
+    "10": {
+      "sha256": "182445305d501869c4570209678888cc2b79bf764da2fb9d55ea5689d04cd4ef",
+      "counts": {
+        "generated": 2819,
+        "articles": 751,
+        "editorial": 2,
+        "legacy-unreviewed": 2
+      }
+    },
+    "11": {
+      "sha256": "785488cfca90809062f1736122cb04e0269d7201d287ed21ff1cf688bcfc490f",
+      "counts": {
+        "generated": 3091,
+        "articles": 755,
+        "legacy-unreviewed": 5,
+        "editorial": 3
+      }
+    },
+    "12": {
+      "sha256": "3c956f86092765543c75f2602f0b1b405f0af9629634750ad7b886f845ba7e3f",
+      "counts": {
+        "generated": 3193,
+        "articles": 772,
+        "legacy-unreviewed": 9,
+        "editorial": 1,
+        "pending": 1
+      }
+    },
+    "13": {
+      "sha256": "4bf839ebce7a052c9683279f71ce16a64b02359b15e84be6fbfd3b2f67c1f480",
+      "counts": {
+        "generated": 3275,
+        "articles": 768,
+        "legacy-unreviewed": 7,
+        "editorial": 4,
+        "pending": 1
+      }
+    },
+    "14": {
+      "sha256": "1dce272cab6d4e1067ad67d7e608734245974392d80b5a6e2488d84c4bed1650",
+      "counts": {
+        "generated": 2926,
+        "articles": 764,
+        "legacy-unreviewed": 12,
+        "editorial": 1
+      }
+    },
+    "15": {
+      "sha256": "bccf700f28f7c9c17281d7cbffe129996bc61f362c82181c561d10275428c8b7",
+      "counts": {
+        "generated": 3067,
+        "articles": 777,
+        "legacy-unreviewed": 8,
+        "editorial": 2
+      }
+    },
+    "16": {
+      "sha256": "c768bb765dac7d6b10a5163a2f6594adf1fd404777bcac597118dfb591a1a2d8",
+      "counts": {
+        "generated": 2853,
+        "articles": 762,
+        "legacy-unreviewed": 10,
+        "editorial": 2
+      }
+    },
+    "17": {
+      "sha256": "da854068e86097e1b926129ca6d35f090484c9b5826bfecc19d690281836db33",
+      "counts": {
+        "generated": 2912,
+        "articles": 777,
+        "legacy-unreviewed": 11,
+        "editorial": 4
+      }
+    },
+    "18": {
+      "sha256": "7137e1f072e6640f2729f9f941d44d13b569815288554dff086cbc62ff66e127",
+      "counts": {
+        "generated": 2843,
+        "articles": 757,
+        "legacy-unreviewed": 7,
+        "editorial": 3
+      }
+    },
+    "19": {
+      "sha256": "ca50b87a13138f85014a4c9d932d3ca9d643f4b9f20b971039f50f530affdcc2",
+      "counts": {
+        "generated": 2926,
+        "articles": 759,
+        "editorial": 3,
+        "legacy-unreviewed": 5
+      }
+    },
+    "20": {
+      "sha256": "70789039acf9ccfdc36c1cbc8c1f5a9765cbf30e543bb743667fd5158a22c3ef",
+      "counts": {
+        "generated": 3067,
+        "articles": 746,
+        "legacy-unreviewed": 13,
+        "editorial": 1
+      }
+    },
+    "21": {
+      "sha256": "883b55530fd8e123df9ee6022e54eaf153c70a0ca5e36ac09e699e57a581f230",
+      "counts": {
+        "generated": 3114,
+        "articles": 778,
+        "legacy-unreviewed": 13,
+        "pending": 1,
+        "editorial": 1
+      }
+    },
+    "22": {
+      "sha256": "ee14fa5448f14e09965b405e3c317d7d06c1e72f69bc4850e66fa39e67f33343",
+      "counts": {
+        "generated": 2818,
+        "articles": 757,
+        "legacy-unreviewed": 12,
+        "editorial": 1
+      }
+    },
+    "23": {
+      "sha256": "a7e04161487f9feaba2559ee8dd3c50fcbd424816170b95aa6ada4ca5d247287",
+      "counts": {
+        "generated": 2953,
+        "articles": 764,
+        "legacy-unreviewed": 10,
+        "editorial": 2
+      }
+    },
+    "24": {
+      "sha256": "29db58586d275a0e8b3039d75d1631dccaebf73700031b55bedf9e194f71947f",
+      "counts": {
+        "generated": 2926,
+        "articles": 753,
+        "legacy-unreviewed": 8,
+        "editorial": 4
+      }
+    },
+    "25": {
+      "sha256": "bd3163ea5fc90d5fea8322d38ffaf447753c4fc3a6771f1d428c13b417e978f7",
+      "counts": {
+        "generated": 2927,
+        "articles": 776,
+        "pending": 1,
+        "legacy-unreviewed": 10,
+        "editorial": 5
+      }
+    },
+    "26": {
+      "sha256": "c174ac62270d630a6bc160a5755f1d2b531ebc775924404df1cbc413a58c9624",
+      "counts": {
+        "generated": 3084,
+        "articles": 754,
+        "legacy-unreviewed": 4,
+        "editorial": 2
+      }
+    },
+    "27": {
+      "sha256": "8a3b3e82ce4e5a16815a8e458449bd3cc958075b8b1be7052da48d1878a397ca",
+      "counts": {
+        "generated": 2956,
+        "articles": 760,
+        "legacy-unreviewed": 4,
+        "editorial": 2
+      }
+    },
+    "28": {
+      "sha256": "6a99afb16a141bbf1f063dbe60690da0ec790beebf454a0dc131b546f9b45fd7",
+      "counts": {
+        "generated": 3015,
+        "articles": 758,
+        "legacy-unreviewed": 9
+      }
+    },
+    "29": {
+      "sha256": "52785aefa1ccffc207772878184514d8992cdedb94a6d77f299867a06769f7c4",
+      "counts": {
+        "generated": 3013,
+        "articles": 773,
+        "editorial": 6,
+        "legacy-unreviewed": 12
+      }
+    },
+    "30": {
+      "sha256": "0c7782314b04c1a276c0037f6687ce01251e27932ce93659dbe17498e4b05f12",
+      "counts": {
+        "generated": 2917,
+        "articles": 765,
+        "legacy-unreviewed": 10,
+        "editorial": 1
+      }
+    },
+    "31": {
+      "sha256": "3af00590d5aec72bd5feeb39a6e17aa69963e67eba884a0a679ee867d9566b29",
+      "counts": {
+        "generated": 3023,
+        "articles": 764,
+        "legacy-unreviewed": 12,
+        "editorial": 4
+      }
+    },
+    "32": {
+      "sha256": "00fda23c18888c4e22883be5a2a128d4b59c531dbdb1e87de4bcf65b5d32db50",
+      "counts": {
+        "generated": 2879,
+        "articles": 759,
+        "legacy-unreviewed": 5,
+        "editorial": 1,
+        "pending": 1
+      }
+    },
+    "33": {
+      "sha256": "f9f5e70ab8440ead3c5dc77690d45c66c987485194063186020378cf53310626",
+      "counts": {
+        "generated": 3003,
+        "articles": 757,
+        "legacy-unreviewed": 5,
+        "editorial": 2
+      }
+    },
+    "34": {
+      "sha256": "49cbe63a7cee6cb89bdf89c5c9336540c1c4c6fc5d61426ce8a43d3b1e8d5353",
+      "counts": {
+        "generated": 3022,
+        "articles": 755,
+        "legacy-unreviewed": 8,
+        "editorial": 2
+      }
+    },
+    "35": {
+      "sha256": "c7dbd401cabfa6c82e96d6590ca3b41e12067d8002147d8be61995e906afd03b",
+      "counts": {
+        "generated": 3027,
+        "articles": 758,
+        "legacy-unreviewed": 9,
+        "editorial": 6
+      }
+    },
+    "36": {
+      "sha256": "9ee229cc9e872f454bae29e60921922330dd174ee8d12fb29f187f3255b4a54d",
+      "counts": {
+        "generated": 2980,
+        "articles": 762,
+        "legacy-unreviewed": 16,
+        "editorial": 2
+      }
+    },
+    "37": {
+      "sha256": "28369476217f94202dbfcea7ccae0a1b5a69c389c47928c90fd8e81b4e72bf02",
+      "counts": {
+        "generated": 2974,
+        "articles": 766,
+        "editorial": 2,
+        "legacy-unreviewed": 5
+      }
+    },
+    "38": {
+      "sha256": "920d4c7a320bab3e85a9ea5ff7dc7455b4b55dcd0851d9bdca51d5cf0513dfcf",
+      "counts": {
+        "generated": 2860,
+        "articles": 766,
+        "legacy-unreviewed": 9,
+        "editorial": 1
+      }
+    },
+    "39": {
+      "sha256": "119a4aba42e763f0da784286d6ab0f8551a762fb0b36bba7398b19f313a8b668",
+      "counts": {
+        "generated": 3006,
+        "articles": 762,
+        "legacy-unreviewed": 7
+      }
+    },
+    "40": {
+      "sha256": "2952588d9241448d2bd8926e0bf7468b54ccd68dff53435f4c6d95a4b71b7bfe",
+      "counts": {
+        "generated": 2963,
+        "articles": 767,
+        "legacy-unreviewed": 7,
+        "editorial": 1
+      }
+    },
+    "41": {
+      "sha256": "19e61f5312e75cc504f58da6b0ad68d15b9465ed4a04a3074626b0a213c74ca2",
+      "counts": {
+        "generated": 3079,
+        "articles": 774,
+        "legacy-unreviewed": 8,
+        "editorial": 4
+      }
+    },
+    "42": {
+      "sha256": "f3a2475b10cb59f98ce1f0c2fb64279289461d5de944a56a078c40bf6a6ed265",
+      "counts": {
+        "generated": 3035,
+        "articles": 766,
+        "legacy-unreviewed": 10,
+        "editorial": 1
+      }
+    },
+    "43": {
+      "sha256": "bc4f6304b8970cf011ec11d520ce258b814c45f045772c3c78a5ea0a3cee5bc4",
+      "counts": {
+        "generated": 3074,
+        "articles": 768,
+        "legacy-unreviewed": 8,
+        "editorial": 1
+      }
+    },
+    "44": {
+      "sha256": "0b1d7c19bbed4288bc92163e9707e753f592eecf18307cf8e33d55ea15892cdf",
+      "counts": {
+        "generated": 3161,
+        "articles": 764,
+        "editorial": 6,
+        "legacy-unreviewed": 8
+      }
+    },
+    "45": {
+      "sha256": "f094a563674f196a96eaa79ccce019ebe9de317d32efed60375d4dbe10e3ee00",
+      "counts": {
+        "generated": 2907,
+        "articles": 755,
+        "legacy-unreviewed": 6,
+        "editorial": 4
+      }
+    },
+    "46": {
+      "sha256": "c4cd9d4a2b3fdbfce99c2e5061828e2a599c124b9a433ea9f2f9320986adcb00",
+      "counts": {
+        "generated": 3038,
+        "articles": 747,
+        "legacy-unreviewed": 7,
+        "editorial": 2
+      }
+    },
+    "47": {
+      "sha256": "f5c4af8e19d33a01da1dcd4a128ee6290843b11aa66bb98a8894f5dee9bb6dbc",
+      "counts": {
+        "generated": 2912,
+        "articles": 775,
+        "legacy-unreviewed": 12,
+        "editorial": 1
+      }
+    },
+    "48": {
+      "sha256": "d7f081cb2c23bba8656c92ff3cd613202da8fa7f361ad6d840f091fdbb8f5d12",
+      "counts": {
+        "generated": 2957,
+        "articles": 760,
+        "editorial": 2,
+        "legacy-unreviewed": 8
+      }
+    },
+    "49": {
+      "sha256": "2bb02523b002f799f3575f0d7c9fa7cafccd4eb7e8145a94167233b436739e63",
+      "counts": {
+        "generated": 3113,
+        "articles": 774,
+        "legacy-unreviewed": 3
+      }
+    },
+    "50": {
+      "sha256": "47a43c98766ef05590763a082b189790a07c2dfe3a4658644ea68956f60f9d4b",
+      "counts": {
+        "generated": 2817,
+        "articles": 760,
+        "legacy-unreviewed": 6,
+        "editorial": 2
+      }
+    },
+    "51": {
+      "sha256": "d35f7a347c7f1f845b6e080caaf07572312f9a340547f4ae84d18c67893a9c5a",
+      "counts": {
+        "generated": 3041,
+        "articles": 778,
+        "legacy-unreviewed": 5
+      }
+    },
+    "52": {
+      "sha256": "937e8ff3b6379c66f1d2ad797df5680c92047e477ab29908d6f954a050036141",
+      "counts": {
+        "generated": 2888,
+        "articles": 754,
+        "editorial": 1,
+        "legacy-unreviewed": 2
+      }
+    },
+    "53": {
+      "sha256": "9cff3a88354045a14e244f476f6956a6ec8470a49ff98e42b4453361ac2b2c86",
+      "counts": {
+        "generated": 2888,
+        "articles": 758,
+        "legacy-unreviewed": 5,
+        "editorial": 4
+      }
+    },
+    "54": {
+      "sha256": "7f895fe64c2b7fd8e9695443263d12cb143ac70064ff80cfdca75848822ee8c1",
+      "counts": {
+        "generated": 3035,
+        "articles": 765,
+        "legacy-unreviewed": 11,
+        "editorial": 5
+      }
+    },
+    "55": {
+      "sha256": "1aa48198dce872604f3bd6c461534a57f208dd47d481119477f37d82f52eb11a",
+      "counts": {
+        "generated": 3064,
+        "articles": 762,
+        "legacy-unreviewed": 10,
+        "editorial": 2
+      }
+    },
+    "56": {
+      "sha256": "d6eb698f4071828c89f8906a728a35fc50c81918194b4332d0e6bd3117b39e70",
+      "counts": {
+        "generated": 2919,
+        "articles": 760,
+        "legacy-unreviewed": 10,
+        "editorial": 5
+      }
+    },
+    "57": {
+      "sha256": "65a0c54e9dc01679c7c5959442052e0d649801b0a2436d56324b7096d1cc2f06",
+      "counts": {
+        "generated": 2851,
+        "articles": 762,
+        "legacy-unreviewed": 8,
+        "editorial": 2
+      }
+    },
+    "58": {
+      "sha256": "2998a5bead61dd77d188606f8ab82ec0424a756f8079b4fc3db825934e4a60b8",
+      "counts": {
+        "generated": 2897,
+        "articles": 755,
+        "legacy-unreviewed": 7,
+        "editorial": 4
+      }
+    },
+    "59": {
+      "sha256": "6e2ae03a4c801349bfb048307416b8e4d6cd40d24fc9ccbe3695f912ff07014f",
+      "counts": {
+        "generated": 3038,
+        "articles": 763,
+        "legacy-unreviewed": 8,
+        "editorial": 1
+      }
+    },
+    "60": {
+      "sha256": "b8cd111911a9731a504df40538f3030a4443001619c9261bb1e41224c99ba12a",
+      "counts": {
+        "generated": 2834,
+        "articles": 745,
+        "legacy-unreviewed": 10,
+        "editorial": 2
+      }
+    },
+    "61": {
+      "sha256": "b9149cb0bca1da7689d84902eeee6ceccc67aa2223ce47cd36cfadc21d764857",
+      "counts": {
+        "generated": 3007,
+        "articles": 760,
+        "legacy-unreviewed": 8,
+        "editorial": 4
+      }
+    },
+    "62": {
+      "sha256": "002b0410706cb23bbfa94e18668cc692295d6e1909894b84e1a3d394c7d3f0ff",
+      "counts": {
+        "generated": 3070,
+        "articles": 756,
+        "legacy-unreviewed": 13,
+        "editorial": 1
+      }
+    },
+    "63": {
+      "sha256": "ae495784c8bc41e3985a9f97fac5e63f193c68dd69d50b209e230f65124a0e3f",
+      "counts": {
+        "generated": 2983,
+        "articles": 759,
+        "legacy-unreviewed": 13,
+        "editorial": 2
+      }
+    },
+    "64": {
+      "sha256": "1626c92aa428cee60c6952678c9cefc5cb7beeb048830e307a676d534d9fe205",
+      "counts": {
+        "generated": 2955,
+        "articles": 761,
+        "legacy-unreviewed": 7,
+        "editorial": 4
+      }
+    },
+    "65": {
+      "sha256": "65a7453ebdd6d0c7e328804064b730ace31da41bce4d4b3ea4ea63e8c37f4662",
+      "counts": {
+        "generated": 2923,
+        "articles": 759,
+        "legacy-unreviewed": 4,
+        "editorial": 2
+      }
+    },
+    "66": {
+      "sha256": "6a86701f6700474b5afdef020f1c407d6c6f22c0253f919cd4db83e07c2782a6",
+      "counts": {
+        "generated": 3021,
+        "articles": 750,
+        "editorial": 3,
+        "legacy-unreviewed": 12
+      }
+    },
+    "67": {
+      "sha256": "5f178774b64796cdf422885eac5d2d3705cad8756b987d3b2c6bf461b24b146f",
+      "counts": {
+        "generated": 3026,
+        "articles": 765,
+        "legacy-unreviewed": 9,
+        "editorial": 2
+      }
+    },
+    "68": {
+      "sha256": "fd492c99d5c2bf69f98b7b88e5c7bae5422767ae39198e64de3e997228b42f8e",
+      "counts": {
+        "generated": 2968,
+        "articles": 762,
+        "legacy-unreviewed": 10
+      }
+    },
+    "69": {
+      "sha256": "16e00e5caa7d5baccb3acd1d4a2a81704035f77bba1933594501c3f3fb6bdf96",
+      "counts": {
+        "legacy-unreviewed": 4,
+        "articles": 773,
+        "generated": 2854
+      }
+    },
+    "70": {
+      "sha256": "1b2b7307da3097a8f2cc2b2a04f75b9ad90604c8bcb4b11fa4209ba437de9928",
+      "counts": {
+        "generated": 2852,
+        "articles": 748,
+        "editorial": 2,
+        "legacy-unreviewed": 6
+      }
+    },
+    "71": {
+      "sha256": "d33efc706ea9448ba11bfcba4956aa09295f054aa16472569c26053a54243b2c",
+      "counts": {
+        "generated": 3013,
+        "articles": 774,
+        "legacy-unreviewed": 15,
+        "editorial": 3
+      }
+    },
+    "72": {
+      "sha256": "5b47dd0d22be9fc7ee324aa3e07e347c1a15693f2f1c4decd5bcca0fc6adc1ed",
+      "counts": {
+        "generated": 2909,
+        "articles": 753,
+        "legacy-unreviewed": 13,
+        "editorial": 1
+      }
+    },
+    "73": {
+      "sha256": "71fc8b6786797041d6e0667ece16dfbad906e654887063f3bba3ab471351fc47",
+      "counts": {
+        "generated": 2878,
+        "articles": 761,
+        "legacy-unreviewed": 11,
+        "editorial": 3
+      }
+    },
+    "74": {
+      "sha256": "05dc7a7e148d8c51862a766b5374c5681b68811c8369d4fa0c9855c7fd68b504",
+      "counts": {
+        "generated": 2965,
+        "articles": 756,
+        "legacy-unreviewed": 11,
+        "editorial": 3
+      }
+    },
+    "75": {
+      "sha256": "e4d64db542bbfa041f3d797c18c53e96125a28eaab3004370663b45c5853ae95",
+      "counts": {
+        "generated": 3035,
+        "articles": 768,
+        "editorial": 5,
+        "legacy-unreviewed": 3
+      }
+    },
+    "76": {
+      "sha256": "b723631ac1f642a41d5de62c5376420762008bea38615b750167cb8ca5626d81",
+      "counts": {
+        "generated": 2996,
+        "articles": 763,
+        "legacy-unreviewed": 13,
+        "editorial": 4
+      }
+    },
+    "77": {
+      "sha256": "5653916809e481647a74e0a26bad4fb2070d5e8e5cbaceb00744f14fb0459105",
+      "counts": {
+        "generated": 3050,
+        "articles": 769,
+        "legacy-unreviewed": 3,
+        "editorial": 3
+      }
+    },
+    "78": {
+      "sha256": "478fbea3944ac2be7fcf003a757f7bfac78f1804e8ddc6d1a732e4d92d7a3555",
+      "counts": {
+        "generated": 3068,
+        "articles": 765,
+        "legacy-unreviewed": 9
+      }
+    },
+    "79": {
+      "sha256": "da9856e924ab36692e5ef3a326b349105ff112c304e3b9b2ef4c828a68a82664",
+      "counts": {
+        "generated": 2977,
+        "articles": 775,
+        "editorial": 3,
+        "legacy-unreviewed": 9
+      }
+    },
+    "80": {
+      "sha256": "5788dcc9183348bf0362894a5dfd900db14f7725e0b8f580eb814e99225e4b4e",
+      "counts": {
+        "generated": 3079,
+        "articles": 774,
+        "legacy-unreviewed": 11
+      }
+    },
+    "81": {
+      "sha256": "04027e9f9ee11647b5a52e24df4d1b98deeed6d653312aaeef7bfc53b3f38771",
+      "counts": {
+        "generated": 3040,
+        "articles": 764,
+        "legacy-unreviewed": 6,
+        "editorial": 5
+      }
+    },
+    "82": {
+      "sha256": "4a6c0dede7670a53931ab81ac41ed1fe0bb8df89175a870ef1a73b8f1ec38993",
+      "counts": {
+        "generated": 2912,
+        "articles": 770,
+        "legacy-unreviewed": 16,
+        "editorial": 4
+      }
+    },
+    "83": {
+      "sha256": "c120031f974d0da2948e11fe33a750ad7dc0a437fed78817133f7cd466efa063",
+      "counts": {
+        "generated": 3036,
+        "articles": 776,
+        "legacy-unreviewed": 12,
+        "editorial": 1
+      }
+    },
+    "84": {
+      "sha256": "f553b6d5ee1124a9e6d59f94ea98b304a0d203c70096dbbd6e6d6b6648f9deb5",
+      "counts": {
+        "generated": 3074,
+        "articles": 759,
+        "legacy-unreviewed": 10,
+        "editorial": 2
+      }
+    },
+    "85": {
+      "sha256": "0a3cd007899e1cdd7fb2f0f859af81cb1d994579ae435a1d52171311531e5553",
+      "counts": {
+        "generated": 2945,
+        "articles": 762,
+        "legacy-unreviewed": 12,
+        "editorial": 3
+      }
+    },
+    "86": {
+      "sha256": "774ff37aa764e61d51a570140950b90961af28c9087a8ee3d5d0b5360b5fa5f0",
+      "counts": {
+        "generated": 3051,
+        "articles": 753,
+        "legacy-unreviewed": 11
+      }
+    },
+    "87": {
+      "sha256": "96d8d69acc8fb988bbd93749b68683a54e470a4ae203c6a0fd39af9822761aef",
+      "counts": {
+        "generated": 2875,
+        "articles": 756,
+        "legacy-unreviewed": 6,
+        "editorial": 1
+      }
+    },
+    "88": {
+      "sha256": "175dfe4aa2486eb0a43adab2260b06cdc6b70c7493494d22c9ab809d10fb77c3",
+      "counts": {
+        "generated": 2809,
+        "articles": 757,
+        "legacy-unreviewed": 8,
+        "editorial": 2
+      }
+    },
+    "89": {
+      "sha256": "984de28131f5373a95318f33495425138a9d9632c06cc177cd7a28eac008f57f",
+      "counts": {
+        "generated": 2957,
+        "articles": 766,
+        "legacy-unreviewed": 8
+      }
+    },
+    "90": {
+      "sha256": "7400d3d7740c0276dc3bfde383629f33207705fbbcddb52e1189f707389c127a",
+      "counts": {
+        "generated": 2897,
+        "articles": 762,
+        "legacy-unreviewed": 11,
+        "editorial": 2
+      }
+    },
+    "91": {
+      "sha256": "21ac3f3ac857f9ce98b041e11d3a41062b107743dd51eb1b5df54f376dd6f79f",
+      "counts": {
+        "generated": 2914,
+        "articles": 750,
+        "legacy-unreviewed": 9,
+        "editorial": 2
+      }
+    },
+    "92": {
+      "sha256": "adf7101b9476c1255d8538e1afac61120ad8f462bb523c4e683b72bd191ba068",
+      "counts": {
+        "generated": 2891,
+        "articles": 756,
+        "legacy-unreviewed": 10,
+        "editorial": 2
+      }
+    },
+    "93": {
+      "sha256": "d0ddda67941bf1a6b1648f961b795717686ff2210fe39c2cc183a4d270cc7c49",
+      "counts": {
+        "generated": 3092,
+        "articles": 763,
+        "legacy-unreviewed": 13,
+        "editorial": 1
+      }
+    },
+    "94": {
+      "sha256": "c77dcf23da3216ff3275dbf8cf1aa93221a9a0460ccd601ae7b4f649dfe8cbaf",
+      "counts": {
+        "generated": 3038,
+        "articles": 761,
+        "editorial": 2,
+        "legacy-unreviewed": 10
+      }
+    },
+    "95": {
+      "sha256": "34abe1416aa8276cb9bc358092a5de26cdf2b3e8c2327f8455cdda47a67464d0",
+      "counts": {
+        "generated": 2900,
+        "articles": 769,
+        "legacy-unreviewed": 12
+      }
+    },
+    "96": {
+      "sha256": "e000b87709a83957d4f8c3874eb681b69d8e92ccd58b22795489c450278b4a25",
+      "counts": {
+        "generated": 2842,
+        "articles": 768,
+        "legacy-unreviewed": 9,
+        "editorial": 1
+      }
+    },
+    "97": {
+      "sha256": "5c29cadbde9cc546e3623007bc6bf5fd6a687fe2dff7fe326280345ff155fca2",
+      "counts": {
+        "generated": 3032,
+        "articles": 765,
+        "legacy-unreviewed": 12
+      }
+    },
+    "98": {
+      "sha256": "d2d37b6df293c4c73ba1a95efb77ca169db80c35724cfcde1ac618ff4a19df04",
+      "counts": {
+        "generated": 3001,
+        "articles": 764,
+        "legacy-unreviewed": 4
+      }
+    },
+    "99": {
+      "sha256": "f04400e6cbbbd86d77301100e23a3f8f545c270824c27e42ad4b25f3d4d121d1",
+      "counts": {
+        "generated": 2914,
+        "articles": 759,
+        "legacy-unreviewed": 9,
+        "editorial": 2
+      }
+    },
+    "100": {
+      "sha256": "2257c6738e5e4df33b455a063a2535f681148344b224635ff6810009e05c16bc",
+      "counts": {
+        "generated": 2996,
+        "articles": 769,
+        "legacy-unreviewed": 8,
+        "editorial": 1
+      }
+    },
+    "101": {
+      "sha256": "ae6fe30334b0f34a7d4badc2b2ef97018a888d67d32f6852372d80c10850c90c",
+      "counts": {
+        "generated": 2893,
+        "articles": 755,
+        "legacy-unreviewed": 10,
+        "editorial": 1
+      }
+    },
+    "102": {
+      "sha256": "47f35dc0e1b8489c9b2ace67d15423193b9c1affa8b2ec75d8f084571ef1e9c2",
+      "counts": {
+        "generated": 3051,
+        "articles": 761,
+        "pending": 1,
+        "legacy-unreviewed": 9,
+        "editorial": 1
+      }
+    },
+    "103": {
+      "sha256": "52c5f200d4c24b11bb78cbc156e7d4c6247eaec4347771cbbe3d04f1796181c1",
+      "counts": {
+        "generated": 3034,
+        "articles": 778,
+        "legacy-unreviewed": 8,
+        "editorial": 2
+      }
+    },
+    "104": {
+      "sha256": "48b839367494f3174808433848610dceed5b662c5965c765abc30d1e3d064c1b",
+      "counts": {
+        "generated": 3028,
+        "articles": 756,
+        "legacy-unreviewed": 9,
+        "editorial": 3
+      }
+    },
+    "105": {
+      "sha256": "ceadea863916acc78d643ed4fbcc734aa833373d68101f9543e729486edad4ec",
+      "counts": {
+        "generated": 2985,
+        "articles": 756,
+        "legacy-unreviewed": 6,
+        "editorial": 1
+      }
+    },
+    "106": {
+      "sha256": "4ea1509dd5e24b032643b8f0ad1abb9f42b1eaef1c02c79238946ac65a4760ab",
+      "counts": {
+        "generated": 3055,
+        "articles": 762,
+        "legacy-unreviewed": 11
+      }
+    },
+    "107": {
+      "sha256": "daeb114dbd871437f328c2b45d219ebb87b89214ec1b676cf005dc522aa96492",
+      "counts": {
+        "generated": 3052,
+        "articles": 767,
+        "legacy-unreviewed": 5,
+        "editorial": 3
+      }
+    },
+    "108": {
+      "sha256": "1ad89c337747e4636900318bd29c16d13728582dd24c46e1bc99cec82c42191f",
+      "counts": {
+        "generated": 3136,
+        "articles": 746,
+        "legacy-unreviewed": 7,
+        "editorial": 5
+      }
+    },
+    "109": {
+      "sha256": "7315cfc35639929829787dde5f96010a4a6599c5ab9755cf0ce8c11103d59346",
+      "counts": {
+        "generated": 3021,
+        "articles": 753,
+        "legacy-unreviewed": 9,
+        "editorial": 1
+      }
+    },
+    "110": {
+      "sha256": "7c2a8064c4ea7ecefc42a780539df353921faf45042de4a4c1fbeaadda8615a6",
+      "counts": {
+        "generated": 3300,
+        "articles": 767,
+        "legacy-unreviewed": 15,
+        "editorial": 1
+      }
+    },
+    "111": {
+      "sha256": "1111eabd87e01ec25cb3acc02aebce7aafba2c7e3cf736f1413c62d738ba52ca",
+      "counts": {
+        "generated": 3123,
+        "articles": 777,
+        "legacy-unreviewed": 4,
+        "editorial": 3
+      }
+    },
+    "112": {
+      "sha256": "f934a1d1504a693ce39d3276ce92c0f9605a84f8087a80de1f4637dad752b6b9",
+      "counts": {
+        "generated": 3095,
+        "articles": 759,
+        "pending": 1,
+        "legacy-unreviewed": 6,
+        "editorial": 1
+      }
+    },
+    "113": {
+      "sha256": "b1879beadc0518d5cfadbba8b95c7a52fb8724c02cd18fbd83fb9c6dc8f03d15",
+      "counts": {
+        "generated": 3048,
+        "articles": 786,
+        "legacy-unreviewed": 5,
+        "editorial": 2
+      }
+    },
+    "114": {
+      "sha256": "6b4b8c37f5f459489cfc2eb41597d5c33807e000ae29b8285d312c601fbc6526",
+      "counts": {
+        "generated": 3111,
+        "articles": 784,
+        "legacy-unreviewed": 4,
+        "editorial": 5
+      }
+    },
+    "115": {
+      "sha256": "f4706050acb4e203a7825577d27b9c5faaa430c3d0e2a19f604f6eabbf212704",
+      "counts": {
+        "generated": 3235,
+        "articles": 786,
+        "editorial": 5,
+        "legacy-unreviewed": 10
+      }
+    },
+    "116": {
+      "sha256": "fb84c895070051e9387ac6c65cbe1ab55f4a47669e8a608243b50e45f738454e",
+      "counts": {
+        "generated": 3092,
+        "articles": 773,
+        "editorial": 3,
+        "legacy-unreviewed": 7
+      }
+    },
+    "117": {
+      "sha256": "741defc5ae6287dd1fd9f981dfa269399e6322a5c4aa9786b7aa43c8d9533dba",
+      "counts": {
+        "legacy-unreviewed": 8,
+        "articles": 764,
+        "generated": 3020,
+        "editorial": 1
+      }
+    },
+    "118": {
+      "sha256": "9762153c4eb518975357a3eaface37efd1c61d8096849787a1823224853c12a5",
+      "counts": {
+        "generated": 2953,
+        "articles": 758,
+        "legacy-unreviewed": 8,
+        "editorial": 2
+      }
+    },
+    "119": {
+      "sha256": "cf39bb32b9ceb2b5dad5e58ba889da02542356f186a6fd14fdab67ac3e8e5e8b",
+      "counts": {
+        "generated": 2984,
+        "articles": 764,
+        "legacy-unreviewed": 7,
+        "editorial": 2
+      }
+    },
+    "120": {
+      "sha256": "36b864679e468edd4cae424fc2ca042018dceda4ed2fb3faf306a8a439169478",
+      "counts": {
+        "generated": 2931,
+        "articles": 754,
+        "legacy-unreviewed": 7,
+        "editorial": 2
+      }
+    },
+    "121": {
+      "sha256": "a55b9ee1cf8ba2454550b08ea73c8444834e361b5ad4736f2cdecceb4383f9b5",
+      "counts": {
+        "generated": 2992,
+        "articles": 760,
+        "legacy-unreviewed": 3,
+        "editorial": 4
+      }
+    },
+    "122": {
+      "sha256": "c1040ce74c16adc0e5ac9eb9f958129dadefa950b6aaa44015814c57d8617f6e",
+      "counts": {
+        "generated": 3022,
+        "articles": 760,
+        "legacy-unreviewed": 7,
+        "editorial": 2
+      }
+    },
+    "123": {
+      "sha256": "adcac2108ab3354f6382129238b51c8280658d36ff5768a9616a6e223552cce0",
+      "counts": {
+        "generated": 2838,
+        "articles": 753,
+        "legacy-unreviewed": 9
+      }
+    },
+    "124": {
+      "sha256": "b1d149130f413ce0ecc5e6a1c44280c80eeff8a5c3d492c5682c877740a8f597",
+      "counts": {
+        "generated": 3115,
+        "articles": 754,
+        "editorial": 1,
+        "legacy-unreviewed": 10
+      }
+    },
+    "125": {
+      "sha256": "3e2ebc7e9075c9a5a07c583de119e5215d5f148348f9e1ddf18659209325503e",
+      "counts": {
+        "generated": 3113,
+        "articles": 764,
+        "legacy-unreviewed": 7,
+        "editorial": 1
+      }
+    },
+    "126": {
+      "sha256": "ef254b2f331f712d61344426c3d28b2d79574c4293cc7daa7b8f0e11d5195d3f",
+      "counts": {
+        "legacy-unreviewed": 7,
+        "articles": 756,
+        "generated": 2909,
+        "editorial": 2
+      }
+    },
+    "127": {
+      "sha256": "d6c7ccc06ca715c680f9d4d1eeced81ff2dbee08d4b76bc75f6bc34d351f5bd9",
+      "counts": {
+        "generated": 2904,
+        "articles": 762,
+        "legacy-unreviewed": 8,
+        "editorial": 1
+      }
+    },
+    "editorial": {
+      "sha256": "01279b1dac8aae71a3d330fb9cd4dcc962644f5fa761a882924ada7f9ec188e8",
+      "counts": {
+        "editorial": 514,
+        "articles": 171
+      }
+    }
+  }
+}

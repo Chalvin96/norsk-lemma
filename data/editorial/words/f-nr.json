@@ -1,0 +1,59 @@
+{
+  "editorial_id": 143,
+  "lemma": "f.nr.",
+  "pos": "UNKNOWN",
+  "primary_translation": "national identity number (abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "f.nr.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "fˌøːrnr",
+          "tone": null,
+          "source": "nb_g2p",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for fødselsnummer",
+      "translation": "abbreviation for a Norwegian national identity number",
+      "examples": [
+        {
+          "no": "Feltet er merket f.nr.",
+          "en": "The field is labelled national identity number."
+        }
+      ],
+      "sense": "abbreviation of fødselsnummer"
+    }
+  ],
+  "cross_reference": {
+    "article_id": 18638,
+    "lemma": "fødselsnummer"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "61c0d11c50ac.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/61c0d11c50ac.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/61c0d11c50ac.mp3",
+      "text": "f.nr.",
+      "source": "generated",
+      "content_sha256": "903126ef25f47ad2884f2da754f9fa725a3a5960bb72778f3f19a59235d1e8e9",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "unknown"
+    }
+  ]
+}

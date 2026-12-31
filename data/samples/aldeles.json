@@ -1,0 +1,513 @@
+{
+  "schema_version": 7,
+  "id": {
+    "source": "ordbokene",
+    "value": 719
+  },
+  "lemmas": [
+    {
+      "lemma": "aldeles",
+      "hgno": 0,
+      "pos": "ADV",
+      "source_lemma_id": 1545,
+      "is_sub_article": false,
+      "headword": {
+        "senses": [
+          {
+            "meaning_id": "0",
+            "translation": "completely (wholly, entirely)"
+          }
+        ]
+      },
+      "translation_status": "generated",
+      "paradigms": [
+        {
+          "path": "lemmas/0/paradigm_info/0",
+          "paradigm_id": 560,
+          "tags": [
+            "ADV"
+          ],
+          "rows": [
+            {
+              "path": "lemmas/0/paradigm_info/0/inflection/0",
+              "word_form": "aldeles",
+              "tags": [],
+              "pronunciation": [
+                {
+                  "sampa": "Al$\"de:$l@s",
+                  "ipa": "ɑlˈdeːləs",
+                  "tone": 1,
+                  "source": "nb_uttale",
+                  "tone_status": "known",
+                  "tone_label": "Accent 1"
+                }
+              ]
+            }
+          ],
+          "inflection_group": "ADV",
+          "standardisation": "STANDARD",
+          "from": "1996-01-01",
+          "to": null
+        }
+      ],
+      "pronunciation": [
+        {
+          "sampa": "Al$\"de:$l@s",
+          "ipa": "ɑlˈdeːləs",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ],
+      "audio": {
+        "lemma": [
+          {
+            "type": "tts",
+            "provider": "google",
+            "voice": "nb-NO-Chirp3-HD-Aoede",
+            "language_code": "nb-NO",
+            "format": "mp3",
+            "source": "generated",
+            "file": "7a9aa462fea2.mp3",
+            "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7a9aa462fea2.mp3",
+            "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7a9aa462fea2.mp3",
+            "text": "aldeles",
+            "content_sha256": "05c09c82a373cf672f52e05cbd5fe42ccd474f1c2527608199f0a1f1e58f8e5e",
+            "pronunciation_source": "nb_uttale",
+            "tone_status": "known",
+            "tone": 1
+          }
+        ]
+      },
+      "frequency_rank": 5161
+    }
+  ],
+  "definitions": [
+    {
+      "type": "Meaning",
+      "source_id": 2,
+      "path": "0",
+      "elements": [
+        {
+          "path": "0/0",
+          "type": "Explanation",
+          "content": {
+            "text": "helt, fullstendig",
+            "segments": [
+              {
+                "type": "Reference",
+                "reference_index": 0
+              },
+              {
+                "type": "Text",
+                "text": ", "
+              },
+              {
+                "type": "Reference",
+                "reference_index": 1
+              }
+            ],
+            "references": [
+              {
+                "article_id": 23105,
+                "lemmas": [
+                  {
+                    "lemma": "helt",
+                    "id": 27241,
+                    "hgno": 0,
+                    "type_": "lemma"
+                  }
+                ],
+                "definition_id": null,
+                "anchor": {
+                  "text": "helt",
+                  "segments": [
+                    {
+                      "type": "Text",
+                      "text": "helt"
+                    }
+                  ],
+                  "references": []
+                },
+                "start": 0,
+                "end": 4,
+                "english_span": null
+              },
+              {
+                "article_id": 18379,
+                "lemmas": [
+                  {
+                    "lemma": "fullstendig",
+                    "id": 21497,
+                    "hgno": 0,
+                    "type_": "lemma"
+                  }
+                ],
+                "definition_id": null,
+                "anchor": {
+                  "text": "fullstendig",
+                  "segments": [
+                    {
+                      "type": "Text",
+                      "text": "fullstendig"
+                    }
+                  ],
+                  "references": []
+                },
+                "start": 6,
+                "end": 17,
+                "english_span": null
+              }
+            ],
+            "translation": "completely, entirely",
+            "translation_status": "editorial"
+          },
+          "role": "content"
+        },
+        {
+          "path": "0/1",
+          "type": "Example",
+          "quote": {
+            "text": "det er det aldeles ingen grunn til",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "det er det "
+              },
+              {
+                "type": "UsageNote",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "aldeles"
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "text": " ingen grunn til"
+              }
+            ],
+            "references": [],
+            "translation": "there is absolutely no reason for that",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "there is absolutely no reason for that"
+              }
+            ]
+          }
+        },
+        {
+          "path": "0/2",
+          "type": "Example",
+          "quote": {
+            "text": "aldeles sant",
+            "segments": [
+              {
+                "type": "UsageNote",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "aldeles"
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "text": " sant"
+              }
+            ],
+            "references": [],
+            "translation": "absolutely true",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "absolutely true"
+              }
+            ]
+          }
+        },
+        {
+          "path": "0/3",
+          "type": "Example",
+          "quote": {
+            "text": "aldeles nytt",
+            "segments": [
+              {
+                "type": "UsageNote",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "aldeles"
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "text": " nytt"
+              }
+            ],
+            "references": [],
+            "translation": "completely new",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "completely new"
+              }
+            ]
+          }
+        },
+        {
+          "path": "0/4",
+          "type": "Example",
+          "quote": {
+            "text": "det er aldeles sikkert",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "det er "
+              },
+              {
+                "type": "UsageNote",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "aldeles"
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "text": " sikkert"
+              }
+            ],
+            "references": [],
+            "translation": "it is absolutely certain",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "it is absolutely certain"
+              }
+            ]
+          }
+        },
+        {
+          "path": "0/5",
+          "type": "Example",
+          "quote": {
+            "text": "hun er aldeles som før",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "hun er "
+              },
+              {
+                "type": "UsageNote",
+                "segments": [
+                  {
+                    "type": "Text",
+                    "text": "aldeles"
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "text": " som før"
+              }
+            ],
+            "references": [],
+            "translation": "she is just the same as before",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "she is just the same as before"
+              }
+            ]
+          }
+        },
+        {
+          "path": "0/6",
+          "type": "FixedExpression",
+          "article_id": 100620,
+          "lemmas": [
+            "aldeles ikke"
+          ],
+          "intro": {
+            "text": "",
+            "segments": [],
+            "references": []
+          },
+          "display_article": {
+            "schema_version": 7,
+            "id": {
+              "source": "ordbokene",
+              "value": 100620
+            },
+            "lemmas": [
+              {
+                "lemma": "aldeles ikke",
+                "hgno": 0,
+                "pos": "EXPR",
+                "source_lemma_id": 1143314,
+                "is_sub_article": true,
+                "paradigms": [],
+                "pronunciation": [],
+                "primary_display_form": "aldeles ikke",
+                "alternative_forms": [],
+                "translation_status": "generated",
+                "headword": {
+                  "senses": [
+                    {
+                      "meaning_id": "0",
+                      "translation": "not at all (emphatic negation)"
+                    }
+                  ],
+                  "literal": null
+                }
+              }
+            ],
+            "definitions": [
+              {
+                "type": "Meaning",
+                "source_id": 2,
+                "path": "0",
+                "elements": [
+                  {
+                    "path": "0/0",
+                    "type": "Explanation",
+                    "content": {
+                      "text": "slett ikke",
+                      "segments": [
+                        {
+                          "type": "Text",
+                          "text": "slett ikke"
+                        }
+                      ],
+                      "references": [],
+                      "translation": "not at all",
+                      "translation_status": "generated",
+                      "english_segments": [
+                        {
+                          "type": "Text",
+                          "text": "not at all"
+                        }
+                      ]
+                    },
+                    "role": "content"
+                  },
+                  {
+                    "path": "0/1",
+                    "type": "Explanation",
+                    "content": {
+                      "text": "på ingen måte",
+                      "segments": [
+                        {
+                          "type": "Text",
+                          "text": "på ingen måte"
+                        }
+                      ],
+                      "references": [],
+                      "translation": "by no means",
+                      "translation_status": "generated",
+                      "english_segments": [
+                        {
+                          "type": "Text",
+                          "text": "by no means"
+                        }
+                      ]
+                    },
+                    "role": "content"
+                  },
+                  {
+                    "path": "0/2",
+                    "type": "Example",
+                    "quote": {
+                      "text": "han likte aldeles ikke å tape",
+                      "segments": [
+                        {
+                          "type": "Text",
+                          "text": "han likte aldeles ikke å tape"
+                        }
+                      ],
+                      "references": [],
+                      "translation": "He didn't like losing at all",
+                      "translation_status": "generated",
+                      "english_segments": [
+                        {
+                          "type": "Text",
+                          "text": "He didn't like losing at all"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ],
+            "presentation": {
+              "inflection_tables": []
+            },
+            "etymology": []
+          }
+        }
+      ]
+    }
+  ],
+  "presentation": {
+    "inflection_tables": []
+  },
+  "etymology": [
+    {
+      "path": "body/etymology/0",
+      "kind": "etymology_language",
+      "content": {
+        "text": "fra dansk av eldre alleledes ‘på alle måter’",
+        "segments": [
+          {
+            "type": "Text",
+            "text": "fra "
+          },
+          {
+            "type": "LanguageTag",
+            "concept_id": "da.",
+            "text": "dansk"
+          },
+          {
+            "type": "Text",
+            "text": " av "
+          },
+          {
+            "type": "Text",
+            "text": "eldre",
+            "concept_id": "e",
+            "concept_class": "temporal"
+          },
+          {
+            "type": "Text",
+            "text": " "
+          },
+          {
+            "type": "UsageNote",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "alleledes"
+              }
+            ]
+          },
+          {
+            "type": "Text",
+            "text": " ‘på alle måter’"
+          }
+        ],
+        "references": []
+      }
+    }
+  ]
+}

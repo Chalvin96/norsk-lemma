@@ -1,0 +1,64 @@
+{
+  "editorial_id": 122,
+  "lemma": "Skandinavia",
+  "pos": "NOUN",
+  "primary_translation": "Scandinavia",
+  "word_forms": [
+    {
+      "word_form": "Skandinavia",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "skAn$dI$\"nA:$vI$A",
+          "ipa": "skɑndɪˈnɑːvɪɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Skandinavias",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "område i Nord-Europa som vanligvis omfatter Norge, Sverige og Danmark",
+      "translation": "Scandinavia, a region in northern Europe usually comprising Norway, Sweden and Denmark",
+      "examples": [
+        {
+          "no": "Vi reiser rundt i Skandinavia med tog.",
+          "en": "We are travelling around Scandinavia by train."
+        }
+      ],
+      "sense": "Northern European region"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "b1f3ff9c7eff.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b1f3ff9c7eff.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b1f3ff9c7eff.mp3",
+      "text": "Skandinavia",
+      "source": "generated",
+      "content_sha256": "2798956a460354f34e3aa6533ba0a4eb644e85a48b392772095ee23eb85ff95d",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

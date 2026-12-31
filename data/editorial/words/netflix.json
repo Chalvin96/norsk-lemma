@@ -1,0 +1,64 @@
+{
+  "editorial_id": 164,
+  "lemma": "Netflix",
+  "pos": "NOUN",
+  "primary_translation": "Netflix",
+  "word_forms": [
+    {
+      "word_form": "Netflix",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "nətflɪks",
+          "tone": null,
+          "source": "nb_g2p",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Netflix'",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "varemerke for en strømmetjeneste med filmer og serier",
+      "translation": "Netflix, a brand of streaming service offering films and series",
+      "examples": [
+        {
+          "no": "Vi ser en serie på Netflix.",
+          "en": "We are watching a series on Netflix."
+        }
+      ],
+      "sense": "streaming service"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "ce43cf94f85b.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ce43cf94f85b.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ce43cf94f85b.mp3",
+      "text": "Netflix",
+      "source": "generated",
+      "content_sha256": "26ac4507a5b5df35e79325c8839905726865d211041ca4a76a91f99cc6d7205d",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "unknown"
+    }
+  ]
+}

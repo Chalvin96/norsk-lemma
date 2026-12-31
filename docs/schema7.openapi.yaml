@@ -1,0 +1,441 @@
+openapi: 3.1.0
+info:
+  title: Schema 7 export article
+  version: '7'
+  description: |
+    Norwegian spelling and whitespace are byte-faithful to the frozen source.
+    The producer resolves markup, roles, anchors, expression forms and tables; consumers infer none.
+    Offsets are half-open intervals in Unicode code points, never bytes or UTF-16 units.
+    Missing means not supplied or not requested; null, zero, false and empty remain distinct.
+    English joins use internal identities; consumers key by article identity and source path. Values, statuses, segments and spans stay unchanged.
+    The release render profile defines suffixes, separators, numbering, typography and placement display.
+    Local expression snapshots render alone; snapshot English requires a source-identical child field, at the same address or a unique match of the same kind.
+components:
+  schemas:
+    Article:
+      type: "object"
+      additionalProperties: false
+      required: ["schema_version", "id", "lemmas", "definitions", "presentation", "etymology"]
+      properties:
+        schema_version: {description: "Producer contract version; select the schema 7 reader.", type: "integer", const: 7}
+        id: {description: "Source namespace and identity, resolved by the producer for storage and navigation.", $ref: "#/components/schemas/ArticleId"}
+        lemmas: {description: "Source lemmas in source order, with retained enrichments for lookup and display.", type: "array", items: {$ref: "#/components/schemas/Lemma"}}
+        presentation: {description: "Required producer display structures derived from lemma paradigms by render rules; snapshots carry their own presentation.", $ref: "#/components/schemas/Presentation"}
+        definitions: {description: "Source meaning tree in source order; render its ordered elements, including empty wrappers.", type: "array", items: {$ref: "#/components/schemas/Meaning"}}
+        etymology: {description: "Source etymology in source order; render Norwegian without English placeholders.", type: "array", items: {$ref: "#/components/schemas/EtymologyEntry"}}
+        points_to: {description: "Producer structural shell targets, ordered and deduplicated; follow them without classifying prose.", type: "array", items: {$ref: "#/components/schemas/PointsTo"}}
+        enrichments: {description: "Retained producer enrichment; use only the supplied optional sense order.", type: "object", additionalProperties: false, properties: {curated_sense_order: {description: "Producer curated meaning paths; use this order when presenting senses.", type: "array", items: {type: "string"}}}}
+        cross_reference: {description: "Editorial source target; navigate using its typed identity and display its supplied lemma.", $ref: "#/components/schemas/CrossReference"}
+      allOf:
+        - {if: {required: ["cross_reference"]}, then: {properties: {id: {description: "Producer editorial identity; permits editorial cross references.", allOf: [{$ref: "#/components/schemas/ArticleId"}, {properties: {source: {description: "Source namespace required for editorial cross references.", type: "string", const: "editorial"}}}]}}}}
+      example: &local_article
+        schema_version: 7
+        id: {source: "ordbokene", value: 102616}
+        lemmas: [{lemma: "harske seg", source_lemma_id: 1144774, hgno: 0, pos: "EXPR", is_sub_article: true, primary_display_form: "harske seg", alternative_forms: [], paradigms: [{paradigm_id: 2470, tags: ["EXPR"], inflection_group: "EXPR", standardisation: "REGISTERED", from: "2019-01-01", to: null, path: "lemmas/0/paradigm_info/0", rows: []}], pronunciation: []}]
+        definitions: [{type: "Meaning", source_id: 2, path: "0", elements: [{type: "Explanation", path: "0/0", role: "content", content: {text: "morske seg", segments: [{type: "Text", text: "morske seg"}], references: []}}]}]
+        presentation: {inflection_tables: [{lemma_index: 0, tables: []}]}
+        etymology: []
+    ArticleId:
+      type: "object"
+      additionalProperties: false
+      required: ["source", "value"]
+      properties:
+        source: {description: "Source namespace supplied by the producer; disambiguate numeric identities.", type: "string", enum: ["ordbokene", "editorial"]}
+        value: {description: "Permanent source integer; pair it with source for identity.", type: "integer"}
+      example: {source: "ordbokene", value: 123558}
+    Lemma:
+      type: "object"
+      additionalProperties: false
+      required: ["lemma", "source_lemma_id", "hgno", "pos", "is_sub_article", "paradigms", "pronunciation"]
+      properties:
+        lemma: {description: "Exact source spelling and whitespace; use for canonical identity and plain display.", type: "string"}
+        source_lemma_id: {description: "Source lemma identity, or null when absent; do not invent an identity.", type: ["integer", "null"]}
+        hgno: {description: "Exact source homograph, including zero or null; apply profile suffix rules.", type: ["integer", "null"]}
+        display: {description: "Producer source typography, including CO2 subscript and resolved U+00AD; omit only if text and styling match spelling.", $ref: "#/components/schemas/Inline"}
+        primary_display_form: {description: "Producer first NFC source expansion, required for expressions; display as the learner phrase, not a preferred variant.", type: "string"}
+        alternative_forms: {description: "Producer remaining distinct NFC source expansions, required even when empty for expressions; index for lookup.", type: "array", items: {type: "string"}}
+        pos: {description: "Retained producer part of speech; use for grammatical grouping.", type: "string"}
+        is_sub_article: {description: "Retained producer expression membership; use with pos to require complete forms.", type: "boolean"}
+        paradigms: {description: "Unmerged source analyses in source order; index every row independently.", type: "array", items: {$ref: "#/components/schemas/Paradigm"}}
+        pronunciation: {description: "Retained producer lemma pronunciation candidates; choose an IPA or audio presentation.", type: "array", items: {$ref: "#/components/schemas/PronunciationData"}}
+        inflection_class: {description: "Retained source inflection class, including null; display without selecting one merged form.", type: ["string", "null"]}
+        headword: {description: "Unchanged English pipeline headword, or null while pending; display supplied English.", anyOf: [{$ref: "#/components/schemas/HeadwordEnglish"}, {type: "null"}]}
+        translation_status: {description: "Retained English pipeline status; show translation availability.", type: "string", enum: ["generated", "editorial", "pending", "stale"]}
+        translation_reason: {description: "Retained English pipeline reason; explain pending or unavailable English.", type: "string"}
+        audio: {description: "Retained producer audio metadata; play the supplied recording.", $ref: "#/components/schemas/Audio"}
+        frequency_rank: {description: "Rank among the 6,000 most common words (1 = most frequent), or null when not in the list.", type: ["integer", "null"]}
+        aliases: {description: "Retained producer lookup spellings; index without changing canonical lemma.", type: "array", items: {type: "string"}}
+      allOf:
+        - {if: {anyOf: [{required: ["pos"], properties: {pos: {description: "Producer expression POS triggers complete forms.", type: "string", const: "EXPR"}}}, {required: ["is_sub_article"], properties: {is_sub_article: {description: "Producer expression membership triggers complete forms.", type: "boolean", const: true}}}]}, then: {required: ["primary_display_form", "alternative_forms"]}}
+      example: {lemma: "være [uvenn|uvenner] med", source_lemma_id: 3096242, hgno: 0, pos: "EXPR", is_sub_article: true, primary_display_form: "være uvenn med", alternative_forms: ["være uvenner med"], paradigms: [{paradigm_id: 2470, tags: ["EXPR"], inflection_group: "EXPR", standardisation: "REGISTERED", from: "2026-08-27", to: null, path: "lemmas/0/paradigm_info/0", rows: [{path: "lemmas/0/paradigm_info/0/inflection/0", tags: [], word_form: "være [uvenn|uvenner] med"}]}], pronunciation: []}
+    Paradigm:
+      type: "object"
+      additionalProperties: false
+      required: ["path", "paradigm_id", "tags", "rows"]
+      properties:
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        paradigm_id: {description: "Source paradigm identity; retain separate analyses even when spellings match.", type: ["integer", "null"]}
+        tags: {description: "Exact source paradigm tags; use alongside each row analysis.", type: "array", items: {type: "string"}}
+        inflection_group: {description: "Source inflection group; display using the supplied table rather than deriving slots.", type: ["string", "null"]}
+        standardisation: {description: "Source standardisation value; retain it while the producer resolves table visibility.", type: ["string", "null"]}
+        from: {description: "Source validity start date, or null; inspect historical applicability.", type: ["string", "null"]}
+        to: {description: "Source validity end date, or null; inspect historical applicability.", type: ["string", "null"]}
+        rows: {description: "Every source inflection row in source order, including null spellings; never merge analyses.", type: "array", items: {$ref: "#/components/schemas/ParadigmRow"}}
+      example: {paradigm_id: 2470, tags: ["EXPR"], inflection_group: "EXPR", standardisation: "REGISTERED", from: "2022-06-29", to: null, path: "lemmas/0/paradigm_info/0", rows: [{path: "lemmas/0/paradigm_info/0/inflection/0", tags: [], word_form: "treffe en nerve"}]}
+    ParadigmRow:
+      type: "object"
+      additionalProperties: false
+      required: ["path", "word_form", "tags"]
+      properties:
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        word_form: {description: "Exact source spelling, including null; index only usable spellings without dropping the row.", type: ["string", "null"]}
+        tags: {description: "Exact source row tags; interpret with paradigm tags without merging rows.", type: "array", items: {type: "string"}}
+        display: {description: "Producer resolved form typography; render when different from plain spelling.", $ref: "#/components/schemas/Inline"}
+        pronunciation: {description: "Retained producer form pronunciation candidates; pronounce this spelling.", type: "array", items: {$ref: "#/components/schemas/PronunciationData"}}
+      example: {path: "lemmas/0/paradigm_info/0/inflection/4", tags: [], word_form: null}
+    Presentation:
+      type: "object"
+      additionalProperties: false
+      required: ["inflection_tables"]
+      properties:
+        inflection_tables: {description: "Producer tables derived from paradigms by render rules, grouped by lemma; one table may merge several paradigms, as in article 126189.", type: "array", items: {$ref: "#/components/schemas/LemmaTables"}}
+      example: {inflection_tables: [{lemma_index: 0, tables: []}]}
+    LemmaTables:
+      type: "object"
+      additionalProperties: false
+      required: ["lemma_index", "tables"]
+      properties:
+        lemma_index: {description: "Zero-based index into this Article.lemmas, including inside a local snapshot; producer validates bounds and uniqueness.", type: "integer", minimum: 0}
+        tables: {description: "Resolved display tables in render order; source paradigms remain separate on Lemma.", type: "array", items: {$ref: "#/components/schemas/InflectionTable"}}
+      example: {lemma_index: 0, tables: []}
+    InflectionTable:
+      type: "object"
+      additionalProperties: false
+      required: ["kind", "rows"]
+      properties:
+        kind: {description: "Producer resolved table kind; choose the release profile table presentation.", type: "string"}
+        rows: {description: "Producer resolved header and body rows in display order; render directly.", type: "array", items: {$ref: "#/components/schemas/InflectionTableRow"}}
+      example: {kind: "VERB_regular", rows: [{kind: "body", cells: [{rowspan: 1, colspan: 1, alternatives: [{text: "har harska", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harska"}], references: []}, {text: "har harsket", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harsket"}], references: []}]}]}]}
+    InflectionTableRow:
+      type: "object"
+      additionalProperties: false
+      required: ["kind", "cells"]
+      properties:
+        kind: {description: "Producer resolved header or body role; render the appropriate table row.", type: "string", enum: ["header", "body"]}
+        cells: {description: "Producer resolved cells in column order; preserve empty cells and spans.", type: "array", items: {$ref: "#/components/schemas/InflectionTableCell"}}
+      example: {kind: "body", cells: [{rowspan: 1, colspan: 1, alternatives: [{text: "har harska", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harska"}], references: []}, {text: "har harsket", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harsket"}], references: []}]}]}
+    InflectionTableCell:
+      type: "object"
+      additionalProperties: false
+      required: ["rowspan", "colspan", "alternatives"]
+      properties:
+        rowspan: {description: "Producer resolved vertical span; use directly in the rendered table.", type: "integer", minimum: 1}
+        colspan: {description: "Producer resolved horizontal span; use directly in the rendered table.", type: "integer", minimum: 1}
+        alternatives: {description: "Producer ordered alternatives, empty for an empty cell; render profile separators between them.", type: "array", items: {$ref: "#/components/schemas/InflectionTableAlternative"}}
+      example: {rowspan: 1, colspan: 1, alternatives: [{text: "har harska", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harska"}], references: []}, {text: "har harsket", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harsket"}], references: []}]}
+    InflectionTableAlternative:
+      $ref: "#/components/schemas/Inline"
+      description: "Producer resolved Inline alternative; added words are Text tokens with origin render_rule."
+      example: {text: "har harska", segments: [{type: "Text", text: "har ", origin: "render_rule"}, {type: "Text", text: "harska"}], references: []}
+    EtymologyEntry:
+      type: "object"
+      additionalProperties: false
+      required: ["path", "kind", "content"]
+      properties:
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        kind: {description: "Exact source etymology type; retain its distinction for presentation.", type: "string", enum: ["etymology_language", "etymology_reference", "etymology_litt"]}
+        content: {description: "Source Norwegian etymology decoded by the producer; render without English placeholders.", $ref: "#/components/schemas/Inline"}
+      example: {path: "body/etymology/0", kind: "etymology_language", content: {text: "fra engelsk", segments: [{type: "Text", text: "fra "}, {type: "LanguageTag", concept_id: "eng.", text: "engelsk"}], references: []}}
+    Meaning:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "source_id", "path", "elements"]
+      properties:
+        type: {description: "Producer node tag; dispatch to the meaning renderer.", type: "string", const: "Meaning"}
+        source_id: {description: "Source article-local definition ID, possibly repeated or null; do not use as a global key.", type: ["integer", "null"]}
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        sub_definition: {description: "True renders an unnumbered bullet inside its parent. Number only siblings without the flag; suppress the number for a single numbered meaning. Preserve absent, null and false.", type: ["boolean", "null"]}
+        elements: {description: "Source elements in order; examples use the preceding Explanation in this meaning, or none before the first.", type: "array", items: {$ref: "#/components/schemas/MeaningElement"}}
+      example: {type: "Meaning", source_id: 2, path: "0", elements: [{type: "Explanation", path: "0/0", role: "content", content: {text: "morske seg", segments: [{type: "Text", text: "morske seg"}], references: []}}]}
+    MeaningElement:
+      oneOf:
+        - {$ref: "#/components/schemas/Meaning"}
+        - {$ref: "#/components/schemas/Explanation"}
+        - {$ref: "#/components/schemas/Example"}
+        - {$ref: "#/components/schemas/CompoundList"}
+        - {$ref: "#/components/schemas/FixedExpression"}
+      discriminator: {propertyName: "type", mapping: {Meaning: "#/components/schemas/Meaning", Explanation: "#/components/schemas/Explanation", Example: "#/components/schemas/Example", CompoundList: "#/components/schemas/CompoundList", FixedExpression: "#/components/schemas/FixedExpression"}}
+    Explanation:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "path", "role", "content"]
+      properties:
+        type: {description: "Producer node tag; dispatch to the explanation renderer.", type: "string", const: "Explanation"}
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        role: {description: "Producer policy classification; only content is a learning cue, context and labels retain placement.", type: "string", enum: ["content", "pointer", "context", "label"]}
+        pointer: {description: "Producer whole-line navigation relation, present exactly for pointer role; localize without parsing prose.", $ref: "#/components/schemas/Pointer"}
+        content: {description: "Source Inline with supplied English when available; consumers key by article identity and path. Snapshot English must match its revision.", oneOf: [{$ref: "#/components/schemas/Inline"}, {$ref: "#/components/schemas/TranslatedInline"}]}
+      allOf:
+        - {if: {required: ["role"], properties: {role: {description: "Producer role checked for conditional pointer metadata.", type: "string", const: "pointer"}}}, then: {required: ["pointer"], properties: {content: {description: "Producer pointer content; every reference is a target in source traversal order.", properties: {references: {description: "Source pointer targets; at least one is required.", minItems: 1}}}}}, else: {not: {required: ["pointer"]}}}
+      example: {type: "Explanation", path: "0/2", role: "pointer", pointer: {relation: "see", target_joins: []}, content: {text: "Se: nerve", segments: [{type: "Text", text: "Se: "}, {type: "Reference", reference_index: 0}], references: [{article_id: 40655, definition_id: null, lemmas: [{lemma: "nerve"}], word_form: null, start: 4, end: 9, english_span: [5, 10], anchor: {text: "nerve", segments: [{type: "Text", text: "nerve"}], references: []}}], translation: "See: nerve", translation_status: "generated", english_segments: [{type: "Text", text: "See: "}, {type: "Reference", text: "nerve", reference_indices: [0]}]}}
+    Pointer:
+      type: "object"
+      additionalProperties: false
+      required: ["relation", "target_joins"]
+      properties:
+        relation: {description: "Producer approved whole-line relation; choose the localized navigation label.", type: "string", enum: ["see", "compare", "contrast", "opposite"]}
+        target_joins: {description: "Producer separators between all content references; count is targets minus one, with no cross-line scope.", type: "array", items: {type: "string", enum: ["list", "and", "or", "and_or"]}}
+      example: {relation: "see", target_joins: []}
+    Example:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "path", "quote"]
+      properties:
+        type: {description: "Producer node tag; dispatch to the example renderer.", type: "string", const: "Example"}
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        quote: {description: "Exact source quote Inline, even when empty; English is retained only when its revision matches.", oneOf: [{$ref: "#/components/schemas/Inline"}, {$ref: "#/components/schemas/TranslatedInline"}]}
+        clarification: {description: "Separate source clarification Inline; retain its own English identity when revision-matched.", oneOf: [{$ref: "#/components/schemas/Inline"}, {$ref: "#/components/schemas/TranslatedInline"}]}
+      example: {type: "Example", path: "0/1", quote: {text: "filmen traff en nerve i befolkningen", segments: [{type: "Text", text: "filmen traff en nerve i befolkningen"}], references: [], translation: "the movie struck a chord with the public", translation_status: "generated", english_segments: [{type: "Text", text: "the movie struck a chord with the public"}]}}
+    CompoundList:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "path", "intro", "references"]
+      properties:
+        type: {description: "Producer node tag; dispatch to the compound-list renderer.", type: "string", const: "CompoundList"}
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        intro: {description: "Norwegian Inline plus English from the approved producer presentation-policy intro table, outside translation packet inputs.", $ref: "#/components/schemas/TranslatedInline"}
+        references: {description: "Source compound targets in source order with resolved anchors; display without target lookups.", type: "array", items: {oneOf: [{$ref: "#/components/schemas/Reference"}, {$ref: "#/components/schemas/Inline"}]}}
+        list_type: {description: "Exact optional source list type; apply its release profile presentation.", type: ["string", "null"]}
+      example: {type: "CompoundList", path: "0/1/2", intro: {text: "som etterledd i ord som", segments: [{type: "Text", text: "som etterledd i ord som"}], references: [], translation: "as the final element in words such as", translation_status: "editorial"}, references: [{article_id: 12169, lemmas: [{type_: "lemma", hgno: 0, id: 14206, lemma: "ekstranummer"}], anchor: {text: "ekstranummer", segments: [{type: "Text", text: "ekstranummer"}], references: []}}, {article_id: 20094, lemmas: [{type_: "lemma", hgno: 0, id: 23425, lemma: "glansnummer"}], anchor: {text: "glansnummer", segments: [{type: "Text", text: "glansnummer"}], references: []}}]}
+    FixedExpression:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "path", "article_id", "lemmas", "intro", "display_article"]
+      properties:
+        type: {description: "Producer node tag; dispatch to the expression placement renderer.", type: "string", const: "FixedExpression"}
+        path: {description: "Complete source coordinate, retained by the producer to locate this item without filtered indexes.", type: "string"}
+        article_id: {description: "Source expression target ID; use for navigation rather than replacing local content.", type: "integer"}
+        lemmas: {description: "Exact source placement lemma strings; display without substituting standalone spellings.", type: "array", items: {type: "string"}}
+        intro: {description: "Source placement intro decoded by the producer; preserve its local grammar or text.", $ref: "#/components/schemas/Inline"}
+        display_article: {description: "Producer typed local snapshot with its own required presentation; render without fetching a child, with English from a source-identical child field at the same address or a unique match of the same kind.", $ref: "#/components/schemas/DisplayArticle"}
+      example:
+        type: "FixedExpression"
+        path: "0/0"
+        article_id: 102616
+        lemmas: ["harske seg"]
+        intro: {text: "refleksivt", segments: [{type: "Text", text: "refleksivt", concept_id: "refl", concept_class: "grammar"}], references: []}
+        display_article: *local_article
+    DisplayArticle:
+      allOf:
+        - {$ref: "#/components/schemas/Article"}
+        - {properties: {lemmas: {description: "Local source lemmas; complete expression forms are required regardless of POS.", type: "array", items: {allOf: [{$ref: "#/components/schemas/Lemma"}, {required: ["primary_display_form", "alternative_forms"]}]}}}}
+    Inline:
+      type: "object"
+      additionalProperties: false
+      required: ["text", "segments", "references"]
+      properties:
+        text: {description: "Producer concatenation of source lexical leaves; excludes profile suffixes and separators, preserving whitespace.", type: "string"}
+        segments: {description: "Producer decoded source markup in order; recursive segments share this Inline reference list.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+        references: {description: "Source links resolved by the producer; use their anchors and identities without fetching labels.", type: "array", items: {$ref: "#/components/schemas/Reference"}}
+      example: {text: "CO2", segments: [{type: "Text", text: "CO"}, {type: "Subscript", segments: [{type: "Text", text: "2"}]}], references: []}
+    TranslatedInline:
+      type: "object"
+      additionalProperties: false
+      required: ["text", "segments", "references", "translation", "translation_status"]
+      properties:
+        text: {description: "Producer concatenation of source lexical leaves; excludes profile suffixes and separators, preserving whitespace.", type: "string"}
+        segments: {description: "Producer decoded source markup in order; recursive segments share this Inline reference list.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+        references: {description: "Source links resolved by the producer; use their anchors and identities without fetching labels.", type: "array", items: {$ref: "#/components/schemas/Reference"}}
+        translation: {description: "Unchanged English pipeline text, or null when pending; display only the supplied value.", type: ["string", "null"]}
+        translation_status: {description: "Unchanged English pipeline status; distinguish pending from translation not requested.", type: "string", enum: ["generated", "editorial", "pending", "stale"]}
+        translation_reason: {description: "Unchanged English pipeline reason; explain pending or unavailable English.", type: "string"}
+        english_segments: {description: "Unchanged English pipeline segments in English order; preserve grouped references and shared spans.", type: "array", items: {$ref: "#/components/schemas/EnglishSegment"}}
+      example: {text: "treffe noe viktig", segments: [{type: "Text", text: "treffe noe viktig"}], references: [], translation: "to hit on something important", translation_status: "generated", english_segments: [{type: "Text", text: "to hit on something important"}]}
+    Segment:
+      oneOf:
+        - {$ref: "#/components/schemas/Text"}
+        - {$ref: "#/components/schemas/ReferenceSegment"}
+        - {$ref: "#/components/schemas/Fraction"}
+        - {$ref: "#/components/schemas/UsageNote"}
+        - {$ref: "#/components/schemas/EmbeddedQuote"}
+        - {$ref: "#/components/schemas/LanguageTag"}
+        - {$ref: "#/components/schemas/Superscript"}
+        - {$ref: "#/components/schemas/Subscript"}
+        - {$ref: "#/components/schemas/Qualifier"}
+      discriminator: {propertyName: "type", mapping: {Text: "#/components/schemas/Text", Reference: "#/components/schemas/ReferenceSegment", Fraction: "#/components/schemas/Fraction", UsageNote: "#/components/schemas/UsageNote", EmbeddedQuote: "#/components/schemas/EmbeddedQuote", LanguageTag: "#/components/schemas/LanguageTag", Superscript: "#/components/schemas/Superscript", Subscript: "#/components/schemas/Subscript", Qualifier: "#/components/schemas/Qualifier"}}
+    Text:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "text"]
+      properties:
+        type: {description: "Producer segment tag; render literal text.", type: "string", const: "Text"}
+        text: {description: "Exact source text or producer concept expansion; render these characters unchanged.", type: "string"}
+        concept_id: {description: "Retained source concept ID, when supplied; identify the expansion.", type: ["string", "null"]}
+        concept_class: {description: "Retained source concept class, when supplied; apply profile styling.", type: ["string", "null"]}
+        origin: {description: "Producer marker for inserted table words; distinguish added text from source tokens.", type: "string", const: "render_rule"}
+    ReferenceSegment:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "reference_index"]
+      properties:
+        type: {description: "Producer segment tag; render the indexed reference anchor.", type: "string", const: "Reference"}
+        reference_index: {description: "Producer zero-based index into the owning Inline references, including inside recursive segments.", type: "integer", minimum: 0}
+    Fraction:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "numerator", "denominator", "text"]
+      properties:
+        type: {description: "Producer segment tag; render the typed fraction.", type: "string", const: "Fraction"}
+        numerator: {description: "Exact source fraction numerator; retain its integer or string type.", type: ["integer", "string"]}
+        denominator: {description: "Exact source fraction denominator; retain its integer or string type.", type: ["integer", "string"]}
+        text: {description: "Producer lexical fraction text from source parts; use when collecting Inline text.", type: "string"}
+    UsageNote:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "segments"]
+      properties:
+        type: {description: "Producer segment tag; apply the release profile styling.", type: "string", const: "UsageNote"}
+        segments: {description: "Producer decoded source child segments; render recursively without duplicate text.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+    EmbeddedQuote:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "segments"]
+      properties:
+        type: {description: "Producer segment tag; apply the release profile styling.", type: "string", const: "EmbeddedQuote"}
+        segments: {description: "Producer decoded source child segments; render recursively without duplicate text.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+    Superscript:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "segments"]
+      properties:
+        type: {description: "Producer segment tag; apply the release profile styling.", type: "string", const: "Superscript"}
+        segments: {description: "Producer decoded source child segments; render recursively without duplicate text.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+    Subscript:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "segments"]
+      properties:
+        type: {description: "Producer segment tag; apply the release profile styling.", type: "string", const: "Subscript"}
+        segments: {description: "Producer decoded source child segments; render recursively without duplicate text.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+      example: {type: "Subscript", segments: [{type: "Text", text: "2"}]}
+    Qualifier:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "segments", "concept_ids", "frame"]
+      properties:
+        type: {description: "Producer segment tag; apply the release profile styling.", type: "string", const: "Qualifier"}
+        segments: {description: "Producer source child segments in the existing group; render recursively, with no nested Qualifier.", type: "array", items: {$ref: "#/components/schemas/Segment"}}
+        concept_ids: {description: "Retained source concepts in the existing complete-label grouping; preserve that group.", type: "array", items: {type: "string"}}
+        frame: {description: "Retained producer complete-label frame; render the existing qualifier as one group.", type: "string"}
+    LanguageTag:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "concept_id", "text"]
+      properties:
+        type: {description: "Producer segment tag; render the source language label.", type: "string", const: "LanguageTag"}
+        concept_id: {description: "Retained source language concept ID; identify the expanded label.", type: "string"}
+        text: {description: "Producer expansion of the source language concept; display this exact label.", type: "string"}
+    Reference:
+      type: "object"
+      additionalProperties: false
+      required: ["article_id", "lemmas", "anchor"]
+      properties:
+        article_id: {description: "Source target article ID; navigate without fetching anchor data.", type: "integer"}
+        definition_id: {description: "Exact optional source target definition ID, including null; navigate to this article-local definition.", type: ["integer", "null"]}
+        definition_order: {description: "Exact optional source display order, including zero or null; positive values append (n), combined with any homograph in the profile suffix.", type: ["integer", "null"]}
+        word_form: {description: "Exact optional source form, including null; the producer uses it when nonempty to resolve the anchor.", type: ["string", "null"]}
+        lemmas: {description: "All source-supplied target lemmas; preserve missing IDs and homographs rather than looking them up.", type: "array", items: {$ref: "#/components/schemas/ReferenceLemma"}}
+        anchor: {description: "Producer resolved lexical label Inline; the profile adds homograph and positive definition-order suffixes.", $ref: "#/components/schemas/Inline"}
+        start: {description: "Producer start offset into Norwegian Inline text in Unicode code points, inclusive.", type: "integer", minimum: 0}
+        end: {description: "Producer end offset into Norwegian Inline text in Unicode code points, exclusive.", type: "integer", minimum: 0}
+        english_span: {description: "Existing English pipeline half-open offsets in Unicode code points, or null; preserve shared and reordered spans.", anyOf: [{type: "array", prefixItems: [{type: "integer", minimum: 0}, {type: "integer", minimum: 0}], items: false, minItems: 2}, {type: "null"}]}
+      dependentRequired: {start: ["end"], end: ["start"]}
+      example: {article_id: 31249, definition_id: 2, definition_order: 1, lemmas: [{type_: "lemma", hgno: 3, id: 36772, lemma: "konkret"}], anchor: {text: "konkret", segments: [{type: "Text", text: "konkret"}], references: []}, start: 8, end: 15}
+      description: "Article 98 displays this example as konkret (III, 1) under the release profile, navigating to 31249#def2."
+    ReferenceLemma:
+      type: "object"
+      additionalProperties: false
+      required: ["lemma"]
+      properties:
+        lemma: {description: "Exact supplied source target spelling; use the first when word_form is empty.", type: "string"}
+        id: {description: "Optional supplied source lemma ID, including null; never invent a missing ID.", type: ["integer", "null"]}
+        hgno: {description: "Optional supplied source homograph, including zero or null; apply the profile suffix.", type: ["integer", "null"]}
+        type_: {description: "Optional retained source lemma tag; preserve when supplied.", type: "string", const: "lemma"}
+        display: {description: "Producer resolved source label typography; render when plain spelling loses source formatting.", $ref: "#/components/schemas/Inline"}
+    HeadwordEnglish:
+      type: "object"
+      additionalProperties: false
+      required: ["senses"]
+      properties:
+        senses: {description: "Stored sense order. Translation is composed at export from equivalent and an optional parenthesized description.", type: "array", minItems: 1, items: {$ref: "#/components/schemas/HeadwordSense"}}
+        literal: {description: "Stored optional literal English.", type: ["string", "null"]}
+      example: {senses: [{meaning_id: "0", translation: "be on bad terms with (strained relationship)"}], literal: null}
+    HeadwordSense:
+      type: "object"
+      additionalProperties: false
+      required: ["meaning_id", "translation"]
+      properties:
+        meaning_id: {description: "Meaning path, or null for a whole-word sense without meanings.", type: ["string", "null"]}
+        translation: {description: "Equivalent followed by the description in parentheses whenever present. Either component alone when the other is null.", type: "string", minLength: 1}
+    PointsTo:
+      type: "object"
+      additionalProperties: false
+      required: ["article_id", "lemma"]
+      properties:
+        article_id: {description: "Producer structural shell target from source placement; follow this article identity.", type: "integer"}
+        lemma: {description: "Producer retained target spelling from the source placement; display the shell destination.", type: "string"}
+      example: {article_id: 102616, lemma: "harske seg"}
+    CrossReference:
+      type: "object"
+      additionalProperties: false
+      required: ["lemma"]
+      properties:
+        article_id: {description: "Editorial source Ordbøkene target ID; navigate in the ordbokene namespace.", type: "integer"}
+        editorial_id: {description: "Editorial source target ID; navigate in the editorial namespace.", type: "integer"}
+        lemma: {description: "Exact editorial source target spelling; display without a target lookup.", type: "string"}
+      oneOf:
+        - {required: ["article_id"], not: {required: ["editorial_id"]}}
+        - {required: ["editorial_id"], not: {required: ["article_id"]}}
+    PronunciationData:
+      type: "object"
+      additionalProperties: false
+      required: ["ipa", "source"]
+      properties:
+        ipa: {description: "Retained producer IPA pronunciation; display as phonetic notation.", type: "string"}
+        source: {description: "Retained producer pronunciation source; choose or attribute a candidate.", type: "string"}
+        sampa: {description: "Retained producer SAMPA value, including null; use for phonetic processing.", type: ["string", "null"]}
+        tone: {description: "Retained producer tone, including null; render when known.", type: ["integer", "null"]}
+        tone_status: {description: "Retained producer tone status; distinguish unknown from no tone.", type: "string"}
+        tone_label: {description: "Retained producer tone label; display beside IPA.", type: "string"}
+        prosody_trusted: {description: "Retained producer prosody confidence; guide pronunciation selection.", type: "boolean"}
+        needs_review: {description: "Retained producer review flag; qualify an unreviewed pronunciation.", type: "boolean"}
+    Audio:
+      type: "object"
+      additionalProperties: false
+      required: ["lemma"]
+      properties:
+        lemma: {description: "Retained producer lemma recordings; play the selected candidate.", type: "array", items: {$ref: "#/components/schemas/AudioClip"}}
+    AudioClip:
+      type: "object"
+      additionalProperties: false
+      required: ["type", "provider", "voice", "language_code", "format", "file", "path", "url", "text", "source", "content_sha256"]
+      properties:
+        type: {description: "Retained producer recording type; choose the player.", type: "string"}
+        provider: {description: "Retained producer audio provider; attribute the recording.", type: "string"}
+        voice: {description: "Retained producer voice name; choose a voice.", type: "string"}
+        language_code: {description: "Retained producer audio language; choose playback language.", type: "string"}
+        format: {description: "Retained producer media format; decode the recording.", type: "string"}
+        file: {description: "Retained producer filename; locate the audio asset.", type: "string"}
+        path: {description: "Retained producer asset path; locate packaged audio.", type: "string"}
+        url: {description: "Retained producer audio URL; fetch the recording.", type: "string"}
+        text: {description: "Retained producer spoken text; label the recording.", type: "string"}
+        source: {description: "Retained producer audio origin; attribute the recording.", type: "string"}
+        content_sha256: {description: "Retained producer content hash; verify audio identity.", type: "string"}
+        pronunciation_source: {description: "Retained producer pronunciation source; qualify playback.", type: "string"}
+        tone_status: {description: "Retained producer tone status; qualify playback.", type: "string"}
+        tone: {description: "Retained producer tone, including null; qualify playback.", type: ["integer", "null"]}
+    EnglishSegment:
+      oneOf:
+        - {type: "object", additionalProperties: false, required: ["type", "text"], properties: {type: {description: "Unchanged English pipeline segment tag; dispatch to its renderer.", type: "string", const: "Text"}, text: {description: "Unchanged English pipeline segment text; render in English segment order.", type: "string"}}}
+        - {type: "object", additionalProperties: false, required: ["type", "text"], properties: {type: {description: "Unchanged English pipeline segment tag; dispatch to its renderer.", type: "string", const: "Qualifier"}, text: {description: "Unchanged English pipeline segment text; render in English segment order.", type: "string"}}}
+        - {type: "object", additionalProperties: false, required: ["type", "text", "reference_indices"], properties: {type: {description: "Unchanged English pipeline segment tag; dispatch to its renderer.", type: "string", const: "Reference"}, text: {description: "Unchanged English pipeline segment text; render in English segment order.", type: "string"}, reference_indices: {description: "Unchanged English pipeline grouped indices into Norwegian references; keep every target on the shared text.", type: "array", items: {type: "integer", minimum: 0}}}}

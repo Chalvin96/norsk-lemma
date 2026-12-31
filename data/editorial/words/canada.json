@@ -1,0 +1,64 @@
+{
+  "editorial_id": 110,
+  "lemma": "Canada",
+  "pos": "NOUN",
+  "primary_translation": "Canada",
+  "word_forms": [
+    {
+      "word_form": "Canada",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"kA$nA$dA",
+          "ipa": "ˈkɑnɑdɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Canadas",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Nord-Amerika, nord for USA",
+      "translation": "Canada, a country in North America, north of the United States",
+      "examples": [
+        {
+          "no": "Onkelen min bor i Canada.",
+          "en": "My uncle lives in Canada."
+        }
+      ],
+      "sense": "North American country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "6e2499d7fd89.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6e2499d7fd89.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6e2499d7fd89.mp3",
+      "text": "Canada",
+      "source": "generated",
+      "content_sha256": "0817c34dd3386ab57ae333e515ef52fabe04e4096348bb8975a5c75671bc07f7",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

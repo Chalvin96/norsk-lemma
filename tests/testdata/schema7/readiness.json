@@ -1,0 +1,359 @@
+{
+  "schema_version_requested": 7,
+  "release_ready": false,
+  "dry_run_tarball": "/tmp/schema7-release/lexicon-2026.11.11/lexicon-2026.11.11.tar.gz",
+  "inputs_unchanged": {
+    "raw_files": {
+      "files": 98180,
+      "equal": true,
+      "changed_files": []
+    },
+    "v6_files": {
+      "files": 97561,
+      "equal": true,
+      "changed_files": []
+    },
+    "enriched_files": {
+      "files": 98180,
+      "equal": true,
+      "changed_files": []
+    }
+  },
+  "protected_dependency_and_store_bytes_equal": false,
+  "artifacts": {
+    "docs/schema7.openapi.yaml": {
+      "sha256": "517c10490dab2b5048449ad9965bc001ea7345fb6b7755b5aad81156f7aaf629",
+      "bytes": 42623
+    },
+    "docs/schema7.schema.json": {
+      "sha256": "e6ceb30d0743c1f57c74711e6189d1f1f823b250edc938af11512cc788dba13e",
+      "bytes": 49445
+    },
+    "docs/export.schema.json": {
+      "sha256": "e6ceb30d0743c1f57c74711e6189d1f1f823b250edc938af11512cc788dba13e",
+      "bytes": 49445
+    },
+    "data/policy/schema7_presentation.json": {
+      "sha256": "660fefcf33a3f35c17f55e32df3a30837e147a77ef97f183f8e9cb131850c35f",
+      "bytes": 76849
+    },
+    "data/policy/schema7_render_profile.json": {
+      "sha256": "7303e56eb6dc75e824170e16ac85d109aebd5f3939086985e363fc9f8ba321d7",
+      "bytes": 909
+    },
+    "tests/testdata/schema7/input-summary.json": {
+      "sha256": "8ca9f162763d7e3ded541c4e13c6280cbfd7909a9d4c3764cec8d8cd5764240e",
+      "bytes": 171903
+    },
+    "tests/testdata/schema7/english-baseline.json": {
+      "sha256": "7239a4098961d987e49e266987c521c5ada9ff82000cab49ad85ce58a6a8d57f",
+      "bytes": 48436
+    },
+    "tests/testdata/schema7/english-equality.json": {
+      "sha256": "754874d8acb80f339c9df12acb2a35d2d30e5d0ff5623aa9828c7257561d2269",
+      "bytes": 231
+    },
+    "tests/testdata/schema7/source-audit.json": {
+      "sha256": "26861bc2c3da5650cfd2846e9977b15404d7c8c7048bb63f13fb92d01ff81524",
+      "bytes": 794
+    },
+    "tests/testdata/schema7/role-counts.json": {
+      "sha256": "18d6c7719cda0fd89fa47177100e4ef99eb3989c405bd8dc538216dd039ed987",
+      "bytes": 544
+    },
+    "tests/testdata/schema7/visibility-evidence.json": {
+      "sha256": "36e5ebcbb5c311ca8efb20c7cc0e98cd6740fa6b72c0253b84d039210b694f89",
+      "bytes": 597
+    },
+    "tests/testdata/schema7/live/manifest.json": {
+      "sha256": "432c6a117ef777bc210997c66ed0c29d490d6089cb86d066748074dd8d7f9863",
+      "bytes": 6045
+    },
+    "tests/testdata/schema7/raw/manifest.json": {
+      "sha256": "98bc26115c5ce5c86b2b7368cdbc79f5e8150aa74d6dce4cd6088a575dc2d90b",
+      "bytes": 5432
+    },
+    "src/norsk_lexicon/resources/verification/contract-examples.json": {
+      "sha256": "8edab4fca1913f359a0c243414d17e485be1352c4a2f2b7fd1186083b2d0b701",
+      "bytes": 13438
+    },
+    "tests/testdata/schema7/phase-a-english-equality.json": {
+      "sha256": "360fb9ef95db6fae05057022af7c13ed124a64f2129487b06af44eb399d42f17",
+      "bytes": 958
+    },
+    "tests/testdata/schema7/phase-a-panel.json": {
+      "sha256": "e261e788965a89f5bd648b9834aa59029a60ff3a19d554cd1d4a1e94f257e97b",
+      "bytes": 67682
+    },
+    "tests/testdata/schema7/phase-a-external-edits.json": {
+      "sha256": "0d3cf3b0f9655c427209e65b7dbccaf1eb5b76e3a535e266bb6ec10a50a85469",
+      "bytes": 110196
+    },
+    "docs/schema7-phase-a-report.md": {
+      "sha256": "38863bd15f8805dfe9771ccfb50e2e04ff5add3729c3670e7911edfa61a4a3d4",
+      "bytes": 8096
+    },
+    "scripts/schema7_clean_restatements.py": {
+      "sha256": "06a29bdc6bceab9805e0af562b2515a1b129b0954f711d364a5d1336ff74dc83",
+      "bytes": 2396
+    },
+    "tests/testdata/schema7/restatement-cleanup.tsv": {
+      "sha256": "fc2ff70ffa1f0c7ae90e41a1cae33361a3c4dd18d193442fa80e3d5c8a189f5e",
+      "bytes": 11259
+    },
+    "tests/testdata/schema7/post-cleanup-english-equality.json": {
+      "sha256": "7007a2bdfdeec4312e86575a7b586dc2d17689ac9583e5c647cfe8c1eca52d8f",
+      "bytes": 232
+    },
+    "docs/schema7-status.md": {
+      "sha256": "da2c8b7a349475ba22bc9960008dfece4bfa49c76e2900f86890105b6c65425b",
+      "bytes": 18120
+    },
+    "tests/testdata/schema7/phase-bc-english-equality.json": {
+      "sha256": "351eafe57010bfa05864cdc70c8ba44a71cd020e60f29cdc5b1c93be476c979f",
+      "bytes": 467
+    },
+    "tests/testdata/schema7/phase-c-export-validation.json": {
+      "sha256": "79ffc2747d5717b5c65a57ca88f06ceaf74b571a89eeac519617b5878a89dc42",
+      "bytes": 608
+    },
+    "tests/testdata/schema7/phase-c-export-english.json": {
+      "sha256": "0aafe60e77b246f072a577524d7d1094b057d2cd5cc50a7fa4bfd1a875ecadc3",
+      "bytes": 622
+    },
+    "tests/testdata/schema7/phase-c-kelly.json": {
+      "sha256": "72157d776eec1ed18e3a9bf59d8e704730afb495131b2e53ecc9850c92ddf58b",
+      "bytes": 3359
+    },
+    "tests/testdata/schema7/phase-c-release.json": {
+      "sha256": "5e74350ba137b31a95c1e0492058c41dae8b6e1377f36f0216b914044233a9ce",
+      "bytes": 1419
+    },
+    "scripts/schema7_finish_phase_a.py": {
+      "sha256": "cb6a8f90a87016fd08b3da3972db28398e8e911aa67163d98b57c8eb9b475d1b",
+      "bytes": 10876
+    },
+    "scripts/schema7_verify_phase_a_fill.py": {
+      "sha256": "b2704b719927a32edc3d7257a4a3a2b86ec046811962c8ce1c4e98f673712b4d",
+      "bytes": 5159
+    },
+    "tests/testdata/schema7/phase-a-fill-english-equality.json": {
+      "sha256": "881719afb7b205e08b49c787082fa24a267fffda54bfb76d6525188bd3f6b68c",
+      "bytes": 431
+    },
+    "tests/testdata/schema7/phase-a-fill-review.json": {
+      "sha256": "c86e22c41b876db53e9255a07cbf25ad26b822c49f394c5775d4cdd5326a0922",
+      "bytes": 19704
+    },
+    "tests/testdata/schema7/phase-a-fill.json": {
+      "sha256": "fa69c2b41e2dbc9625d2a2ee1d53bc568e660c533dd9f952c9fc1df5fc5ded3b",
+      "bytes": 1051142
+    },
+    "tests/testdata/schema7/snapshot-english-export.json": {
+      "sha256": "3a72c9567446dc7500e10f5084e7ead9fba0d8b68aa1f6111901584b0c5e1c06",
+      "bytes": 2024
+    },
+    "tests/testdata/schema7/snapshot-english-equality.json": {
+      "sha256": "646ee1fc63df81e3ccb6e71dfe466f97ed4f958f478fce830f2c9342feb3d53f",
+      "bytes": 378
+    },
+    "scripts/schema7_verify_snapshot_english.py": {
+      "sha256": "ec920f316473c2cf3ba0b11d3e6820f5449c97eaa1a1d27dd46dc3b356955e0e",
+      "bytes": 6900
+    }
+  },
+  "sizes": {
+    "baseline_before": {
+      "files": 130,
+      "bytes": 117771100
+    },
+    "baseline_after": {
+      "files": 130,
+      "bytes": 117771099
+    },
+    "live_html": {
+      "files": 31,
+      "bytes": 3405257
+    },
+    "raw_fixtures": {
+      "files": 34,
+      "bytes": 116670
+    },
+    "filled_baseline_after": {
+      "files": 130,
+      "bytes": 117809113
+    }
+  },
+  "blockers": [
+    "Flyt import/API/card identity/scheduling regression checks require the consumer repository/environment before switching releases."
+  ],
+  "committed_store_bytes_equal_to_step9": false,
+  "working_store_bytes_equal_to_step9": false,
+  "phase_a": {
+    "complete": true,
+    "headword_contract_implemented": true,
+    "null_equivalent_contract_conflict_resolved": true,
+    "restatement_senses": 230,
+    "restatements_fixed": 0,
+    "restatements_nulled": 230,
+    "structured_senses": {
+      "legacy": {
+        "selected": 448,
+        "filled": 437,
+        "rejected": 11,
+        "reused": 338,
+        "reported_spend_usd": 3.914255738
+      },
+      "editorial_overrides": {
+        "selected": 161,
+        "filled": 160,
+        "rejected": 1,
+        "reused": 128,
+        "reported_spend_usd": 0.51888282
+      },
+      "editorial_words": {
+        "selected": 171,
+        "filled": 158,
+        "rejected": 13,
+        "reused": 98,
+        "reported_spend_usd": 0.601422546
+      }
+    },
+    "blocked_headword_jobs": 0,
+    "unattempted_headwords": 0,
+    "reported_spend_usd": 5.034561104,
+    "spend_cap_usd": 25,
+    "billing_confirmed": false,
+    "billing_note": "All saved calls have numeric response-reported costs; not independently reconciled to an invoice.",
+    "provider_stop": null,
+    "english_proof": "tests/testdata/schema7/phase-a-fill-english-equality.json",
+    "english_proof_store_revision": "9fee69937f4484dbec32939e1d6b8cb9a985989b",
+    "panel_evidence": "tests/testdata/schema7/phase-a-fill.json",
+    "pytest": {
+      "passed": 1266,
+      "skipped": 2
+    },
+    "ruff_check": "passed",
+    "tracked_python_format": "passed",
+    "restatement_headwords": 224,
+    "restatement_panel_scope": "unused",
+    "restatement_cleanup": "Owner-approved editorial correction written and run by this session",
+    "english_baseline": "/tmp/schema7-post-cleanup-after-b",
+    "ruff_format": "passed",
+    "newly_stale": 0,
+    "historical_failed_restatement_panel_jobs": 224,
+    "restatement_cleanup_audit": "tests/testdata/schema7/phase-a-external-edits.json",
+    "pending_reason": null,
+    "fill_review": "tests/testdata/schema7/phase-a-fill-review.json",
+    "review_sample_size": 61,
+    "review_rejections": 18,
+    "retained_flat_headwords": 25,
+    "reused_accepted_applied": 564,
+    "retry_jobs": 203,
+    "new_calls": 79,
+    "new_prompt_schema_version": "phase-a-batch-keys-2",
+    "historical_prompt_schema_version": "phase-a-editorial-1",
+    "english_filled_baseline": "/tmp/schema7-filled-after",
+    "original_accepted_choices": 573
+  },
+  "phase_b": {
+    "public_schema_version": 7,
+    "implemented": true,
+    "captured_pages": 30,
+    "exact_table_span_captures": 18,
+    "non_standard_visibility": "omitted: no populated evidence",
+    "soft_hyphen_insertion": "omitted: positions not proven",
+    "multi_lemma_table_grouping": "lemma-indexed by contract; expanded capture rows equal",
+    "release_schema_and_raw_oracle_gate": true
+  },
+  "english_store_bytes_equal_to_post_cleanup": false,
+  "phase_bc_english_proof": "tests/testdata/schema7/phase-bc-english-equality.json",
+  "phase_c": {
+    "schema_files_validated": 93717,
+    "source_articles": 93546,
+    "editorial_articles": 171,
+    "schema_failures": 0,
+    "unexplained_fidelity_residuals": 0,
+    "headword_senses": 132147,
+    "snapshot_headword_senses": 10646,
+    "newly_stale": 0,
+    "kelly_unresolved_ambiguous_keys": 0,
+    "kelly_resolved_ambiguous_keys": 404,
+    "export_validation": "tests/testdata/schema7/phase-c-export-validation.json",
+    "kelly_evidence": "tests/testdata/schema7/phase-c-kelly.json",
+    "dry_run": "passed",
+    "release_evidence": "tests/testdata/schema7/phase-c-release.json",
+    "export_english_evidence": "tests/testdata/schema7/phase-c-export-english.json",
+    "archive_members": 93726,
+    "archive_checksum_failures": 0,
+    "deterministic_rebuild": true,
+    "headword_senses_total_including_snapshots": 142793,
+    "per_role_counts": {
+      "standalone_including_editorial": {
+        "content": 148686,
+        "pointer": 16216,
+        "context": 1,
+        "label": 1837
+      },
+      "snapshots": {
+        "content": 15284,
+        "pointer": 269,
+        "context": 0,
+        "label": 1
+      }
+    },
+    "published": false,
+    "source_revision": "84f2101753f6c3872519d6980f0803fa5c89badf",
+    "pytest": {
+      "passed": 1274,
+      "skipped": 2
+    },
+    "release_tests_passed": 19,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "exported_whole_word_headwords": 462,
+    "snapshot_english_equality": "tests/testdata/schema7/snapshot-english-equality.json",
+    "snapshot_export_audit": "tests/testdata/schema7/snapshot-english-export.json",
+    "admission": {
+      "evidence": "tests/testdata/schema7/admission-counts.json",
+      "english_proof": "tests/testdata/schema7/publication-english-equality.json",
+      "admitted": 93548,
+      "unpublished_excluded": 4064,
+      "on_hold_excluded": 731,
+      "exported": 93546,
+      "refs_to_excluded": 0,
+      "source_revision": "2350e8f8d3cc94a01d192a48f16c598d100e2260"
+    }
+  },
+  "dry_run_sha256": "585da4512224a40e20a480532c5fc956de5ef06576d5bc37fe1352d0e7d0988c",
+  "dry_run_bytes": 93831961,
+  "english_outside_phase_a_fill_equal": true,
+  "current_english_proof": "tests/testdata/schema7/phase-a-fill-english-equality.json",
+  "label_case_cleanup": {
+    "labels_lowercased": 16115,
+    "headword_cells_edited": 13981,
+    "authored_editorial_labels_changed": 0,
+    "kept_capital_by_reason": {
+      "region": 134,
+      "corpus": 1949,
+      "acronym": 67,
+      "reviewed": 115,
+      "corpus_name": 131,
+      "internal_capital": 41,
+      "compound": 46,
+      "taxon": 9,
+      "first_person": 1,
+      "of_name": 6
+    },
+    "kept_capital_total": 2499,
+    "equality": "tests/testdata/schema7/label-case-equality.json",
+    "evidence": "tests/testdata/schema7/label-case-cleanup.tsv",
+    "newly_stale": 0,
+    "unintended_changes": 0
+  },
+  "complete_words": {
+    "headword_lemmas": 96728,
+    "expression_lemmas": 9558,
+    "incomplete": 0
+  }
+}

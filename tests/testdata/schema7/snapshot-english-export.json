@@ -1,0 +1,77 @@
+{
+  "placements": 10704,
+  "snapshot_statuses": {
+    "generated": 34740,
+    "pending": 9507,
+    "editorial": 163
+  },
+  "snapshot_text_statuses": {
+    "generated": 24233,
+    "pending": 9472,
+    "editorial": 1
+  },
+  "snapshot_nonempty_text_statuses": {
+    "generated": 24233,
+    "pending": 422,
+    "editorial": 1
+  },
+  "pending_categories": {
+    "child_pending": 8951,
+    "divergent_norwegian": 291,
+    "missing_child_field": 265
+  },
+  "pending_text_categories": {
+    "child_pending": 8951,
+    "empty_text_subset": 9050,
+    "divergent_norwegian": 256,
+    "missing_child_field": 265
+  },
+  "pending_nonempty_text_categories": {
+    "divergent_norwegian": 256,
+    "missing_child_field": 166
+  },
+  "join_failures": 0,
+  "errors": [],
+  "standalone_or_snapshot_norwegian_changes": [],
+  "protected_article_count": 97732,
+  "verification": {
+    "verifier": "scripts/schema7_verify_snapshot_english.py",
+    "verifier_sha256": "ec920f316473c2cf3ba0b11d3e6820f5449c97eaa1a1d27dd46dc3b356955e0e",
+    "protected_before": "/tmp/schema7-snapshot-protected-before.json",
+    "negative_controls": [
+      "wrong English rejected",
+      "divergent Norwegian classified",
+      "Norwegian mutation changes protected digest"
+    ],
+    "standalone_english": {
+      "counts": {
+        "articles": 97732,
+        "occurrences_checked": 374090,
+        "shared_qualifier_cells_not_individual_export_fields": 9604,
+        "shell_headwords_omitted_by_contract": 715
+      },
+      "failures": 0,
+      "errors": []
+    },
+    "red_first": {
+      "occurrence_and_real_data": "4 failed, 1 passed",
+      "policy_introductions": "1 failed, 1 passed",
+      "hash_seed_serialization": "1 failed; 2 distinct outputs across 4 seeds"
+    },
+    "pytest": {
+      "passed": 1274,
+      "skipped": 2
+    },
+    "ruff_check": "passed",
+    "ruff_format_changed_python_files": "passed",
+    "hash_seed_serialization": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_outputs": 1
+    }
+  }
+}

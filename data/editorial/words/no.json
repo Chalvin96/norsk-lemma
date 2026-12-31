@@ -1,0 +1,59 @@
+{
+  "editorial_id": 5,
+  "lemma": "no.",
+  "pos": "UNKNOWN",
+  "primary_translation": "number (older abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "no.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"nOr$g@",
+          "ipa": "ˈnɔrgə",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "eldre forkorting for nummer",
+      "translation": "older abbreviation for number",
+      "examples": [
+        {
+          "no": "På den gamle døra står det no. 5.",
+          "en": "The old door is marked No. 5."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "cross_reference": {
+    "article_id": 41259,
+    "lemma": "nummer"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "580cb0f8af47.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/580cb0f8af47.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/580cb0f8af47.mp3",
+      "text": "no.",
+      "source": "generated",
+      "content_sha256": "d41016b98bf3721fd4ec72fd5c0b91ae75be917e9fb689834fcf11de7a4ffe34",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

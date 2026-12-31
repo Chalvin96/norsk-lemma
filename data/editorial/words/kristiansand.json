@@ -1,0 +1,64 @@
+{
+  "editorial_id": 116,
+  "lemma": "Kristiansand",
+  "pos": "NOUN",
+  "primary_translation": "Kristiansand",
+  "word_forms": [
+    {
+      "word_form": "Kristiansand",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "krI$stI$An$\"sAn",
+          "ipa": "krɪstɪɑnˈsɑn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Kristiansands",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "by i Agder på Sørlandet i Norge",
+      "translation": "Kristiansand, a city in Agder in southern Norway",
+      "examples": [
+        {
+          "no": "Vi overnatter i Kristiansand.",
+          "en": "We are staying overnight in Kristiansand."
+        }
+      ],
+      "sense": "city in Agder"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "13c1e84308f2.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/13c1e84308f2.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/13c1e84308f2.mp3",
+      "text": "Kristiansand",
+      "source": "generated",
+      "content_sha256": "1216362aa140c6f99eff8887b4c12fd8fb4456a0dada480d0caea51c715443f8",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "editorial_id": 28,
+  "lemma": "England",
+  "pos": "NOUN",
+  "primary_translation": "England",
+  "word_forms": [
+    {
+      "word_form": "England",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"EN$%lAn",
+          "ipa": "ˈɛŋˌlɑn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Englands",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land som utgjør den sørlige og midtre delen av Storbritannia",
+      "translation": "England, a country forming the southern and central part of Great Britain",
+      "examples": [
+        {
+          "no": "Broren min studerer i England.",
+          "en": "My brother studies in England."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "766c1d2e5f2e.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/766c1d2e5f2e.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/766c1d2e5f2e.mp3",
+      "text": "England",
+      "source": "generated",
+      "content_sha256": "cf41e5733a21d85d3ef0da4d4a07684443a9a0aa25e9f0079b90df0eae18af91",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

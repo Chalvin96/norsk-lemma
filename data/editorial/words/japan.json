@@ -1,0 +1,64 @@
+{
+  "editorial_id": 103,
+  "lemma": "Japan",
+  "pos": "NOUN",
+  "primary_translation": "Japan",
+  "word_forms": [
+    {
+      "word_form": "Japan",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"jA:$pAn",
+          "ipa": "ˈjɑːpɑn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Japans",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "øyland i Øst-Asia med Tokyo som hovedstad",
+      "translation": "Japan, an island country in East Asia with Tokyo as its capital",
+      "examples": [
+        {
+          "no": "Hun vil gjerne reise til Japan.",
+          "en": "She would like to travel to Japan."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "95311844ce8a.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/95311844ce8a.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/95311844ce8a.mp3",
+      "text": "Japan",
+      "source": "generated",
+      "content_sha256": "51585297ad83ac34e65dc38c53b5ea78dd762b8809f50887466563e50362111f",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

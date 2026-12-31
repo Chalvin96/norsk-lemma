@@ -1,0 +1,169 @@
+{
+  "article_id": 112001,
+  "packet": {
+    "approved_loanwords": [],
+    "article_id": 112001,
+    "concepts": {
+      "fys": {
+        "class": "domain",
+        "expansion": "i fysikk"
+      },
+      "jf": {
+        "class": "relation",
+        "expansion": "jamfør"
+      },
+      "navnet": {
+        "class": "language",
+        "expansion": "navnet"
+      }
+    },
+    "etymology": [
+      "etter navnet til fysikeren S. N. Bose"
+    ],
+    "headword": [
+      "boson"
+    ],
+    "is_fixed_expression": false,
+    "meanings": [
+      {
+        "definition_id": 2,
+        "examples": [],
+        "explanations": [
+          "i fysikk: del av atom, ⟪1|elementærpartikkel⟫ med heltallig spinn; jamfør ⟪2|fermion⟫"
+        ],
+        "meaning_id": "0",
+        "meanings": [],
+        "read_only": []
+      }
+    ],
+    "pos": [
+      "NOUN",
+      "Neuter"
+    ],
+    "slots": [
+      {
+        "id": "[\"ordbokene\",112001,\"647d0531fc96c6cc74e0236d696013763dce6c1ab017622819ff70d25469a598\",\"definition\",\"0\",0]",
+        "qualifiers": [
+          {
+            "concept_ids": [
+              "fys"
+            ],
+            "english": "in physics:",
+            "frame": "$:",
+            "phrase": "i fysikk:"
+          }
+        ],
+        "reference_anchors": [
+          {
+            "marker": 1,
+            "role": "english_anchor",
+            "source": "elementærpartikkel"
+          },
+          {
+            "marker": 2,
+            "role": "norwegian_anchor",
+            "source": "fermion"
+          }
+        ],
+        "target_context": [
+          {
+            "article_id": 12373,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [],
+            "headword": [
+              "elementærpartikkel"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [],
+                "explanations": [
+                  "den aller minste, udelelige partikkelen i naturen",
+                  "den minste partikkelen som materien er bygd opp av"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "41e33197e0ad1e4b202f978747869060005abfbd1814da7aca1b778e4c36e3b1"
+          },
+          {
+            "article_id": 14418,
+            "capped": false,
+            "definition_id": null,
+            "etymology": [
+              "etter navnet til fysikeren Enrico Fermi"
+            ],
+            "headword": [
+              "fermion"
+            ],
+            "meanings": [
+              {
+                "definition_id": 2,
+                "examples": [
+                  {
+                    "clarification": "",
+                    "quote": "elektroner, protoner og nøytroner er fermioner"
+                  }
+                ],
+                "explanations": [
+                  "i fysikk: ⟪1|elementærpartikkel⟫ med spinn lik en halv eller et heltall pluss en halv",
+                  "til forskjell fra ⟪1|boson⟫"
+                ],
+                "meaning_id": "0",
+                "meanings": [],
+                "read_only": []
+              }
+            ],
+            "source_hash": "be3cb2b8904fdf7b402123ecd0bfd0b7175274092116b5861c3332749f4eb092"
+          }
+        ],
+        "text": "i fysikk: del av atom, ⟪1|elementærpartikkel⟫ med heltallig spinn; jamfør ⟪2|fermion⟫"
+      },
+      {
+        "approved": "in physics:",
+        "id": "[\"ordbokene\",112001,\"647d0531fc96c6cc74e0236d696013763dce6c1ab017622819ff70d25469a598\",\"qualifier\",\"1c5a53751b91c9146fa290ee22e9fea1cfd2a2a0e9d63088750fbf85606535a0\",0]",
+        "text": "i fysikk:"
+      }
+    ]
+  },
+  "response": {
+    "slots": [
+      {
+        "id": "[\"ordbokene\",112001,\"647d0531fc96c6cc74e0236d696013763dce6c1ab017622819ff70d25469a598\",\"definition\",\"0\",0]",
+        "en": "in physics: part of an atom, an ⟪1|elementary particle⟫ with integer spin; compare ⟪2|fermion⟫",
+        "reason": null
+      },
+      {
+        "id": "[\"ordbokene\",112001,\"647d0531fc96c6cc74e0236d696013763dce6c1ab017622819ff70d25469a598\",\"qualifier\",\"1c5a53751b91c9146fa290ee22e9fea1cfd2a2a0e9d63088750fbf85606535a0\",0]",
+        "en": "in physics:",
+        "reason": null
+      }
+    ]
+  },
+  "rendered": {
+    "[\"ordbokene\",112001,\"647d0531fc96c6cc74e0236d696013763dce6c1ab017622819ff70d25469a598\",\"definition\",\"0\",0]": {
+      "text": "in physics: part of an atom, an elementary particle with integer spin; compare fermion",
+      "reason": null,
+      "spans": [
+        [
+          32,
+          51
+        ],
+        [
+          79,
+          86
+        ]
+      ],
+      "headword": null
+    },
+    "[\"ordbokene\",112001,\"647d0531fc96c6cc74e0236d696013763dce6c1ab017622819ff70d25469a598\",\"qualifier\",\"1c5a53751b91c9146fa290ee22e9fea1cfd2a2a0e9d63088750fbf85606535a0\",0]": {
+      "text": "in physics:",
+      "reason": null,
+      "spans": [],
+      "headword": null
+    }
+  }
+}

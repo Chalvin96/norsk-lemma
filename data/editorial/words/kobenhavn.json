@@ -1,0 +1,64 @@
+{
+  "editorial_id": 24,
+  "lemma": "København",
+  "pos": "NOUN",
+  "primary_translation": "Copenhagen",
+  "word_forms": [
+    {
+      "word_form": "København",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "C9$b@n$\"hAvn",
+          "ipa": "çœbənˈhɑvn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Københavns",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "hovedstad i Danmark",
+      "translation": "Copenhagen, the capital of Denmark",
+      "examples": [
+        {
+          "no": "Toget går til København.",
+          "en": "The train goes to Copenhagen."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "f9ba53548000.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/f9ba53548000.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/f9ba53548000.mp3",
+      "text": "København",
+      "source": "generated",
+      "content_sha256": "1ebc43cae8bd8f019aabb362bd438db62939c3015a84d9c4989548cd5488ed3e",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

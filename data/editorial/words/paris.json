@@ -1,0 +1,64 @@
+{
+  "editorial_id": 119,
+  "lemma": "Paris",
+  "pos": "NOUN",
+  "primary_translation": "Paris",
+  "word_forms": [
+    {
+      "word_form": "Paris",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "pA$\"ri:s",
+          "ipa": "pɑˈrɪːs",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Paris'",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "hovedstad i Frankrike",
+      "translation": "Paris, the capital of France",
+      "examples": [
+        {
+          "no": "Vi skal være tre dager i Paris.",
+          "en": "We are going to spend three days in Paris."
+        }
+      ],
+      "sense": "French capital"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "270ab4a0e04c.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/270ab4a0e04c.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/270ab4a0e04c.mp3",
+      "text": "Paris",
+      "source": "generated",
+      "content_sha256": "961cb488fc127a2dcbfb703ce87acb000fd20821888f48f6f0ebf5fd3b888993",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "editorial_id": 146,
+  "lemma": "Israel",
+  "pos": "NOUN",
+  "primary_translation": "Israel",
+  "word_forms": [
+    {
+      "word_form": "Israel",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"i:s$rA$@l",
+          "ipa": "ˈɪːsrɑəl",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Israels",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Midtøsten ved Middelhavet",
+      "translation": "Israel, a country in the Middle East on the Mediterranean Sea",
+      "examples": [
+        {
+          "no": "Han har familie i Israel.",
+          "en": "He has family in Israel."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "a8c5cc9d1e8b.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a8c5cc9d1e8b.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a8c5cc9d1e8b.mp3",
+      "text": "Israel",
+      "source": "generated",
+      "content_sha256": "bb73ae5de9ced8e3741fe86dea540c59dd8a9a62aff58e51a43fd952365d3fc9",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

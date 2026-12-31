@@ -1,0 +1,64 @@
+{
+  "editorial_id": 12,
+  "lemma": "Brasil",
+  "pos": "NOUN",
+  "primary_translation": "Brazil",
+  "word_forms": [
+    {
+      "word_form": "Brasil",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "brA$\"si:l",
+          "ipa": "brɑˈsɪːl",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Brasils",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Sør-Amerika",
+      "translation": "Brazil, a country in South America",
+      "examples": [
+        {
+          "no": "Hun kommer fra Brasil.",
+          "en": "She comes from Brazil."
+        }
+      ],
+      "sense": "South American country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "4b66baf85ca8.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/4b66baf85ca8.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/4b66baf85ca8.mp3",
+      "text": "Brasil",
+      "source": "generated",
+      "content_sha256": "4ffb5cdc98b89eaf38dcdf2b86c494f7a9a4d253189baf138cd689cfa8683232",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

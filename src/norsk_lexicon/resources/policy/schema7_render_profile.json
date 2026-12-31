@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "schema_version": 7,
+  "meaning_numbering": {
+    "sub_definition_true": "bullet",
+    "transparent_wrapper": "no_number",
+    "numbered_siblings": "source_order",
+    "single_numbered_meaning": "hide_number"
+  },
+  "reference_suffix": {
+    "homograph": "positive_roman",
+    "definition_order": "positive_decimal",
+    "combined_example": " (III, 1)",
+    "zero_null_absent": "omit"
+  },
+  "separators": {
+    "reference_lemmas": " / ",
+    "compound_references": ", ",
+    "table_alternatives": ", "
+  },
+  "expressions": {
+    "placement_collection": "once_per_source_coordinate",
+    "sorting": "source_order",
+    "primary_form": "first_source_expansion"
+  },
+  "typography": {
+    "UsageNote": "parenthetical",
+    "EmbeddedQuote": "quote",
+    "Superscript": "superscript",
+    "Subscript": "subscript",
+    "Qualifier": "complete_label",
+    "LanguageTag": "language_label"
+  }
+}

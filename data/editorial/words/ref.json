@@ -1,0 +1,61 @@
+{
+  "editorial_id": 7,
+  "lemma": "ref.",
+  "pos": "UNKNOWN",
+  "primary_translation": "reference (abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "ref.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "rˈɛf",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for referanse",
+      "translation": "abbreviation for reference",
+      "examples": [
+        {
+          "no": "Skriv ref. 42 i emnefeltet.",
+          "en": "Write ref. 42 in the subject line."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "cross_reference": {
+    "article_id": 47732,
+    "lemma": "referanse"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "e362168023e9.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e362168023e9.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e362168023e9.mp3",
+      "text": "ref.",
+      "source": "generated",
+      "content_sha256": "8e4f7d74ed21123bfdca44f222826bd51c7415e980ed91efba32cd7e0a8b44f4",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

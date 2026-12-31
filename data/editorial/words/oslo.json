@@ -1,0 +1,64 @@
+{
+  "editorial_id": 111,
+  "lemma": "Oslo",
+  "pos": "NOUN",
+  "primary_translation": "Oslo",
+  "word_forms": [
+    {
+      "word_form": "Oslo",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"U$SlU",
+          "ipa": "ˈʊʃlʊ",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "Oslos",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "hovedstad i Norge, innerst i Oslofjorden",
+      "translation": "Oslo, the capital of Norway, at the head of the Oslofjord",
+      "examples": [
+        {
+          "no": "Jeg tar toget til Oslo.",
+          "en": "I am taking the train to Oslo."
+        }
+      ],
+      "sense": "Norwegian capital"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "695a7bfa59aa.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/695a7bfa59aa.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/695a7bfa59aa.mp3",
+      "text": "Oslo",
+      "source": "generated",
+      "content_sha256": "a4d9fe46e7dcd2b524ae3ecb4b939bfb3e5d5667c84bd56b25ca758ce07ead66",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

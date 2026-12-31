@@ -1,0 +1,64 @@
+{
+  "editorial_id": 121,
+  "lemma": "Asia",
+  "pos": "NOUN",
+  "primary_translation": "Asia",
+  "word_forms": [
+    {
+      "word_form": "Asia",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"A:$sI$A",
+          "ipa": "ˈɑːsɪɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Asias",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "verdensdel øst for Europa",
+      "translation": "Asia, a continent east of Europe",
+      "examples": [
+        {
+          "no": "Hun har reist mye i Asia.",
+          "en": "She has travelled a lot in Asia."
+        }
+      ],
+      "sense": "continent"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "869ba1b86e1a.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/869ba1b86e1a.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/869ba1b86e1a.mp3",
+      "text": "Asia",
+      "source": "generated",
+      "content_sha256": "b059d7b01cf615c8e16960be2558b77cbf4bb4ca1d69df85022c225b93e86d82",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

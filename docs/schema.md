@@ -1,15 +1,20 @@
 # Article and Export JSON Schema
 
-This repo has two JSON layers:
+This repo has an article cache and an export layer, plus a tracked editorial layer:
 
+- `data/editorial/words/*.json`, Editorial words validated by [editorial-word.schema.json](../src/norsk_lexicon/resources/schemas/editorial-word.schema.json).
+- `data/editorial/definition-order.csv`, editorial definition order for Ordbøkene articles.
 - `data/articles/{article_id}.json` — mutable Ordbokene article cache, enriched in place.
-- `data/export/lemma/{article_id}.json` — exported release/import payload.
+- `data/articles/.published-list` — publication list for the same cache snapshot.
+- `data/export/lemma/{article_id}.json` — exported release/import payload for Ordbøkene entries.
+- `data/export/editorial/{editorial_id}.json` — exported release/import payload for Editorial words (see [Editorial words](#editorial-words)).
 
-Audio metadata is embedded into the article cache by the audio stage and copied
-into the exported lemma payload by `export`. MP3 files and manifests live under
+Export attaches audio metadata from the voice manifest to the lemma payload. MP3
+files and manifests live under
 `data/export/audio/`.
 
-The current exported lemma payload is **export schema v3**.
+The current exported lemma payload is **export schema v7**. See
+[export.schema.json](../src/norsk_lexicon/resources/schemas/export.schema.json) for the contract.
 
 ## Article Cache Schema
 
@@ -159,103 +164,129 @@ pronunciations can miss stress, vowels, or pitch accent:
 |----------------------|---------|
 | `nb_uttale`          | Direct match in NB Uttale leksika (`e_written_pronunciation_lexicon.csv`) |
 | `nb_uttale_newwords` | Match in NB Uttale 2022 additions (`newwords_2022.csv`) |
+| `editorial` | Optional manually authored pronunciation on an editorial word. |
 | `nb_g2p`             | Fallback transcription from NB's `nb-g2p` model. Marked `prosody_trusted=false`, `needs_review=true`. |
 
-## Export schema v3
+## Export schema v7
 
-Exported lemma files live in `data/export/lemma/{article_id}.json`. They are
-derived from the enriched article cache and are the JSON files intended for
-release/import.
+[export.schema.json](../src/norsk_lexicon/resources/schemas/export.schema.json) is the machine-readable contract.
+Every file has `schema_version: 7`, `lemmas` and recursive `definitions`.
+The `id` object has `source: "ordbokene"` or `source: "editorial"` and a numeric `value`.
+Norwegian source order and rendering are unchanged.
 
-```jsonc
-{
-  "source_article_id": 123,
-  "lemmas": [
-    {
-      "lemma": "strekke seg",
-      "hgno": 0,
-      "pos": "VERB",
-      "primary_translation": "stretch",
-      "word_forms": [
-        {
-          "word_form": "strekke",
-          "tags_json": ["Inf"],
-          "pronunciation": [
-            {
-              "ipa": "²strekə",
-              "tone": 2,
-              "tone_status": "known",
-              "source": "nb_uttale"
-            }
-          ]
-        }
-      ],
-      "audio": {
-        "lemma": [
-          {
-            "type": "tts",
-            "provider": "google",
-            "voice": "nb-NO-Chirp3-HD-Aoede",
-            "file": "9e1c4b4f2a7d.mp3",
-            "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9e1c4b4f2a7d.mp3"
-          }
-        ]
-      },
-      "frequency_rank": 342,          // Kelly rank (int) or null; lower = more frequent
-      "frequency_ambiguous": true     // present only when the rank is shared (see below)
-    }
-  ],
-  "definitions": [
-    {
-      "text": "rette ut kroppen",
-      "translation": "stretch the body",
-      "examples": [
-        {
-          "no": "hun strakte seg etter boken",
-          "en": "she stretched to reach the book"
-        }
-      ]
-    }
-  ]
-}
-```
+| Field | Value |
+| --- | --- |
+| `points_to` | Shell articles only: nonempty ordered list of `{article_id, lemma}` sub-article pointers. |
+| `lemmas[].headword` | `{ "senses": [{ "meaning_id": string or null, "translation": string }], "literal"?: string or null }`, or null when pending. Shell lemmas omit this field. |
+| `lemmas[].translation_status` | `editorial`, `generated`, `pending` or `stale`. Shell lemmas omit this field because they have no headword English. |
+| `definitions[].source_id` | Source definition ID, or null. |
+| `definitions[].path` | Source element path, such as `0/3/1`. |
+| `definitions[].elements` | Ordered `Meaning`, `Explanation`, `Example`, `CompoundList` and `FixedExpression` nodes. Child meanings have their own `elements`. |
+| `Explanation.content` | Norwegian inline text and, when applicable, nullable `translation` and `translation_status`. |
+| `Example.quote` | Norwegian inline quote and, when applicable, nullable `translation` and `translation_status`. |
+| `Example.clarification` | Optional separate inline text with its own translation. |
+| `enrichments.curated_sense_order` | Optional editorial display order of meaning paths. Arrays stay in source order. |
 
-Schema v3 changes:
+A shell article has no nonempty explanation or example in its own recursive
+meaning tree and retains named sub-articles. It exports `points_to` in source
+order, with duplicate article/lemma pairs removed. Each pointer names a direct
+retained sub-article, not a descendant inside that child's body. Shell lemmas omit
+headword English and translation status because the shell's word has no meaning of
+its own. The English lives on the sub-articles, which are exported entries. Their
+Norwegian lemma, word forms, pronunciation, audio and frequency metadata remain
+available for resolving inflected forms. Articles with their own meanings,
+including example-only meanings, omit `points_to` and keep the ordinary headword
+contract. Empty articles without named sub-articles also keep that contract.
 
-- Definition examples are `{ "no", "en" }` pairs instead of bare Norwegian strings.
-- Each definition includes all source examples.
-- Reused pre-v3 translations may emit example pairs with `en: ""` until backfilled.
-- Exported product files live under `data/export/lemma/`; generated audio lives under
-  `data/export/audio/`.
-- Additive (post-v3): each lemma carries `frequency_rank` (+ optional
-  `frequency_ambiguous`) from the Kelly list — see [Frequency rank](#frequency-rank).
+After applying the ranked list, `frequency` passes a shell's lowest nonnull lemma rank to
+each pointed-to article/lemma pair present in the export. Lowest rank wins across
+parents and the child's own rank. Unranked parents and missing targets do
+nothing.
+Nested shell pointers propagate until ranks stop changing, including cycles;
+source/file order does not affect the result. Every run recomputes ranks from the
+current list before handover, so removed rows leave no stale inherited rank.
+Dry-run counts include inherited ranks without writing export files. `release` uses the same stage before checksums and archiving.
 
-| Field | Type | Notes |
-|-------|------|-------|
-| `source_article_id` | integer | Ordbokene article id and filename stem. |
-| `lemmas` | array | One or more exported lemma entries. |
-| `lemmas[].pos` | string | Canonical word class, `EXPR` for an expression, or `UNKNOWN` when no class is recognized. |
-| `lemmas[].primary_translation` | string or null | Short English headword label. Set from the translate step's `lemma_primary` hook; when that is empty it falls back to the first non-blank definition gloss (see [primary_translation derivation](#primary_translation-derivation)). `null` when no headword meaning or definition gloss is available, including pure redirects. Expressions and genuine sub-articles retain their English meanings like main articles. |
-| `lemmas[].frequency_rank` | integer or null | Norwegian Kelly-list corpus rank (1 = most frequent). `null` when the lemma is not in the Kelly list. See [Frequency rank](#frequency-rank). |
-| `lemmas[].frequency_ambiguous` | boolean or absent | `true` only when this rank is shared by more than one lemma (homographs). Absent means `false`. See [Frequency rank](#frequency-rank). |
-| `definitions` | array | Exported definitions in article order. |
-| `definitions[].text` | string | Norwegian definition text. |
-| `definitions[].translation` | string | English gloss for the definition. |
-| `definitions[].examples` | array | All source `{ "no", "en" }` example translation pairs. |
+Exported headwords contain `{senses: [{meaning_id, translation}], literal?}`.
+Each translation is composed at export as `equivalent + " (" + description + ")"`
+whenever both components exist, including unique equivalents. A null or absent
+description leaves the equivalent alone; a null equivalent leaves the description
+alone. Spelling, capitalization, semicolon strings, sense order and meaning IDs
+remain verbatim. Whole-word senses without source meanings use a null meaning ID.
+The stored panel format still uses equivalent and description, with unchanged
+prompt and schema versions. Export never emits gloss, equivalent or description.
+Shell headwords are omitted because a shell's word has no meaning of its own. The
+English lives on the sub-articles, which are exported entries. Authored flat English still projects verbatim as a whole-word sense. See
+[the Phase A report](schema7-phase-a-report.md) for the earlier migration.
+Fixed-expression headwords additionally contain nullable `literal`, a separate English
+word-by-word image gloss of at most 500 characters. Ordinary headwords omit it.
+Literal must be nonempty when present and differ from every gloss item after case
+and whitespace normalization. Shared-image or nonfigurative expressions use null.
+It follows the dictionary convention of a separate "lit." parenthesis, rather than
+adding literal words to the free translation.
+Stored descriptions contain one to four words, or an editorial null label;
+equivalents are nonempty strings of at most 500 characters or null.
+Generated text objects also contain `english_segments` with `Text`, `Reference`
+and approved `Qualifier` segments. Every Reference segment requires a nonempty, unique `reference_indices` array of
+zero-based indices into the Norwegian reference list, even when English reorders
+them. One English span may carry several indices and is emitted once. All linked
+Norwegian references keep their own identities and share that `english_span`.
+For example, `greie, klare, stå` may export as
+`{"type": "Reference", "text": "pass", "reference_indices": [0, 1, 2]}`.
+Schema v6 removes singular `reference_index`; there is no compatibility field. Pending
+text objects may include `translation_reason`.
 
-Articles whose source has no lemma are omitted because they cannot produce a
-usable `lemmas[]` entry. Re-exporting removes any stale JSON file left by an
-older source snapshot when that article no longer has a lemma.
+Empty source explanations retain their ordered nodes without translation fields; empty
+example clarifications are omitted. Neither creates a translation occurrence or counts
+as definition content.
+
+A missing English value is null with status `pending`; empty strings are not
+translation values. English has `generated` or `editorial` provenance.
+Legacy English and its import command have been removed.
+Embedded `display_article` snapshots retain their local Norwegian source. Each field
+uses its own stored English first, then the current child's English at the same
+address or a unique source-identical field of the same kind. Matching requires
+identical text, segments and reference metadata; headwords require identical lemma
+text and display. Generation targets copy fields without a source-identical child
+field using the parent article's revision and placement path. Pending or rejected
+translations remain pending.
+`primary_translation`, inferred explanation `kind`, derived `see_also` and
+Ordbøkene `cross_reference` are removed. Authored editorial `cross_reference`
+remains editorial metadata. Forms, pronunciation, audio, frequency and aliases
+keep their existing content and names.
+
+Segments have `type` and Norwegian `text`. Types are `Text`, `Reference`,
+`Qualifier`, `Fraction`, `UsageNote`, `EmbeddedQuote`, `LanguageTag`, `Superscript`,
+`Subscript` and `Pronunciation`. Scoped segments contain child `segments`.
+Text retains concept ID/class when applicable; qualifiers retain ordered concept
+IDs and their complete literal frame. Fractions retain numerator and denominator.
+A reference retains target article/definition IDs, lemmas and optional display form.
+
+Rendered text objects can also contain `references` and `quote_insets`.
+Each reference has `article_id`, nullable `definition_id`, `lemmas`, nullable
+`word_form`, Norwegian `text`, half-open character offsets `start` and `end`,
+a unique `occurrence_id` and `english_span`, either null or a half-open
+`[start, end]` pair computed from validated English markers.
+Repeated links remain separate. Clarification links have their own offsets.
+An occurrence ID serializes namespace, article/editorial ID, source revision,
+occurrence kind, path and position. A reference appends `#reference/N`.
+
+English comes exclusively from the [occurrence store](article-model.md#english-occurrence-store).
+Headwords use `lemmas` and their zero-based lemma position for all articles,
+including entries without source lemma IDs. There is no text-based recovery or
+fallback from definition English to a headword. Old export English cannot affect
+a rebuild. Export attaches audio from the voice manifest; frequency is computed
+after export.
 
 ## Word-form tag cleaning
 
-`word_forms[].tags_json` carries morphology and source metadata. Ordinary word-class tags are removed; the `EXPR` marker is retained for compatibility. This section documents what Ordbokene emits and how `build_lemma` cleans it.
+`paradigms[].rows[].tags` carries morphology and source metadata. Ordinary word-class tags are removed; the `EXPR` marker is retained for compatibility. This section documents what Ordbokene emits and how `build_lemma` cleans it.
 
 ### Source tags (as emitted by Ordbokene)
 
 Each paradigm carries its word-class tag in `paradigm_info.tags`, and each inflection row carries morphology in `inflection.tags`. The two are mixed into one tag list during build, so cleaning is what separates them.
 
-**Word-class tags** (`paradigm_info.tags`) use the canonical set `NOUN VERB ADJ ADV PREP PRON CONJ INTERJ DET NUM` plus Universal Dependencies variants that Ordbokene emits in place of the canonical form:
+**Word-class tags** (`paradigm_info.tags`) use the canonical set `NOUN VERB ADJ ADV PREP PRON CONJ INTERJ DET NUM ABBR SYM PREFIX` plus Universal Dependencies variants that Ordbokene emits in place of the canonical form:
 
 | UD variant | Canonical | Meaning |
 | --- | --- | --- |
@@ -263,7 +294,7 @@ Each paradigm carries its word-class tag in `paradigm_info.tags`, and each infle
 | `CCONJ` / `SCONJ` | `CONJ` | coordinating / subordinating conjunction |
 | `INTJ` | `INTERJ` | interjection |
 | `PROPN` | `NOUN` | proper noun |
-| `SYM` | — | symbol (no canonical POS; falls back to `UNKNOWN`) |
+| `PFX` / `COMPPFX` | `PREFIX` | prefix |
 | `X` | — | other (rare; falls back to `UNKNOWN`) |
 
 **Morphology tags** (`inflection.tags`) are grammatical features. Ordbokene's vocabulary, observed across the export:
@@ -283,43 +314,27 @@ Each paradigm carries its word-class tag in `paradigm_info.tags`, and each infle
 
 ### Cleaning steps
 
-`build_lemma` (`scripts/ordbokene/build.py` `_source_morphology_tags`) strips ordinary word-class tags before export so the POS lives on `lemmas[].pos`. The `EXPR` compatibility marker is retained in word forms. Steps, in order:
+For Ordbøkene lemmas, POS comes from an expression marker or recognized paradigm
+tag, then the article word class, inflection class, expression spelling, and
+recognized paradigm group, in that order. Without usable evidence it is `UNKNOWN`.
+
+`build_lemma` (`src/norsk_lexicon/application/operations/export/build.py` `_source_morphology_tags`) strips ordinary word-class tags before export so the POS lives on `lemmas[].pos`. The `EXPR` compatibility marker is retained in word forms. Steps, in order:
 
 1. **Normalize UD aliases** (`UD_TAG_ALIASES`): `ADP→PREP`, `CCONJ→CONJ`, `SCONJ→CONJ`, `INTJ→INTERJ`, `PROPN→NOUN`. Applied first so the POS detector (line 99) and the morphology cleaner agree on a canonical tag.
 2. **Drop POS tags.** After aliasing, drop anything in `KNOWN_POS` (the canonical POS set) or the residual Universal Dependencies UPOS set `UD_UPOS` (`ADJ ADP ADV AUX CCONJ DET INTJ NOUN NUM PART PRON PROPN PUNCT SCONJ SYM VERB X`). This is what prevents opaque labels like `ADP`/`SYM`/`INTJ` leaking into the inflection table.
 3. **Map gender variants** (`MORPHOLOGY_TAGS`): `nøyt→Neuter`, `mask→Masc`, `fem→Fem`, …
 
-The redundant `verb` echo and Ordbokene declension-class markers (`v1`–`v4`, `m1`–`m3`, `a1`–`a5`, …) are **not** stripped here. `verb` is frequently bundled into a compound tag string (`"verb, v2"`) that also carries the verb-class signal, and bare `verb` always co-occurs with a tense tag, so removing it at the data layer would risk losing information for no display benefit. They stay out of the UI regardless: the consuming app's structured inflection tables read only the tags they need and ignore the rest (see the norsk lexicon domain doc).
+The redundant `verb` echo and Ordbokene declension-class markers (`v1`–`v4`, `m1`–`m3`, `a1`–`a5`, …) are **not** stripped here. `verb` is frequently bundled into a compound tag string (`"verb, v2"`) that also carries the verb-class signal, and bare `verb` always co-occurs with a tense tag, so removing it at the data layer would risk losing information for no display benefit.
 
 After cleaning, `tags_json` contains the morphology/feature tags and declension-class markers from the table above. Ordinary POS tags are removed; `EXPR` remains as a compatibility marker.
 
 ### Non-inflecting lemmas keep a self-form
 
-Prepositions, conjunctions, interjections, symbols, and numerals have no inflection rows, so `build_lemma` adds the lemma itself as a word form to carry base pronunciation. After cleaning, this self-form can have `tags_json: []`. It must be kept: the importer (`backend/scripts/ordbokene_importer.py` `_lemma_base_pron`) resolves the lemma's IPA from the word form whose `word_form == lemma`, and for a non-inflecting lemma that self-form is the sole carrier. An empty `tags_json` is valid and imports cleanly.
-
-## primary_translation derivation
-
-`primary_translation` is the short English label for the whole headword. `build_lemma` sets it in priority order:
-
-1. The translate step's `lemma_primary` hook, when non-empty — a model-written umbrella over all senses (`"fish"`, `"pour / guzzle"`).
-2. **Fallback:** the first non-blank `definitions[].translation`, when `lemma_primary` came back empty. For a single-sense article this gloss *is* the headword label; for multi-sense it is the leading sense, which `lemma_primary` would normally summarise.
-3. `null` — a lemma with neither a headword meaning nor any definition gloss to derive from, including pure redirects.
-
-Expressions export `pos: "EXPR"` and retain a definition-based
-`primary_translation`. Their word forms keep the `EXPR` marker in `tags_json`
-for compatibility. Expression entries and genuine sub-articles carry
-`is_sub_article: true`; that flag alone does not distinguish the two.
-A genuine sub-article such as `hygge seg` can therefore carry a normal
-`primary_translation` (`"enjoy oneself"`) without being an expression.
-
-The fallback keeps translated lemmas importable without extra model calls.
-A `null` on a non-redirect lemma that carries definition glosses is a defect,
-including when its POS is `EXPR`.
+Prepositions, conjunctions, interjections, symbols, and numerals have no inflection rows, so `build_lemma` adds the lemma itself as a word form to carry base pronunciation. After cleaning, this self-form can have `tags_json: []`. It must be kept: the lemma's IPA is on the word form whose `word_form == lemma`, and for a non-inflecting lemma that self-form is the sole carrier. An empty `tags_json` is valid.
 
 ## Audio field reference
 
-Audio metadata is written into the article cache by the audio step and copied
-into `data/export/lemma/` by `export`. MP3s and manifests live under
+Export attaches audio metadata from the voice manifest to `data/export/lemma/`. MP3s and manifests live under
 `data/export/audio/`.
 
 | Field | Type | Notes |
@@ -343,22 +358,20 @@ into `data/export/lemma/` by `export`. MP3s and manifests live under
 
 ### Release archive layout
 
-The main import asset (`norsk-lemma-{version}.tar.gz`) unpacks to:
+The audio release asset (`norsk-lemma-audio-google-{version}.tar.gz`) unpacks to:
 
-```text
+```
 README.md
 LICENSE
+LICENSE-DATA.md
 NOTICE
-docs/data-sources.md
-lemma/
-  {article_id}.json
-audio/lemma/google/{voice}/
-  {sha256_prefix}.mp3
+audio/
+  manifest-google-{voice}/
+  lemma/
+    google/
+      {voice}/
+        {sha256_prefix}.mp3   # one file per unique (text, tone) pair
 ```
-
-The audio-only asset (`norsk-lemma-audio-google-{version}.tar.gz`) contains the
-same attribution files and an `audio/` directory with both the MP3s and the
-`manifest-google-{voice}.json` manifest. It does not contain the lemma JSON files.
 
 ### Resolving audio to a URL
 
@@ -372,17 +385,19 @@ For on-disk resolution, `path` is rooted differently depending on where you are:
 
 ```
 repo working tree:   data/export/{path}  →  data/export/audio/lemma/google/{voice}/...mp3
-release archives:     {path}      →  audio/lemma/google/{voice}/...mp3   (archive root)
+audio archive:        {path}      →  audio/lemma/google/{voice}/...mp3   (archive root)
 ```
 
-Both release tarballs lay the audio at `audio/lemma/...` from their root, so
-`path` resolves directly there.
+The audio archive places audio at `audio/lemma/...` from its root, so `path`
+resolves directly there. The dictionary release contains article JSON, not MP3s.
 
 The `file` field is a stable content-addressed name (SHA-256 of `provider|voice|language_code|text|tone_status|tone`). It does not change if the same word is re-synthesized with the same parameters, so `url`/`path` are equally stable.
 
 ### Manifest
 
-`data/export/audio/manifest-google-{voice}.json` lists every synthesized file:
+`data/export/audio/manifest-google-{voice}/` lists every synthesized file. It is stored
+as `header.json` (the top-level keys below) plus 128 sorted JSONL shards of `items`;
+`load_manifest` returns the combined object:
 
 ```jsonc
 {
@@ -416,15 +431,14 @@ Use the manifest to:
 
 | Use case | Import from |
 |----------|-------------|
-| Vocabulary, pronunciation, inflection — no audio | `data/export/lemma/` before running `audio` |
-| Dictionary with audio playback | `data/export/lemma/` after running `audio` |
+| Dictionary with audio metadata | `data/export/lemma/` after export reads the voice manifest |
 | Serve audio from CDN / object storage | Copy `data/export/audio/lemma/` tree; use `path` from manifest as the object key |
 
 ### Tonal homographs
 
 Words with two tones (e.g. `tanken` — the thought vs the tank) produce two separate
 MP3 files with different filenames. Each lemma entry in the enriched JSON carries its
-own `audio.lemma[]` pointing to the correct file for that sense. Match on `tone` when
+own `audio.lemma[]` pointing to the correct file for that definition. Match on `tone` when
 displaying to learners.
 
 ## Pitch accent (tone)
@@ -468,42 +482,159 @@ Ordbøkene (~4,500 articles). Not IPA, not SAMPA. Preserved as-is; separate from
 
 ## Frequency rank
 
-Each exported lemma carries a `frequency_rank` derived from the **Norwegian Kelly
-list** (UiO Text Laboratory, tekstlab.uio.no/kelly, CC BY-SA 4.0 — see
-[data-sources.md](data-sources.md) and `NOTICE`). It is written by the
-`frequency` stage (`python pipeline.py frequency`), which joins the vendored
-`data/vendor/kelly/kelly.csv` onto lemmas by `(lemma, pos)`.
+Each exported lemma carries a `frequency_rank`: its position among the 6,000 most
+common words in Norwegian books and newspapers since 2010. The `frequency` stage writes
+it from `data/frequency/ranks.csv`. The list is ours, built from CC0 word counts, and
+carries the same CC BY 4.0 licence as the article. See
+[data/frequency/README.md](../data/frequency/README.md).
 
 | Field | Type | Meaning |
 |-------|------|---------|
-| `frequency_rank` | integer or null | Kelly corpus rank. **1 = most frequent.** `null` when the lemma is not in the Kelly list. |
-| `frequency_ambiguous` | boolean or absent | `true` only when this `(lemma, pos)` matched more than one lemma; absent means `false`. |
+| `frequency_rank` | integer or null | **1 = most frequent.** `null` when the lemma is not in the list. |
 
-### What "ambiguous" means
-
-The Kelly list ranks **surface word forms** — it counted how often a spelling
-appears in a corpus and never distinguished homographs (same spelling + same POS,
-different `hgno`). When one Kelly `(lemma, pos)` matches **more than one** lexicon
-lemma, the rank is applied to **all** of them and each is flagged
-`frequency_ambiguous: true`, rather than picking a single winner by `hgno`
-(editorial ordering, not frequency). The flag tells a consumer: *this is the
-frequency of the word form, not proof that this specific sense is the frequent
-one.* Unshared matches get the rank with no flag.
-
-Example — both `være` (VERB) homographs share rank 1:
+Entries that share a spelling and POS are separate rows in the list, so a rare
+homograph stays `null`:
 
 ```jsonc
-{ "lemma": "være", "pos": "VERB", "hgno": 2,
-  "frequency_rank": 1, "frequency_ambiguous": true }
+{ "lemma": "være", "pos": "VERB", "hgno": 2, "frequency_rank": null }
 ```
 
-### Consuming it
+To pick the most frequent words, sort by ascending `frequency_rank` and ignore `null`.
 
-- Order/pick "most frequent" by ascending `frequency_rank`; ignore `null`.
-- Ambiguity is informational — you may show all shared-rank homographs (they are
-  distinct lemmas with their own definitions) or dedupe downstream if you need a
-  unique winner per rank. Ranking every match keeps the honest signal in the data.
-- Coverage and the matched/unmatched/ambiguous breakdown are recorded in
-  `data/vendor/kelly/match-report.json` (regenerated by the `frequency` stage).
-  Current export: 5,710 of 5,999 Kelly keys matched, 410 ambiguous, 6,201 lemmas
-  ranked.
+## Editorial words
+
+The source is one JSON file per entry in `data/editorial/words/`. The pipeline
+validates it with the Draft 2020-12 [JSON Schema](../src/norsk_lexicon/resources/schemas/editorial-word.schema.json),
+then writes `data/export/editorial/{editorial_id}.json`: export schema v7 with
+`id: {"source": "editorial", "value": <editorial_id>}` and without
+`lemmas[].source_lemma_id`. See
+[how to add an entry](editorial-words.md#add-a-word).
+
+Required source fields are `editorial_id`, `lemma`, `pos`,
+`primary_translation`, `word_forms`, and `definitions`. Text must contain a
+non-whitespace character. There must be at least one form and definition;
+every form requires `word_form` and a `tags_json` string array. Forms must
+include the lemma itself. Every definition requires Norwegian `text` and
+English `translation`. An entry with a `prop` form is a place name: every
+definition `translation` must start with `primary_translation` (its English
+name), a comma and a space, then a description (`"China, a country in East
+Asia"`); the loader rejects anything else. Unknown fields are rejected, including authored
+`frequency_rank`. Frequency comes from the ranked list, never the source.
+
+Optional fields are `hgno`, `is_sub_article`, `cross_reference`, top-level `audio`, each definition's
+`examples`, and each form's `pronunciation`. The schema documents their shapes.
+The exporter supplies `hgno: 1`, `is_sub_article: false`, `cross_reference: null`,
+and empty pronunciation/example arrays when absent. The
+remaining lemma, definition and form fields match Ordbøkene exports.
+Use `NOUN` with the `prop` form tag for proper nouns; `PROPN` is not a canonical
+export POS. Abbreviations export as `ABBR`, symbols as `SYM`, and prefixes as `PREFIX`.
+When no POS tag or article word class applies, recognized inflection classes
+supply the POS; multi-word and bracketed alternation spellings fall back to
+`EXPR`. Finally, a recognized paradigm group supplies the POS using the same
+aliases as tags; `UNKNOWN` remains for source entries without usable evidence.
+Cross-references supplement the translated definition, rather than
+turning the entry into a definition-free redirect. A `cross_reference` to an
+Ordbøkene word is `{ "article_id", "lemma" }` (an Ordbøkene article id, as on
+Ordbøkene exports); one to another Editorial word is `{ "editorial_id", "lemma" }`, and
+the loader checks that the Editorial word exists and has that lemma.
+
+Identity is `editorial_id`: a positive JSON integer (at most 2,147,483,647, so it
+fits a signed 32-bit SQL integer), unique across the source directory. It only
+means something inside the Editorial source and never looks like an Ordbøkene id.
+The file name is free and carries no identity, so renaming a file or fixing a
+spelling keeps the word. Ids are never renumbered or reused:
+`data/editorial/words/ids.lock` lists every assigned id as `<editorial_id> <lemma>`, and
+a test fails when a locked id no longer exists or a word is not in the lock.
+`data/frequency/ranks.csv` names an editorial word as `editorial:<editorial_id>` (Kina is `editorial:1`).
+
+Export validates the entire source before any export writes. It regenerates
+every Editorial word even during limited or forced exports and keeps frequency
+fields from the existing `data/export/editorial/` file for unchanged spelling,
+homograph and POS. `frequency` rejects entries in the wrong namespace directory.
+An initial export needs `frequency` to apply its
+rank. Ordinary export does not delete stale files; removing a word
+is not supported, because its id stays locked.
+
+Editorial words can include audio and pronunciation.
+Export makes no model or paid synthesis calls. Release archives carry the
+Editorial words in `editorial/` beside `lemma/`. An importer must read that
+directory and key these entries by `id.source` and `id.value`. Proper nouns use
+`NOUN` with the `prop` word-form tag.
+
+## Refresh report
+
+`lexicon editorial-report` reads both export directories, `data/editorial/`, `ranks.csv` and the
+article cache, and prints JSON:
+
+- `editorial_words_in_ordbokene`: Editorial words whose exact spelling and POS now also
+  exist in an Ordbøkene export: `editorial_id`, lemma, POS and the matching
+  `article_id:lemma_id` ids.
+- `missing_entry_ids`: `ranks.csv` rows (`article_id:lemma_id` or
+  `editorial:<editorial_id>`) absent from the exports.
+- `definition_order_problems`: rows whose article is missing from the cache, or whose
+  listed definition ids it no longer has.
+
+It writes nothing; the owner decides each finding.
+
+## Search aliases
+
+`data/editorial/aliases.csv` owns `alias,target,note` rows. Targets are Ordbøkene
+`<article_id>:<lemma_id>` identities or `editorial:<id>`. Export validates every target
+against the current source before writing, rejects aliases matching the target's
+lemma or word forms with case folding, and rejects duplicate alias-to-target pairs
+with case folding. The same spelling may target multiple distinct lemmas.
+
+`export` and `build` read this file by default; `--aliases-path` selects another
+CSV for an isolated source. Each target's exported lemma receives `aliases`, in
+CSV order. Removing a row removes that spelling on re-export. `editorial-report` lists
+rows whose targets no longer appear in the export under `missing_alias_targets`.
+
+
+### Definition structure and source text
+
+Each meaning contains ordered `elements`, including explanations, examples and
+nested meanings. Usage labels, pointers, and contrast notes retain their source
+position. All referenced spelling variants and Norwegian whitespace remain visible.
+The machine-readable contract is [export.schema.json](../src/norsk_lexicon/resources/schemas/export.schema.json).
+
+Visible `jamfør` words and all links remain at their source positions.
+
+## Curated definition order
+
+Example-only source definition nodes retain their source ID and example elements.
+Empty source wrappers retain their children and position.
+The exporter does not invent Norwegian explanation text.
+Generation selects their pending examples; empty definition text does not need
+an English translation.
+
+`export` reads `data/editorial/definition-order.csv` by default.
+Pass `--definition-order-csv PATH` to select another file containing
+the curated editorial layer, a UTF-8 CSV with the header
+`article_id,source_ids`. The `source_ids` cell is a whitespace-separated list of
+positive source IDs, for example `42,"7 2 9"`. Each listed article must exist and
+each row must list every display-level source ID exactly once. The display level is
+the first nonempty level after traversing empty wrappers. Text-bearing parents and
+example-only nodes remain meanings. Duplicate source IDs at that level make a
+curated row ambiguous and are rejected. Unknown IDs,
+duplicate article rows, duplicate source IDs, and incomplete lists are rejected
+before writing exports. Articles without a CSV row omit `enrichments.curated_sense_order`.
+The tracked CSV is empty until an order is chosen.
+
+The field is an editorial layer. A consumer may use it to display definitions
+in curated order while preserving explanation and child order.
+The exported `definitions` array always stays in Ordbøkene's order. Norwegian
+text belongs to Ordbøkene; English and curated display order belong to this project.
+
+## Grouped export and enrichment
+
+Each source meaning retains its path and ordered elements, including explanations,
+examples and child meanings. Source IDs can repeat. An example follows its
+preceding explanation in the same meaning, if any.
+
+Usage IDs, quote insets, xrefs and `sub_definition` remain available. Empty
+wrappers and example-only meanings stay in the tree. Editorial sources retain their authored flat format;
+export projects each definition as a meaning with one explanation.
+
+The workflow is fetch → pronounce → generate → export. Generation writes
+occurrence decisions with receipts through the pipeline
+described in [generation.md](generation.md).

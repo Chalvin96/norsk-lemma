@@ -1,0 +1,66 @@
+{
+  "editorial_id": 156,
+  "lemma": "YouTube",
+  "pos": "NOUN",
+  "primary_translation": "YouTube",
+  "word_forms": [
+    {
+      "word_form": "YouTube",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "jˈutˈʉːbə",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "YouTubes",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "varemerke for en nettjeneste der brukere ser på og deler videoer",
+      "translation": "YouTube, a brand of online service where users watch and share videos",
+      "examples": [
+        {
+          "no": "Jeg så en norsk video på YouTube.",
+          "en": "I watched a Norwegian video on YouTube."
+        }
+      ],
+      "sense": "video-sharing service"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "bc2542ea484e.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/bc2542ea484e.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/bc2542ea484e.mp3",
+      "text": "YouTube",
+      "source": "generated",
+      "content_sha256": "db6b6c103fd3148b0523b0c365f343ed6890937c0dfb034e1da820dc49bdbd55",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

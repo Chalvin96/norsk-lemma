@@ -1,0 +1,59 @@
+{
+  "editorial_id": 2,
+  "lemma": "tlf.",
+  "pos": "UNKNOWN",
+  "primary_translation": "phone (abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "tlf.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "tlf",
+          "tone": null,
+          "source": "nb_g2p",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for telefon",
+      "translation": "abbreviation for telephone",
+      "examples": [
+        {
+          "no": "Du finner nummeret under tlf.",
+          "en": "You will find the number under phone."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "cross_reference": {
+    "article_id": 60141,
+    "lemma": "telefon"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "4998192b633d.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/4998192b633d.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/4998192b633d.mp3",
+      "text": "tlf.",
+      "source": "generated",
+      "content_sha256": "80976174b6faa5963e815613ddc71fb52d21322037b05adf11e0e7954fd356cc",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "unknown"
+    }
+  ]
+}

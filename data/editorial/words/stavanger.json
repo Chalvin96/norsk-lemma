@@ -1,0 +1,64 @@
+{
+  "editorial_id": 114,
+  "lemma": "Stavanger",
+  "pos": "NOUN",
+  "primary_translation": "Stavanger",
+  "word_forms": [
+    {
+      "word_form": "Stavanger",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "stA$\"vAN$@r",
+          "ipa": "stɑˈvɑŋər",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Stavangers",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "by i Rogaland i Norge",
+      "translation": "Stavanger, a city in Rogaland, Norway",
+      "examples": [
+        {
+          "no": "Bussen til Stavanger går snart.",
+          "en": "The bus to Stavanger leaves soon."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "2b6c50d2008f.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/2b6c50d2008f.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/2b6c50d2008f.mp3",
+      "text": "Stavanger",
+      "source": "generated",
+      "content_sha256": "c91f31f64e2c8a48960ae73248565451ba5d6e37000d5e89b97b7e0d5f205ce6",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "editorial_id": 31,
+  "lemma": "Kristelig Folkeparti",
+  "pos": "NOUN",
+  "primary_translation": "the Christian Democratic Party",
+  "word_forms": [
+    {
+      "word_form": "Kristelig Folkeparti",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈkrɪstəlɪ ˈfɔlkəpɑˌʈɪː",
+          "tone": null,
+          "source": "nb_uttale_tokens",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Kristelig Folkepartis",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "norsk politisk parti med kristendemokratisk grunnlag",
+      "translation": "the Christian Democratic Party, a Norwegian political party based on Christian democracy",
+      "examples": [
+        {
+          "no": "Hun er medlem av Kristelig Folkeparti.",
+          "en": "She is a member of the Christian Democratic Party."
+        }
+      ],
+      "sense": "Norwegian political party"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "a4b49c4af0c2.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a4b49c4af0c2.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a4b49c4af0c2.mp3",
+      "text": "Kristelig Folkeparti",
+      "source": "generated",
+      "content_sha256": "a774e4660662a4b8cc66f00e30a21f9ae7a7bf50012ba126d700c7710aa47692",
+      "pronunciation_source": "nb_uttale_tokens",
+      "tone_status": "unknown"
+    }
+  ]
+}

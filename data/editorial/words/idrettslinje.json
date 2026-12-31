@@ -1,0 +1,98 @@
+{
+  "editorial_id": 42,
+  "lemma": "idrettslinje",
+  "pos": "NOUN",
+  "primary_translation": "sports programme (at school)",
+  "word_forms": [
+    {
+      "word_form": "idrettslinje",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Sing",
+        "Ind",
+        "Masc"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈiːdrətslˌɪnjə",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "idrettslinja",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "idrettslinjen",
+      "tags_json": [
+        "Masc",
+        "m1, f1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "idrettslinjer",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Plur",
+        "Ind",
+        "Masc"
+      ]
+    },
+    {
+      "word_form": "idrettslinjene",
+      "tags_json": [
+        "Fem",
+        "m1, f1",
+        "Plur",
+        "Def",
+        "Masc"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "utdanningstilbud i skolen med særlig vekt på idrett",
+      "translation": "school programme with a particular emphasis on sports",
+      "examples": [
+        {
+          "no": "Hun går på idrettslinja.",
+          "en": "She is on the school's sports programme."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "836b6c1e4e1f.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/836b6c1e4e1f.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/836b6c1e4e1f.mp3",
+      "text": "idrettslinje",
+      "source": "generated",
+      "content_sha256": "4c8147a6b1c26ac63bffd1dbf99428263effb3b8a4f641b3287dc6de5cfe875d",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

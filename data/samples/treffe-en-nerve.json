@@ -1,0 +1,211 @@
+{
+  "schema_version": 7,
+  "id": {
+    "source": "ordbokene",
+    "value": 123558
+  },
+  "lemmas": [
+    {
+      "lemma": "treffe en nerve",
+      "hgno": 0,
+      "pos": "EXPR",
+      "source_lemma_id": 2007652,
+      "is_sub_article": true,
+      "headword": {
+        "senses": [
+          {
+            "meaning_id": "0",
+            "translation": "strike a chord"
+          }
+        ]
+      },
+      "translation_status": "editorial",
+      "paradigms": [
+        {
+          "path": "lemmas/0/paradigm_info/0",
+          "paradigm_id": 2470,
+          "tags": [
+            "EXPR"
+          ],
+          "rows": [
+            {
+              "path": "lemmas/0/paradigm_info/0/inflection/0",
+              "word_form": "treffe en nerve",
+              "tags": [],
+              "pronunciation": [
+                {
+                  "sampa": null,
+                  "ipa": "ˈtrɛfə ən ˈnærvə",
+                  "tone": null,
+                  "source": "nb_uttale_tokens",
+                  "tone_status": "unknown",
+                  "prosody_trusted": false,
+                  "needs_review": true
+                }
+              ]
+            }
+          ],
+          "inflection_group": "EXPR",
+          "standardisation": "REGISTERED",
+          "from": "2022-06-29",
+          "to": null
+        }
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˈtrɛfə ən ˈnærvə",
+          "tone": null,
+          "source": "nb_uttale_tokens",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ],
+      "primary_display_form": "treffe en nerve",
+      "alternative_forms": [],
+      "audio": {
+        "lemma": [
+          {
+            "type": "tts",
+            "provider": "google",
+            "voice": "nb-NO-Chirp3-HD-Aoede",
+            "language_code": "nb-NO",
+            "format": "mp3",
+            "source": "generated",
+            "file": "96f785da0b68.mp3",
+            "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/96f785da0b68.mp3",
+            "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/96f785da0b68.mp3",
+            "text": "treffe en nerve",
+            "content_sha256": "0a39055e1817e2809aa26f9c885a9c6f6d47844139130b54c310253aeefe773b",
+            "pronunciation_source": "nb_uttale_tokens",
+            "tone_status": "unknown"
+          }
+        ]
+      },
+      "frequency_rank": null
+    }
+  ],
+  "definitions": [
+    {
+      "type": "Meaning",
+      "source_id": 1,
+      "path": "0",
+      "elements": [
+        {
+          "path": "0/0",
+          "type": "Explanation",
+          "content": {
+            "text": "treffe noe viktig",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "treffe noe viktig"
+              }
+            ],
+            "references": [],
+            "translation": "to hit on something important",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "to hit on something important"
+              }
+            ]
+          },
+          "role": "content"
+        },
+        {
+          "path": "0/1",
+          "type": "Example",
+          "quote": {
+            "text": "filmen traff en nerve i befolkningen",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "filmen traff en nerve i befolkningen"
+              }
+            ],
+            "references": [],
+            "translation": "the movie struck a chord with the public",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "the movie struck a chord with the public"
+              }
+            ]
+          }
+        },
+        {
+          "path": "0/2",
+          "type": "Explanation",
+          "content": {
+            "text": "Se: nerve",
+            "segments": [
+              {
+                "type": "Text",
+                "text": "Se: "
+              },
+              {
+                "type": "Reference",
+                "reference_index": 0
+              }
+            ],
+            "references": [
+              {
+                "article_id": 40655,
+                "lemmas": [
+                  {
+                    "lemma": "nerve"
+                  }
+                ],
+                "anchor": {
+                  "text": "nerve",
+                  "segments": [
+                    {
+                      "type": "Text",
+                      "text": "nerve"
+                    }
+                  ],
+                  "references": []
+                },
+                "start": 4,
+                "end": 9,
+                "english_span": [
+                  5,
+                  10
+                ]
+              }
+            ],
+            "translation": "See: nerve",
+            "translation_status": "generated",
+            "english_segments": [
+              {
+                "type": "Text",
+                "text": "See: "
+              },
+              {
+                "type": "Reference",
+                "text": "nerve",
+                "reference_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "role": "pointer",
+          "pointer": {
+            "relation": "see",
+            "target_joins": []
+          }
+        }
+      ],
+      "sub_definition": false
+    }
+  ],
+  "presentation": {
+    "inflection_tables": []
+  },
+  "etymology": []
+}

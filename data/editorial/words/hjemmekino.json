@@ -1,0 +1,85 @@
+{
+  "editorial_id": 69,
+  "lemma": "hjemmekino",
+  "pos": "NOUN",
+  "primary_translation": "home cinema; home theatre",
+  "word_forms": [
+    {
+      "word_form": "hjemmekino",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"jE$m@$%Ci:$nU",
+          "ipa": "ˈjɛməˌçɪːnʊ",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "hjemmekinoen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "hjemmekinoer",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "hjemmekinoene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "utstyr hjemme som gir filmvisning med stor skjerm og god lyd",
+      "translation": "home equipment for watching films with a large screen and high-quality sound",
+      "examples": [
+        {
+          "no": "Vi har laget hjemmekino i kjelleren.",
+          "en": "We have set up a home cinema in the basement."
+        }
+      ],
+      "sense": "film viewing equipment"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "ed7b533430ae.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ed7b533430ae.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ed7b533430ae.mp3",
+      "text": "hjemmekino",
+      "source": "generated",
+      "content_sha256": "1f8520416532e9968f1a487aaee8299e713a12145787b4f3668a0512c26b3fa9",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

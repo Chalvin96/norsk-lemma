@@ -1,84 +1,28 @@
-# Data Directory
+# Data directory
 
-This directory contains both tracked product data and ignored pipeline inputs:
+Tracked data:
 
-- `export/lemma/` is the tracked application dataset.
-- `vendor/kelly/` contains the tracked frequency source and its provenance.
-- `articles/` is the ignored, mutable article cache used to rebuild the export.
-- The two NB Uttale directories below are ignored local pronunciation inputs.
+- `english/` holds the English occurrence store. See [english/README.md](english/README.md).
+- `samples/` holds a few complete exported entries to read. See [samples/README.md](samples/README.md).
+- `pronunciation/` holds IPA and pitch accent rows for lemmas and word forms.
+- `editorial/` holds Editorial words, definition orders, aliases and reference overrides.
+- `frequency/` holds the ranked list of common words. See [frequency/README.md](frequency/README.md).
+- `release-metadata.json` holds the latest release coverage metadata synced to `README.md`.
+- `source.json` pins the Ordbøkene snapshot checksums and release tag.
 
-Populate an empty article cache with:
+Packaged runtime schemas, policy tables, and default `roles.json` live under
+`src/norsk_lexicon/resources/`.
 
-```bash
-uv run python pipeline.py fetch
-```
+Ignored local data:
 
-Translation, pronunciation, and audio metadata are written into the article cache
-before `export` builds the tracked lemma files. See the
-[project README](../README.md#how-the-pipeline-works) for the complete workflow.
+- `articles/` is the mutable article cache used to rebuild the export.
+- `export/` is the build output: `lemma/`, `editorial/` and `audio/`.
+- `nb_uttale_tillegg/` and `nb_uttale_leksika/` hold the NB Uttale pronunciation
+  inputs.
 
-## Required pronunciation files
-
-### 1. NB Uttale — tillegg (supplementary package)
-
-Contains 25,500 additional words not in the main leksika (neologisms, 2022 additions)
-plus `conversion.py` — the NoFAbet→IPA conversion rules ported inline into the enrichment
-script. Secondary source; leksika is primary.
-
-**Download:**
-```
-https://www.nb.no/sbfil/uttaleleksikon/nb_uttale_tillegg.zip
-```
-
-**Extract into `data/`** — the zip contains a `nb_uttale_tillegg/` subdirectory:
-```bash
-cd data && unzip nb_uttale_tillegg.zip
-```
-
-Expected layout after extraction:
-```
-data/
-└── nb_uttale_tillegg/
-    └── nb_uttale_tillegg/
-        ├── nor030224NST_utf8.pron    ← 784k entries, UTF-8, 51-field semicolon CSV
-        ├── newwords_2022.csv         ← 25.5k extra entries in NoFAbet format
-        ├── conversion.py             ← NoFAbet conversion rules
-        ├── rules_v1.py
-        └── exemptions_v1.py
-```
-
-### 2. NB Uttale — main lexica
-
-Provides East/West/Trønder/North/Southwest dialect transcriptions.
-`e_written_pronunciation_lexicon.csv` (East Norwegian) is the primary source.
-
-**Download:**
-```
-https://www.nb.no/sbfil/uttaleleksikon/nb_uttale_leksika.zip
-```
-
-**Extract into `data/`:**
-```bash
-cd data && unzip nb_uttale_leksika.zip
-```
-
-Expected layout after extraction:
-```
-data/
-└── nb_uttale_leksika/
-    └── nb_uttale_leksika/
-        ├── e_written_pronunciation_lexicon.csv   ← East Norwegian written (primary)
-        ├── e_spoken_pronunciation_lexicon.csv
-        ├── w_written_pronunciation_lexicon.csv   ← West Norwegian
-        ├── sw_written_pronunciation_lexicon.csv  ← Southwest Norwegian
-        ├── n_written_pronunciation_lexicon.csv   ← North Norwegian
-        └── t_written_pronunciation_lexicon.csv   ← Trønder
-```
+To download the NB Uttale packages and fill the article cache, see
+[Running the pipeline](../docs/pipeline.md#install).
 
 ## License
 
-Both NB Uttale packages are published by the Norwegian Language Bank
-(Nasjonalbiblioteket / Språkbanken) under **CC0 1.0 Universal** (public domain).
-No restrictions on use.
-
-Source: https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-79/
+Both NB Uttale packages are CC0 1.0. See [data sources](../docs/data-sources.md#nb-uttale).

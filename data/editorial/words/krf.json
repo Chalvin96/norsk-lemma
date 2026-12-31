@@ -1,0 +1,59 @@
+{
+  "editorial_id": 4,
+  "lemma": "KrF",
+  "pos": "UNKNOWN",
+  "primary_translation": "Christian Democratic Party (Norway)",
+  "word_forms": [
+    {
+      "word_form": "KrF",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "%ko:${$\"rEf",
+          "ipa": "ˌkoːæˈrɛf",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for Kristelig Folkeparti",
+      "translation": "abbreviation for the Norwegian Christian Democratic Party",
+      "examples": [
+        {
+          "no": "Hun stemmer på KrF.",
+          "en": "She votes for the Christian Democratic Party."
+        }
+      ],
+      "sense": "abbreviation"
+    }
+  ],
+  "cross_reference": {
+    "editorial_id": 31,
+    "lemma": "Kristelig Folkeparti"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "a66b83bff878.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a66b83bff878.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a66b83bff878.mp3",
+      "text": "KrF",
+      "source": "generated",
+      "content_sha256": "4b3f43f2c111c82418cba5288a39a9ef8145f2b448e8bbc4a504ea318522c339",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

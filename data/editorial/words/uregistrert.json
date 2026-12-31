@@ -1,0 +1,70 @@
+{
+  "editorial_id": 38,
+  "lemma": "uregistrert",
+  "pos": "ADJ",
+  "primary_translation": "unregistered",
+  "word_forms": [
+    {
+      "word_form": "uregistrert",
+      "tags_json": [
+        "a2",
+        "Pos",
+        "Masc/Fem",
+        "Ind",
+        "Sing",
+        "Neuter"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"}:$r@$gI$%stre:t`",
+          "ipa": "ˈʉːrəgɪˌstreːʈ",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "uregistrerte",
+      "tags_json": [
+        "a2",
+        "Pos",
+        "Plur",
+        "Def",
+        "Sing"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "som ikke er ført inn i et register",
+      "translation": "not entered in a register",
+      "examples": [
+        {
+          "no": "Bilen er uregistrert.",
+          "en": "The car is unregistered."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "5ec9675d43f3.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/5ec9675d43f3.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/5ec9675d43f3.mp3",
+      "text": "uregistrert",
+      "source": "generated",
+      "content_sha256": "60639449f134ad794a437e623d0d516a9b09edb808c955920cc1339e4af2f8c6",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

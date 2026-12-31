@@ -1,0 +1,66 @@
+{
+  "editorial_id": 151,
+  "lemma": "BankID",
+  "pos": "NOUN",
+  "primary_translation": "BankID",
+  "word_forms": [
+    {
+      "word_form": "BankID",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "bˈɑŋkˈiːdˈeː",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "BankIDs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "varemerke for elektronisk ID som brukes til innlogging og digital signering",
+      "translation": "BankID, a brand of electronic identity used for login and digital signing",
+      "examples": [
+        {
+          "no": "Jeg signerer avtalen med BankID.",
+          "en": "I sign the agreement with BankID."
+        }
+      ],
+      "sense": "electronic identity brand"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "aa6f133bbb0f.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/aa6f133bbb0f.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/aa6f133bbb0f.mp3",
+      "text": "BankID",
+      "source": "generated",
+      "content_sha256": "9f66dda26076ff8facdc7f7d41fbf30a27e13fcfa6b1db0352539257e489eb98",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "articles": 97732,
+  "occurrences": 384409,
+  "changed_labels": 16115,
+  "newly_stale": 0,
+  "unintended_changes": 0,
+  "counts": {
+    "generated": 368755,
+    "editorial": 14988,
+    "legacy-unreviewed": 657,
+    "pending": 9
+  },
+  "protected_changes": {
+    "data_english_shards": 128,
+    "other": [
+      "src/norsk_lexicon/domain/english/label_case.py"
+    ]
+  },
+  "evidence": "tests/testdata/schema7/label-case-cleanup.tsv"
+}

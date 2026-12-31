@@ -1,0 +1,64 @@
+{
+  "editorial_id": 136,
+  "lemma": "ID-porten",
+  "pos": "NOUN",
+  "primary_translation": "ID-porten",
+  "word_forms": [
+    {
+      "word_form": "ID-porten",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ˌiːdeːpˌɔʈɳ̩",
+          "tone": null,
+          "source": "nb_g2p",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "ID-portens",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "felles løsning for sikker innlogging i offentlige nettjenester i Norge",
+      "translation": "ID-porten, a shared system for secure login to public online services in Norway",
+      "examples": [
+        {
+          "no": "Nettsiden sender meg videre til ID-porten.",
+          "en": "The website redirects me to ID-porten."
+        }
+      ],
+      "sense": "secure public login"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "33c089a40dbc.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/33c089a40dbc.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/33c089a40dbc.mp3",
+      "text": "ID-porten",
+      "source": "generated",
+      "content_sha256": "1a4abdb93f538a45108205078c04c2ecc01596b436076e41940ec2ec86a471a2",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "unknown"
+    }
+  ]
+}

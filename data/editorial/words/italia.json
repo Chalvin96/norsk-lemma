@@ -1,0 +1,64 @@
+{
+  "editorial_id": 11,
+  "lemma": "Italia",
+  "pos": "NOUN",
+  "primary_translation": "Italy",
+  "word_forms": [
+    {
+      "word_form": "Italia",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "I$\"tA:$lI$A",
+          "ipa": "ɪˈtɑːlɪɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Italias",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Sør-Europa",
+      "translation": "Italy, a country in southern Europe",
+      "examples": [
+        {
+          "no": "Vi skal til Italia i sommer.",
+          "en": "We are going to Italy this summer."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "514ebc0b90ea.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/514ebc0b90ea.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/514ebc0b90ea.mp3",
+      "text": "Italia",
+      "source": "generated",
+      "content_sha256": "0bf58362313d4e830b228c4a7f6a435bad1b605a459734cd01fdb2d565f072b5",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

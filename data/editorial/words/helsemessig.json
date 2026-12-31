@@ -1,0 +1,70 @@
+{
+  "editorial_id": 64,
+  "lemma": "helsemessig",
+  "pos": "ADJ",
+  "primary_translation": "health-related",
+  "word_forms": [
+    {
+      "word_form": "helsemessig",
+      "tags_json": [
+        "a2",
+        "Pos",
+        "Masc/Fem",
+        "Ind",
+        "Sing",
+        "Neuter"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"hEl$s@$%mE$sI",
+          "ipa": "ˈhɛlsəˌmɛsɪ",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "helsemessige",
+      "tags_json": [
+        "a2",
+        "Pos",
+        "Plur",
+        "Def",
+        "Sing"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "som gjelder helse",
+      "translation": "relating to health",
+      "examples": [
+        {
+          "no": "Hun sluttet av helsemessige grunner.",
+          "en": "She quit for health reasons."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "462358ecae8c.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/462358ecae8c.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/462358ecae8c.mp3",
+      "text": "helsemessig",
+      "source": "generated",
+      "content_sha256": "b0bfb34c993fa2bebda109049bd362c4434e410dd9eb1e9fdd9fe45a6e2a5851",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

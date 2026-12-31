@@ -1,0 +1,59 @@
+{
+  "editorial_id": 6,
+  "lemma": "pkt.",
+  "pos": "UNKNOWN",
+  "primary_translation": "point; item (abbreviation)",
+  "word_forms": [
+    {
+      "word_form": "pkt.",
+      "tags_json": [
+        "ABBR"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"pUNkt",
+          "ipa": "ˈpʊŋkt",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "forkorting for punkt",
+      "translation": "abbreviation for point or item",
+      "examples": [
+        {
+          "no": "Les pkt. 3 før du skriver under.",
+          "en": "Read item 3 before you sign."
+        }
+      ],
+      "sense": "abbreviation of punkt"
+    }
+  ],
+  "cross_reference": {
+    "article_id": 46897,
+    "lemma": "punkt"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "64a356dfa81c.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/64a356dfa81c.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/64a356dfa81c.mp3",
+      "text": "pkt.",
+      "source": "generated",
+      "content_sha256": "d8172df8918a0f1fa0ae2c23df8cf2161d85e1a75035ecf30b8b4a492dcd4997",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "editorial_id": 133,
+  "lemma": "Helfo",
+  "pos": "NOUN",
+  "primary_translation": "Helfo",
+  "word_forms": [
+    {
+      "word_form": "Helfo",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "hˈɛlfu",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Helfos",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "offentlig virksomhet i Norge som forvalter refusjon av utgifter til helsetjenester og legemidler",
+      "translation": "Helfo, a public organisation in Norway administering reimbursement for healthcare services and medicines",
+      "examples": [
+        {
+          "no": "Hun søker Helfo om refusjon.",
+          "en": "She is applying to Helfo for reimbursement."
+        }
+      ],
+      "sense": "healthcare reimbursement agency"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "842401315a50.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/842401315a50.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/842401315a50.mp3",
+      "text": "Helfo",
+      "source": "generated",
+      "content_sha256": "16017cc3bfc6ea0187e6d90a761bfba3de4d5882609e6c904d39b6aa1a93adb2",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

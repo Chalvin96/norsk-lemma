@@ -1,0 +1,86 @@
+{
+  "editorial_id": 35,
+  "lemma": "studieår",
+  "pos": "NOUN",
+  "primary_translation": "academic year; year of study",
+  "word_forms": [
+    {
+      "word_form": "studieår",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"st}:$dI$@$%o:r",
+          "ipa": "ˈstʉːdɪəˌoːr",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "studieåret",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "studieåra",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "studieårene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "år med studier ved universitet eller høyskole",
+      "translation": "year of study at a university or college",
+      "examples": [
+        {
+          "no": "Hun er i sitt andre studieår.",
+          "en": "She is in her second year of study."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "88cd14b90a13.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/88cd14b90a13.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/88cd14b90a13.mp3",
+      "text": "studieår",
+      "source": "generated",
+      "content_sha256": "4da56f18f42a49625cb35a2ee0b2cbbaed75fea06513bb7adfc369b324298de9",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

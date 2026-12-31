@@ -1,0 +1,3155 @@
+{
+  "version": 1,
+  "roles": [
+    "content",
+    "pointer",
+    "context",
+    "label"
+  ],
+  "pointer_frames": {
+    "se:": "see",
+    "sjå:": "see",
+    "se": "see",
+    "jamfør": "compare",
+    "motsatt": "opposite",
+    "til forskjell fra": "contrast"
+  },
+  "target_joins": {
+    "": "list",
+    ",": "list",
+    ";": "list",
+    "og": "and",
+    ", og": "and",
+    "eller": "or",
+    ", eller": "or",
+    "og/eller": "and_or"
+  },
+  "labels": [
+    {
+      "text": "2. person entall (eller flertall), særlig til barn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "2. $ $ ($ $), særlig til barn:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "pers"
+              },
+              {
+                "type_": "grammar",
+                "id": "ent"
+              },
+              {
+                "type_": "relation",
+                "id": "el"
+              },
+              {
+                "type_": "grammar",
+                "id": "fl"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 68146,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "allmenngjørende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "allmenngjørende:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 68146,
+            "coordinate": "body/definitions/0/elements/0/elements/9/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "bare i uttrykket:",
+      "signatures": [
+        {
+          "source": {
+            "content": "bare i $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "uttr_t"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 880,
+            "coordinate": "body/definitions/0/elements/2",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt av talere, journalister og lignende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt av talere, journalister $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "o_l"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 68146,
+            "coordinate": "body/definitions/0/elements/1/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt for å gjøre kjent hvem som er funnet under gjemsellek:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt for å gjøre kjent hvem som er funnet under gjemsellek:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 63123,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt for å referere til noe eller noen som er ubestemt eller ikke nærmere presisert:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt for å referere til noe $ noen som er ubestemt eller ikke nærmere presisert:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "el"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 59468,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt for å underskrive brev:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt for å underskrive brev:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 1225,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt for å uttrykke uhygge, ubehag og lignende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt for å uttrykke uhygge, ubehag $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "o_l"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24357,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt foran ‘hurra’:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt foran ‘hurra’:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 23638,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt forsterkende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "forst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 23577,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i forbindelse med betegnelse på emne, gjenstand for en åndsvirksomhet eller et åndsprodukt:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt $ betegnelse på emne, gjenstand for en åndsvirksomhet eller et åndsprodukt:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "i_forb_m"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 43504,
+            "coordinate": "body/definitions/0/elements/13/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i genitiv for å angi varighet:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i genitiv for å angi varighet:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 61018,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i genitiv, også i formen verdsens:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i genitiv, også i formen $:",
+            "items": [
+              {
+                "type_": "usage",
+                "text": "verdsens"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 67718,
+            "coordinate": "body/definitions/0/elements/1/elements/28/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i ikke-tellelig betydning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i ikke-tellelig betydning:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 12394,
+            "coordinate": "body/definitions/0/elements/0/elements/5/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i kraftuttrykk og banning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i kraftuttrykk og banning:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 56949,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i nøytrum:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i nøytrum:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 106900,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i stedsnavn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i stedsnavn:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 42901,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i tiltale:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i tiltale:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 59405,
+            "coordinate": "body/definitions/0/elements/4/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt i utrop:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt i utrop:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 67471,
+            "coordinate": "body/definitions/0/elements/0/elements/5/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt når en grøsser av (tanken på) kulde, uhygge, forferdelse:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt når en grøsser av (tanken på) kulde, uhygge, forferdelse:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24756,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt når en vil jage vekk dyr:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt når en vil jage vekk dyr:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24679,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt om nasjonen:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt om nasjonen:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 68146,
+            "coordinate": "body/definitions/0/elements/0/elements/10/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt om person av hankjønn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt om person av hankjønn:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 22170,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt om person av hunkjønn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt om person av hunkjønn:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24521,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt om tenkte tilfeller:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt om tenkte tilfeller:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 68339,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt sist i en setning for å ta opp igjen en nekting:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt sist i en setning for å ta opp igjen en nekting:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 40598,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som adjekiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som adjekiv:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 65070,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som adjektiv, i overført betydning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som $, $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "adj"
+              },
+              {
+                "type_": "entity",
+                "id": "overf"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 7022,
+            "coordinate": "body/definitions/0/elements/0/elements/11/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som adjektiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som adjektiv:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 106695,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 124617,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "s_adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 40533,
+            "coordinate": "body/definitions/0/elements/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 4168,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som adverb, om bevegelse:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som $, om bevegelse:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 7109,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som adverb:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10200,
+            "coordinate": "body/definitions/0/elements/1/elements/3/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 1033,
+            "coordinate": "body/definitions/0/elements/6/elements/4/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som adverb:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 107085,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "s_adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 43812,
+            "coordinate": "body/definitions/0/elements/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som forsterkende adverb:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som forsterkende adverb:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 129909,
+            "coordinate": "body/definitions/0/elements/1/elements/3/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som $ $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "forst"
+              },
+              {
+                "type_": "entity",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 63983,
+            "coordinate": "body/definitions/0/elements/2/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som innledning av utropssetninger for å uttrykke ønske:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som innledning av utropssetninger for å uttrykke ønske:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 19582,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som kjæleord (til gutt eller mann):",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som kjæleord (til gutt $ mann):",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "el"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 55226,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som kjæleord:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som kjæleord:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 67608,
+            "coordinate": "body/definitions/0/elements/0/elements/11/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som målenhet for sprengvirkning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som målenhet for sprengvirkning:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 61286,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som preposisjon:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som preposisjon:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 41530,
+            "coordinate": "body/definitions/0/elements/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som påpekende pronomen:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som påpekende pronomen:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 22170,
+            "coordinate": "body/definitions/0/elements/0/elements/8/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som påpekende $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "pron"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24521,
+            "coordinate": "body/definitions/0/elements/0/elements/7/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som som substantiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "s_subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 67076,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som substantiv i utrop:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som substantiv i utrop:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 67565,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som substantiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som substantiv:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 10465,
+            "coordinate": "body/definitions/0/elements/2/elements/5/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "s_subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 107376,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10766,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "s_subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 11585,
+            "coordinate": "body/definitions/0/elements/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "brukt som $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 34772,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt som substativ (for eksempel i matematikk):",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt som substativ (for eksempel i matematikk):",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 63760,
+            "coordinate": "body/definitions/0/elements/0/elements/5/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt til å innlede en forklaring, en begrunnelse, et vilkår eller en forutsetning, ofte som et brudd på sammenhengen:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt til å innlede en forklaring, en begrunnelse, et vilkår eller en forutsetning, ofte som et brudd på sammenhengen:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 37857,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "brukt ved angivelse av beløp, mål, vekt:",
+      "signatures": [
+        {
+          "source": {
+            "content": "brukt ved angivelse av beløp, mål, vekt:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 57372,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "foran relativsetning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "foran relativsetning:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 9729,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "foran substantivert adjektiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "foran $ $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "subst_t"
+              },
+              {
+                "type_": "grammar",
+                "id": "adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 9412,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "foreldet, nå mest i presens partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$, nå mest i $:",
+            "items": [
+              {
+                "type_": "temporal",
+                "id": "foreld"
+              },
+              {
+                "type_": "grammar",
+                "id": "pr_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 60925,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "foreldet:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "temporal",
+                "id": "foreld"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24781,
+            "coordinate": "body/definitions/0/elements/3/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "forsterkende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "forst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 3141,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i Norge nå:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i Norge nå:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 29325,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i Norge:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i Norge:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 38409,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i antropologi:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i antropologi:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 29051,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i avhengige spørresetn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i avhengige spørresetn:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24759,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i bestemt form:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "bf"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 14285,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i bibelspråk:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "domain",
+                "id": "i_bibl"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 61186,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i botanikk:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "domain",
+                "id": "i_bot"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 45878,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i brev og lignende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i brev $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "o_l"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10171,
+            "coordinate": "body/definitions/0/elements/0/elements/5/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i bønn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i bønn:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 11072,
+            "coordinate": "body/definitions/0/elements/0/elements/7/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i dialekt om vær- og vindforhold:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ om vær- og vindforhold:",
+            "items": [
+              {
+                "type_": "domain",
+                "id": "i_dial"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 22170,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i direkte spørsmål:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i direkte spørsmål:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24759,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i eder:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i eder:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 4474,
+            "coordinate": "body/definitions/0/elements/3/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i høytidelige forsikringer eller løfter:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i høytidelige forsikringer $ løfter:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "el"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 1227,
+            "coordinate": "body/definitions/0/elements/3/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i militærspråk:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "domain",
+                "id": "i_mil"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 14224,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i overført betydning, med gammel genitiv etter til:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$, med $ $ etter til:",
+            "items": [
+              {
+                "type_": "rhetoric",
+                "id": "overf"
+              },
+              {
+                "type_": "temporal",
+                "id": "gl"
+              },
+              {
+                "type_": "grammar",
+                "id": "gen"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 14219,
+            "coordinate": "body/definitions/0/elements/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i overført betydning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "rhetoric",
+                "id": "overf"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10828,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i prep-uttr:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i prep-uttr:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 50355,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i sammensetninger:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i $:",
+            "items": [
+              {
+                "type_": "relation",
+                "id": "sms_er"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 40298,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "i $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "sms_er"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 54191,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i setninger som ikke er spørsmål, men som har spørresetningens ordstilling:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i setninger som ikke er spørsmål, men som har spørresetningens ordstilling:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24759,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i svært ærbødig tiltale:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i svært ærbødig tiltale:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 25353,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i tiltale foran et substantiv, oftest skjellsord, med betydning du:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i tiltale foran et $, oftest skjellsord, med $ du:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "subst"
+              },
+              {
+                "type_": "relation",
+                "id": "bet"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10171,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i tiltale og omtale (ofte nedsettende):",
+      "signatures": [
+        {
+          "source": {
+            "content": "i tiltale og omtale (ofte $):",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "neds"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 37897,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i utbrudd:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i utbrudd:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 10320,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i utrop:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i utrop:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 11072,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i uttrykk for innrømmelse:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i $ for innrømmelse:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "uttr"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 744,
+            "coordinate": "body/definitions/0/elements/2/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i uttrykk for overraskelse:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i $ for overraskelse:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "uttr"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 19583,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i uttrykk rekkefølge:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i uttrykk rekkefølge:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 15908,
+            "coordinate": "body/definitions/0/elements/11/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "i visse titler:",
+      "signatures": [
+        {
+          "source": {
+            "content": "i visse titler:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 22170,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "med gammel akkusativ etter på:",
+      "signatures": [
+        {
+          "source": {
+            "content": "med $ $ etter på:",
+            "items": [
+              {
+                "type_": "temporal",
+                "id": "gl"
+              },
+              {
+                "type_": "grammar",
+                "id": "akk"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 14360,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "med genitiv i forbindelse med dato:",
+      "signatures": [
+        {
+          "source": {
+            "content": "med $ i forbindelse med dato:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "gen"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 9740,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "med henvisning til entallsord:",
+      "signatures": [
+        {
+          "source": {
+            "content": "med henvisning til entallsord:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24784,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "mest i overført betydning:",
+      "signatures": [
+        {
+          "source": {
+            "content": "mest $:",
+            "items": [
+              {
+                "type_": "rhetoric",
+                "id": "overf"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 26362,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "mest i perfektum partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "mest i $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "pf_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 60818,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "mest som adjektiv i perfektum partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "mest som $ i $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adj"
+              },
+              {
+                "type_": "grammar",
+                "id": "pf_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 1245,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "nedsettende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "rhetoric",
+                "id": "neds"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10320,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "nå sjelden:",
+      "signatures": [
+        {
+          "source": {
+            "content": "nå $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "sj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 23997,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "ofte brukt trøstende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "ofte brukt trøstende:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 109234,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "ofte som substantiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "ofte som $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 35424,
+            "coordinate": "body/definitions/0/elements/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "ofte spøkefullt, ironisk:",
+      "signatures": [
+        {
+          "source": {
+            "content": "ofte $, $:",
+            "items": [
+              {
+                "type_": "rhetoric",
+                "id": "spoekt"
+              },
+              {
+                "type_": "rhetoric",
+                "id": "iron"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 68146,
+            "coordinate": "body/definitions/0/elements/1/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "oftest i erting:",
+      "signatures": [
+        {
+          "source": {
+            "content": "oftest i erting:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 1219,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om bevegelse:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om bevegelse:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 26754,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om dyr av hunkjønn:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om dyr av hunkjønn:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 24521,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om eldre forhold:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om $ $:",
+            "items": [
+              {
+                "type_": "temporal",
+                "id": "e"
+              },
+              {
+                "type_": "entity",
+                "id": "forh"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 23907,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om eldre forhold: brukt for å uttrykke lykkønskning eller hyllest:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om eldre forhold: brukt for å uttrykke lykkønskning $ hyllest:",
+            "items": [
+              {
+                "type_": "relation",
+                "id": "el"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 23565,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om gradvis opphør av noe:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om gradvis opphør av noe:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 7074,
+            "coordinate": "body/definitions/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om norrøne forhold: tittel foran navn på geistlige:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$: tittel foran navn på geistlige:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "o_norr_forh"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 51695,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om personer, mest i perfektum partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om personer, mest i $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "pf_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 60891,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om større hanndyr under paring:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om større hanndyr under paring:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 5542,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om svært høy grad:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om svært høy grad:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 744,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om ting, særlig om fartøy:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om ting, $ om fartøy:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24521,
+            "coordinate": "body/definitions/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om to eller flere:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om to $ flere:",
+            "items": [
+              {
+                "type_": "relation",
+                "id": "el"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24784,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "om virksomhet, institusjon:",
+      "signatures": [
+        {
+          "source": {
+            "content": "om virksomhet, institusjon:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 67992,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "på vegne av en institusjon, et firma og lignende:",
+      "signatures": [
+        {
+          "source": {
+            "content": "på vegne av en institusjon, et firma $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "o_l"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 68146,
+            "coordinate": "body/definitions/0/elements/0/elements/8/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "refleksivt:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "refl"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 16565,
+            "coordinate": "body/definitions/0/elements/0/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som adjektiv i perfektum partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som $ i $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adj"
+              },
+              {
+                "type_": "grammar",
+                "id": "pf_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 26359,
+            "coordinate": "body/definitions/0/elements/1",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som adjektiv i presens partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som $ i $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adj"
+              },
+              {
+                "type_": "grammar",
+                "id": "pr_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 14337,
+            "coordinate": "body/definitions/0/elements/1/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som adjektiv, ved eiendoms- og tilhørighetsforhold:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$, ved eiendoms- og tilhørighetsforhold:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "s_adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10171,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som adjektiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "s_adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 62474,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som adverb:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 1341,
+            "coordinate": "body/definitions/0/elements/1/elements/4/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "som $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 1391,
+            "coordinate": "body/definitions/0/elements/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "s_adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 65096,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som formelt objekt:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som formelt objekt:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 9919,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som formelt subjekt:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som formelt subjekt:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 9919,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som predikativ:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som predikativ:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 9919,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som refleksivt objekt i tilknytning til verb:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som $ objekt i tilknytning til verb:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "refl"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 50355,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som relativt pronomen, litterært:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som relativt $, litterært:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "pron"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24826,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som relativt pronomen:",
+      "signatures": [
+        {
+          "source": {
+            "content": "som relativt $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "pron"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 24759,
+            "coordinate": "body/definitions/0/elements/3/elements/3/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "som substantiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "s_subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 10171,
+            "coordinate": "body/definitions/0/elements/0/elements/4/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "som substantiv:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 10389,
+            "coordinate": "body/definitions/0/elements/5/elements/0",
+            "source_line": 1
+          }
+        },
+        {
+          "source": {
+            "content": "som $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "subst"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 36844,
+            "coordinate": "body/definitions/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig i militærspråk:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              },
+              {
+                "type_": "domain",
+                "id": "i_mil"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 27898,
+            "coordinate": "body/definitions/0/elements/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig i moderne musikk:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ i moderne musikk:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 29902,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig i perfektum partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ i $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              },
+              {
+                "type_": "grammar",
+                "id": "pf_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 22416,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig i sammensetninger:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ i $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              },
+              {
+                "type_": "relation",
+                "id": "sms_er"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 68629,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig om antikke forhold:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ om antikke $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              },
+              {
+                "type_": "entity",
+                "id": "forh"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 69511,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig som adjektiv i perfektum partisipp:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ som $ i $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              },
+              {
+                "type_": "grammar",
+                "id": "adj"
+              },
+              {
+                "type_": "grammar",
+                "id": "pf_pt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 23103,
+            "coordinate": "body/definitions/0/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "særlig som adverb:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ som $:",
+            "items": [
+              {
+                "type_": "entity",
+                "id": "saerl"
+              },
+              {
+                "type_": "grammar",
+                "id": "adv"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 63654,
+            "coordinate": "body/definitions/0/elements/1",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "tidligere brukt i tiltale overfor en underordnet, nå spøkefullt:",
+      "signatures": [
+        {
+          "source": {
+            "content": "$ brukt i tiltale overfor en underordnet, nå $:",
+            "items": [
+              {
+                "type_": "temporal",
+                "id": "tidl"
+              },
+              {
+                "type_": "rhetoric",
+                "id": "spoekt"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 22170,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "upersonlig:",
+      "signatures": [
+        {
+          "source": {
+            "content": "upersonlig:",
+            "items": []
+          },
+          "fixture": {
+            "article_id": 27276,
+            "coordinate": "body/definitions/0/elements/0/elements/2/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    },
+    {
+      "text": "uten adjektiv:",
+      "signatures": [
+        {
+          "source": {
+            "content": "uten $:",
+            "items": [
+              {
+                "type_": "grammar",
+                "id": "adj"
+              }
+            ]
+          },
+          "fixture": {
+            "article_id": 9730,
+            "coordinate": "body/definitions/0/elements/1/elements/0",
+            "source_line": 1
+          }
+        }
+      ]
+    }
+  ],
+  "content_colon_exceptions": [
+    "myke opp, mest i presens partisipp og perfektum partisipp:",
+    "hjelpeverb som sammen med hovedverbet i perfektum partisipp danner passiv:",
+    "kategori i språkvitenskap:",
+    "sette tråd i, mest i forbindelse med biavl:",
+    "stjele fra, mest i passiv:",
+    "hver av foreldrene til far eller mor, særlig i flertall:",
+    "slite blank, bar, ofte som adjektiv i perfektum partisipp:",
+    "blåse ren, ofte som adjektiv i perfektum partisipp:",
+    "brukt som adverb: på et sted i norddelen av et område, særlig om Nord-Norge:",
+    "floke, knute (på tråd), særlig i overført betydning:",
+    "uttrykk for beklagelse, bekymring:",
+    "uttrykk for freidighet, livsmot:",
+    "gjøre ferdig, gjøre i stand, refleksivt:",
+    "utrop brukt for å uttrykke vemmelse eller ergrelse:"
+  ],
+  "expression_exceptions": [
+    {
+      "lemma": "[i alt vesentlig] | [i det vesentlige]",
+      "article_id": 106291,
+      "forms": [
+        "i alt vesentlig",
+        "i det vesentlige"
+      ]
+    },
+    {
+      "lemma": "pipa får en annen [låt/lyd]",
+      "article_id": 104388,
+      "forms": [
+        "pipa får en annen låt",
+        "pipa får en annen lyd"
+      ]
+    }
+  ],
+  "compound_intros": [
+    {
+      "source": {
+        "content": "som etterledd i ord som",
+        "items": []
+      },
+      "norwegian": "som etterledd i ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 100326,
+        "coordinate": "body/definitions/0/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "i ord som",
+        "items": []
+      },
+      "norwegian": "i ord som",
+      "english": "in words such as",
+      "fixture": {
+        "article_id": 10465,
+        "coordinate": "body/definitions/0/elements/3/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "også som førsteledd i ord som uttrykker tilknytning til NRK",
+        "items": []
+      },
+      "norwegian": "også som førsteledd i ord som uttrykker tilknytning til NRK",
+      "english": "also as the first element in words expressing a connection with NRK",
+      "fixture": {
+        "article_id": 106565,
+        "coordinate": "body/definitions/0/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterledd i",
+        "items": []
+      },
+      "norwegian": "som etterledd i",
+      "english": "as the final element in",
+      "fixture": {
+        "article_id": 110450,
+        "coordinate": "body/definitions/0/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "brukt som etterledd i ord som",
+        "items": []
+      },
+      "norwegian": "brukt som etterledd i ord som",
+      "english": "used as the final element in words such as",
+      "fixture": {
+        "article_id": 11408,
+        "coordinate": "body/definitions/0/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "også i sammensetninger som",
+        "items": []
+      },
+      "norwegian": "også i sammensetninger som",
+      "english": "also in compounds such as",
+      "fixture": {
+        "article_id": 122,
+        "coordinate": "body/definitions/0/elements/3/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "i $ som",
+        "items": [
+          {
+            "type_": "relation",
+            "id": "sms_er"
+          }
+        ]
+      },
+      "norwegian": "i sammensetninger som",
+      "english": "in compounds such as",
+      "fixture": {
+        "article_id": 12268,
+        "coordinate": "body/definitions/0/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "$",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "f_eks"
+          }
+        ]
+      },
+      "norwegian": "for eksempel",
+      "english": "for example",
+      "fixture": {
+        "article_id": 1297,
+        "coordinate": "body/definitions/0/elements/1/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "for eksempel",
+        "items": []
+      },
+      "norwegian": "for eksempel",
+      "english": "for example",
+      "fixture": {
+        "article_id": 1651,
+        "coordinate": "body/definitions/0/elements/0/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterledd ord som",
+        "items": []
+      },
+      "norwegian": "som etterledd ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 25223,
+        "coordinate": "body/definitions/0/elements/2/elements/3/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "etterledd i fuglenavn som",
+        "items": []
+      },
+      "norwegian": "etterledd i fuglenavn som",
+      "english": "the final element in bird names such as",
+      "fixture": {
+        "article_id": 27147,
+        "coordinate": "body/definitions/0/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterldd i ord som",
+        "items": []
+      },
+      "norwegian": "som etterldd i ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 30122,
+        "coordinate": "body/definitions/0/elements/0/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "i sammensetninger",
+        "items": []
+      },
+      "norwegian": "i sammensetninger",
+      "english": "in compounds",
+      "fixture": {
+        "article_id": 3023,
+        "coordinate": "body/definitions/0/elements/0/elements/4/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som forledd i ord som",
+        "items": []
+      },
+      "norwegian": "som forledd i ord som",
+      "english": "as the first element in words such as",
+      "fixture": {
+        "article_id": 32759,
+        "coordinate": "body/definitions/0/elements/4/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "også i $ som",
+        "items": [
+          {
+            "type_": "relation",
+            "id": "sms_er"
+          }
+        ]
+      },
+      "norwegian": "også i sammensetninger som",
+      "english": "also in compounds such as",
+      "fixture": {
+        "article_id": 400,
+        "coordinate": "body/definitions/0/elements/1/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "også som førsteledd i ord som uttrykker tilknytning til Nato, i ord som",
+        "items": []
+      },
+      "norwegian": "også som førsteledd i ord som uttrykker tilknytning til Nato, i ord som",
+      "english": "also as the first element in words expressing a connection with NATO, such as",
+      "fixture": {
+        "article_id": 40223,
+        "coordinate": "body/definitions/0/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "også i $ som",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "sms_er"
+          }
+        ]
+      },
+      "norwegian": "også i sammensetninger som",
+      "english": "also in compounds such as",
+      "fixture": {
+        "article_id": 46508,
+        "coordinate": "body/definitions/0/elements/1/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterleddd i ord som",
+        "items": []
+      },
+      "norwegian": "som etterleddd i ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 47029,
+        "coordinate": "body/definitions/0/elements/1/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som ettreledd i ord som",
+        "items": []
+      },
+      "norwegian": "som ettreledd i ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 47869,
+        "coordinate": "body/definitions/0/elements/1/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "om etterledd i ord som",
+        "items": []
+      },
+      "norwegian": "om etterledd i ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 53208,
+        "coordinate": "body/definitions/0/elements/2/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etteredd i ord som",
+        "items": []
+      },
+      "norwegian": "som etteredd i ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 53626,
+        "coordinate": "body/definitions/0/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterledd i ord",
+        "items": []
+      },
+      "norwegian": "som etterledd i ord",
+      "english": "as the final element in words",
+      "fixture": {
+        "article_id": 54301,
+        "coordinate": "body/definitions/0/elements/2/elements/3/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterledd i  ord som",
+        "items": []
+      },
+      "norwegian": "som etterledd i  ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 57965,
+        "coordinate": "body/definitions/0/elements/2/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterledd  ord som",
+        "items": []
+      },
+      "norwegian": "som etterledd  ord som",
+      "english": "as the final element in words such as",
+      "fixture": {
+        "article_id": 62823,
+        "coordinate": "body/definitions/0/elements/3/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "",
+        "items": []
+      },
+      "norwegian": "",
+      "english": "",
+      "fixture": {
+        "article_id": 6739,
+        "coordinate": "body/definitions/0/elements/5/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "for eksempel i ord som",
+        "items": []
+      },
+      "norwegian": "for eksempel i ord som",
+      "english": "for example in words such as",
+      "fixture": {
+        "article_id": 8262,
+        "coordinate": "body/definitions/0/elements/3/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "for eksempel i",
+        "items": []
+      },
+      "norwegian": "for eksempel i",
+      "english": "for example in",
+      "fixture": {
+        "article_id": 8303,
+        "coordinate": "body/definitions/0/elements/3/elements/1/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "som etterledd i $",
+        "items": [
+          {
+            "type_": "entity",
+            "id": "f_eks"
+          }
+        ]
+      },
+      "norwegian": "som etterledd i for eksempel",
+      "english": "as the final element in, for example",
+      "fixture": {
+        "article_id": 8814,
+        "coordinate": "body/definitions/0/elements/1/elements/2/intro",
+        "source_line": 1
+      }
+    },
+    {
+      "source": {
+        "content": "også som etterledd i",
+        "items": []
+      },
+      "norwegian": "også som etterledd i",
+      "english": "also as the final element in",
+      "fixture": {
+        "article_id": 901,
+        "coordinate": "body/definitions/0/elements/0/elements/2/intro",
+        "source_line": 1
+      }
+    }
+  ]
+}

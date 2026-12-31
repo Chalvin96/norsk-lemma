@@ -1,465 +1,250 @@
 # Norsk Lemma
 
-A Norwegian Bokmål lexicon for language-learning applications: dictionary senses
-with English glosses and examples, inflected word forms, IPA and pitch accent,
-frequency ranks, and generated pronunciation audio. The Python pipeline turns
-[Bokmålsordboka / Ordbøkene](https://ordbokene.no) articles into JSON files for
-import into an application.
+The official Bokmål dictionary, translated into English, as JSON you can ship in a
+language-learning app.
 
-**Bokmål only; Nynorsk is not included.** To consume the existing dataset, start
-with `data/export/lemma/` and the [schema reference](docs/schema.md). Running the
-pipeline is only necessary to rebuild or enrich it. Audio files are distributed
-separately from Git.
+<!-- release-summary:start -->
+**93,685 entries in `lexicon-2026.12.31` (93,514 Bokmålsordboka + 171 editorial, 2026-12-03 freeze) · English glosses and examples · IPA and pitch accent
+· frequency ranks · CC BY 4.0 · lemma audio (separate terms)**
+<!-- release-summary:end -->
 
-## Dataset coverage
+[Download the data](https://github.com/Chalvin96/norsk-lemma/releases) ·
+[Browse the data](#browse-the-data-here) · [Entry format](#what-an-entry-looks-like) ·
+[Limitations](#limitations) · [Schema](docs/schema.md)
 
-Measured from the local export on **2026-09-08**, at repository revision
-`eeebd49122`:
+![Four entries from the dataset: hus (noun), snakke (verb), koselig (adjective) and the phrase treffe en nerve, each with Norwegian definitions, English translations, examples, IPA and pitch accent](docs/assets/showcase.png)
 
-| Measure | Count |
-| --- | ---: |
-| Exported article files | 96,459 |
-| Lemma entries | 109,136 |
-| Lemmas with a nonempty English headword gloss | 98,943 |
-| Definitions with English glosses | 131,705 / 143,369 |
-| Examples with English translations | 85,131 / 85,176 |
-| Word forms with IPA | 419,772 / 430,830 |
-| Lemmas with audio metadata | 97,154 |
-| Lemmas with Kelly frequency ranks | 6,201 |
+## Why I built this
 
-These are field-presence counts, not accuracy scores or confirmation that remote
-audio URLs are available. One article can contain multiple lemma entries.
-The upstream archive, model responses, and TTS output can change; a fresh build
-is not guaranteed to reproduce this snapshot. Record the source snapshot,
-revision, model, pronunciation resources, and release tag when comparing runs.
+I'm building a Norwegian learning app. I couldn't find a Norwegian–English dictionary
+I was allowed to use and could load as data, with English for every sense and the
+IPA and pitch accent that learners need. So I built one.
 
-## How the pipeline works
+To keep hallucination low, everything that can come from an official source does.
+The Norwegian is Bokmålsordboka, unchanged. IPA and pitch accent come from NB Uttale,
+the National Library's pronunciation lexicon. A language model only translates text
+that already exists. Two models from different families translate each field
+without seeing each other's answer, and a third model can only pick one of their
+answers or leave the field empty. Code checks every answer, for example that numbers
+and cross-references match the Norwegian.
 
-The article cache is the working source of truth. Translation, example
-translation, pronunciation, and audio metadata are embedded there; export
-produces the application payload. Frequency ranking is applied after export.
+## Why use it
 
-```mermaid
-flowchart LR
-    source[Ordbøkene article archive] --> fetch[fetch]
-    fetch --> articles[data/articles]
-    release[Existing release] --> hydrate[hydrate]
-    hydrate --> articles
-    articles --> enrich[translate / translate-examples / pronounce]
-    enrich --> articles
-    articles --> export[export]
-    export --> lemma[data/export/lemma]
-    lemma --> frequency[frequency]
-    frequency --> lemma
-    lemma --> audio[audio]
-    audio --> files[MP3s and manifest]
-    audio --> articles
-    lemma --> review[review report]
-    review --> apply[apply-review: examples]
-    apply --> articles
-```
+- **The real dictionary.** The Norwegian is [Bokmålsordboka](https://ordbokene.no),
+  the standard Bokmål dictionary from the University of Bergen and the Language
+  Council of Norway. Definitions, examples and inflections match the source exactly,
+  and a verifier checks every article.
+- **English everywhere.** Every definition and example has English, not just the
+  headword. Each headword lists one English equivalent per sense, so learners see
+  that *hus* can be a house, a household or a royal house.
+- **Pronunciation.** Word forms have IPA and pitch accent, and lemmas have MP3 audio.
+- **Frequency.** Ranks order the 6,000 most common words, based on Norwegian books and
+  newspapers since 2010.
+- **Missing common words.** Editorial words add common words that Bokmålsordboka
+  lacks, in the same format.
+- **Every English value is labelled.** `generated` came from the model panel or a fixed
+  template. `editorial` was set outside the panel. Neither label means a person checked
+  it. `pending` means there is no English yet, and the field is `null`. Nothing is
+  guessed to fill a gap.
+- **Open.** The dictionary data is CC BY 4.0, so commercial apps can use it with
+  attribution. The code is Apache-2.0.
 
-| Command | Role |
+## Bokmålsordboka and the English side by side
+
+| Word | Field | Bokmålsordboka (Norwegian) | This dataset (English) |
+| --- | --- | --- | --- |
+| hus | Headword | hus | house; home; household; housing |
+| hus | Definition | bygning (med tak og vegger) brukt til bo- eller tilholdssted for mennesker eller dyr, til å lagre noe i og lignende | a building (with a roof and walls) used as a dwelling or shelter for people or animals, for storage, or for similar purposes |
+| hus | Definition with a label | i spill: kombinasjon av tre kort av én tallverdi og to kort med annen verdi i kortspill | in games: a combination of three cards of one rank and two cards of another rank in card games |
+| hus | Example | i pressområder er det vanskelig å skaffe seg hus | in areas with high housing demand, it is difficult to find a home |
+| snakke | Example | snakke i ett kjør | talk nonstop |
+| koselig | Definition | som det følger kos med | creating a feeling of comfort and enjoyment |
+| koselig | Example | en koselig kar | a likable guy |
+| treffe en nerve | Phrase | treffe en nerve | strike a chord |
+| treffe en nerve | Example | filmen traff en nerve i befolkningen | the movie struck a chord with the public |
+| sette kniven på strupen | Phrase | sette kniven på strupen | give someone an ultimatum |
+| i ørska | Phrase | i ørska | incoherently; nonsensically |
+
+Bokmålsordboka is Norwegian only, so every English cell comes from this dataset.
+Phrases get an idiomatic English equivalent, not a word-by-word translation.
+
+## Browse the data here
+
+You don't need a download to see the data. It is tracked in this repository:
+
+| Folder | What's inside |
 | --- | --- |
-| `fetch` | Download the Bokmål archive when the article directory is empty. |
-| `hydrate` | Download a release and reuse its translations in source articles. |
-| `translate` | Translate dictionary definitions and concise headword meanings via an LLM. |
-| `translate-examples` | Backfill example translations without regenerating sense glosses. |
-| `pronounce` | Add IPA and pitch accent using NB Uttale, its additions, then `nb-g2p`. |
-| `export` | Build lemma JSON from articles with embedded translations. |
-| `frequency` | Match the vendored Kelly list to exported lemma/POS pairs. |
-| `review` | Ask an LLM to inspect exported translations and report issues. |
-| `apply-review` | Apply supported example-translation suggestions to articles. |
-| `audio` | Generate lemma MP3s and embed their metadata into articles. |
-| `build` | Run fetch → translate → pronounce → export → frequency. |
+| [`data/samples/`](data/samples/) | Complete entries to open and read: *hus*, *koselig*, *aldeles*, *treffe en nerve* and *BankID*. |
+| [`data/english/`](data/english/) | The English: about 380,000 translations, each tied to the exact Norwegian text it translates. |
+| [`data/pronunciation/`](data/pronunciation/) | Nearly a million rows of IPA and pitch accent for lemmas and word forms. |
+| [`data/editorial/words/`](data/editorial/words/) | Common words that Bokmålsordboka lacks, written for this dataset. |
 
-`build` does not run the separate example backfill, review, or audio stages.
+`english/` and `pronunciation/` are JSON Lines files split into 128 parts by article ID, so
+a change to one word shows up as a small diff. The pipeline joins them with the Norwegian
+dictionary to build the full entries in each release.
 
-## Quick start
+## Get started
 
-Run commands from the repository root. You need **Python 3.12+** and
-[uv](https://docs.astral.sh/uv/). The shell examples use Bash.
+Download a release from the [releases page](https://github.com/Chalvin96/norsk-lemma/releases).
+Check the [data snapshot](#data-snapshot) and [limitations](#limitations) first.
 
-```bash
-uv sync
-uv run python pipeline.py --help
+| Resource | Contents | Format / Licence |
+| --- | --- | --- |
+| `lexicon-<tag>.tar.gz` — `lemma/` | One file per Bokmålsordboka article: definitions, examples, English, word forms, IPA, pitch accent, frequency rank and audio links. | JSON, schema v7 · CC BY 4.0 |
+| `lexicon-<tag>.tar.gz` — `editorial/` | Common words that Bokmålsordboka lacks, in the same format. | JSON, schema v7 · CC BY 4.0 |
+| `lexicon-<tag>.tar.gz` — `manifest.json`, `frequency.json`, `LICENSE`, `LICENSE-DATA.md`, `NOTICE` | Checksums for every article, rank counts, and bundled license/attribution documents. | JSON, Markdown · CC BY 4.0 / Apache-2.0 |
+| `norsk-lemma-audio-google-<tag>.tar.gz` | One MP3 per lemma, manifest, and license/terms notices. Released separately. | MP3, JSON · Google Cloud Terms (not CC BY 4.0) |
+
+Files are named by article ID. This prints the headword senses, explanations and
+examples in a file, in source order, including the fixed expressions embedded in it.
+Pass a path such as `lemma/719.json`, or `data/samples/aldeles.json` from this repository:
+
+```python
+import json
+import sys
+from pathlib import Path
+
+
+def show_article(article):
+    for lemma in article["lemmas"]:
+        headword = lemma.get("headword") or {}
+        senses = [sense["translation"] for sense in headword.get("senses", [])]
+        print(lemma["lemma"], lemma.get("pos"), senses)
+    show_elements(article["definitions"])
+
+
+def show_elements(elements):
+    for element in elements:
+        if element["type"] == "Meaning":
+            show_elements(element["elements"])
+        elif element["type"] == "FixedExpression":
+            show_article(element["display_article"])
+        elif element["type"] in ("Explanation", "Example"):
+            text = element["content" if element["type"] == "Explanation" else "quote"]
+            print("-", text["text"], "=", text.get("translation"))
+
+
+show_article(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")))
 ```
 
-For LLM work, copy `.env.example` to `.env` if you do not already have one, then
-set `OPENROUTER_API_KEY`. Existing exports can be read without credentials.
+## What an entry looks like
 
-Before running `pronounce` or `build`, download and extract both NB Uttale
-packages using [data/README.md](data/README.md). The default files must be at:
+Every file follows export schema v7. This excerpt from `lemma/719.json`
+([*aldeles*](data/samples/aldeles.json)) omits fields and later elements for brevity:
 
-```text
-data/nb_uttale_leksika/nb_uttale_leksika/e_written_pronunciation_lexicon.csv
-data/nb_uttale_tillegg/nb_uttale_tillegg/newwords_2022.csv
+```jsonc
+{
+  "schema_version": 7,
+  "id": {"source": "ordbokene", "value": 719},
+  "lemmas": [{
+    "lemma": "aldeles",
+    "pos": "ADV",
+    "headword": {"senses": [
+      {"meaning_id": "0", "translation": "completely (wholly, entirely)"}
+    ]},
+    "translation_status": "generated"
+  }],
+  "definitions": [{
+    "type": "Meaning",
+    "source_id": 2,
+    "path": "0",
+    "elements": [
+      {"path": "0/0", "type": "Explanation", "content": {
+        "text": "helt, fullstendig", "translation": "completely, entirely",
+        "translation_status": "editorial"
+      }, "role": "content"},
+      {"path": "0/1", "type": "Example", "quote": {
+        "text": "det er det aldeles ingen grunn til",
+        "translation": "there is absolutely no reason for that",
+        "translation_status": "generated"
+      }}
+    ]
+  }]
+}
 ```
 
-Use `--leksika` and `--newwords` to supply alternate paths. The `nb-g2p`
-dependency supplies the model fallback; its native runtime must work on the
-machine used for enrichment.
+Text objects also carry `segments` for rich rendering of links, labels and quotes.
+The [schema reference](docs/schema.md) and
+[export.schema.json](src/norsk_lexicon/resources/schemas/export.schema.json) define every field.
 
-### Build new translations
+## Limitations
 
-First inspect pending work, then run a small paid sample:
+The Norwegian is the official dictionary, unchanged. AI models translated and approved
+the English marked `generated`. No native speaker has reviewed a sample of this data yet.
 
-```bash
-uv run python pipeline.py fetch
-uv run python pipeline.py translate --dry-run
-uv run python pipeline.py translate --limit 20 --batch-size 15
-uv run python pipeline.py build
-```
+- **English is model-generated.** When the two translators disagree, a third model
+  picks between their answers. It cannot write its own. See
+  [model choices](docs/model-choices.md).
+- **Short phrases are the weakest spot.** The judge sometimes picked the wrong sense
+  for short phrase headwords. A second model rechecked all 5,414 judged multi-word
+  phrase headwords, and 157 were corrected after research. Some errors may remain.
+- **Some articles are left out.** <!-- release-pending:start -->No exported fields are currently pending translation.<!-- release-pending:end --> Articles
+  on hold upstream and articles without a verified headword are left out. See
+  [untranslated content](docs/untranslated-content.md).
+- **Pronunciation is East Norwegian.** Words missing from NB Uttale get IPA predicted
+  by a model, and some of those have no pitch accent. TTS audio may not follow the
+  stored pitch accent.
+- **Frequency ranks cover 6,000 words.** They come from books and newspapers, so words
+  from everyday speech rank lower than learners meet them. A rank is not a CEFR level,
+  and most entries have none.
+- **Bokmål only.** Nynorsk is not included.
 
-The final command continues translation and runs pronunciation, export, and
-frequency ranking. Export refreshes changed payloads and leaves identical
-files untouched.
+## Data snapshot
 
-### Hydrate from a release and rebuild
+The dataset is a snapshot. Changes made upstream after these dates are not included
+until the next refresh.
 
-Hydration avoids LLM calls. By default it downloads the latest release from
-`Chalvin96/norsk-lemma`; use `--tag` to select a published version. It selects
-the exact `norsk-lemma-{tag}.tar.gz` asset and rejects releases without that
-exactly tagged archive. It imports numeric JSON files from `lemma/`
-directories after checking that each is an object with a `lemmas` array. This
-is a basic structure check, not full schema validation.
-
-```bash
-uv run python pipeline.py fetch
-uv run python pipeline.py hydrate
-uv run python pipeline.py pronounce
-uv run python pipeline.py export
-uv run python pipeline.py frequency
-```
-
-Hydration validates the release in a staging directory, then swaps it into
-`--lemma-dir`; an existing export remains available if download, validation, or
-installation fails. The swap completes before article hydration, and `--limit`
-applies only to that article step. Use a separate directory if you need to
-retain a local export. Existing article translations are skipped unless
-`--force` is supplied. Hydration restores headword glosses, definition glosses,
-and example translations. It matches definitions and examples by Norwegian text,
-using occurrence order when duplicate texts occur. Use a compatible article
-snapshot: changed Norwegian text cannot be matched automatically. Hydration does
-not install MP3s or restore audio metadata into
-articles. Keep a local audio manifest and use `audio --enrich-only` before
-exporting if you need to restore that metadata.
-
-For articles already enriched locally, the rebuild requires no model calls:
-
-```bash
-uv run python pipeline.py export
-uv run python pipeline.py frequency
-```
-
-`export` rebuilds payloads from translated articles and writes only changed
-files; `--force` also rewrites identical files. Existing frequency fields are
-preserved when the source lemma ID, spelling, homograph number, and POS match.
-Run `frequency` to calculate ranks for new or changed entries and refresh the
-match report. Audio survives a rebuild when it is present in the article cache;
-export alone cannot recover audio metadata that exists only in an older export.
-Export does not remove old files for articles that are now absent or skipped;
-check for stale files when changing source snapshots.
-
-### Translate examples and review
-
-```bash
-uv run python pipeline.py translate-examples --dry-run --limit 20
-uv run python pipeline.py translate-examples --limit 20
-uv run python pipeline.py export
-uv run python pipeline.py frequency
-
-uv run python pipeline.py review --limit 100 --dry-run
-uv run python pipeline.py review --limit 100 --output translation-review.json
-```
-
-Example backfill skips completed examples by default and supports bounded
-concurrency via `--workers`. Review inspects headword glosses, definitions, and
-examples; it writes an issues report and does not modify the dataset.
-
-Inspect the report before applying its example fixes:
-
-```bash
-uv run python pipeline.py apply-review --review translation-review.json --dry-run
-uv run python pipeline.py apply-review --review translation-review.json
-uv run python pipeline.py export
-uv run python pipeline.py frequency
-```
-
-Only issue paths of the form `definitions[N].examples[M].en` are applied.
-The default severity threshold is `medium`; `--severity-threshold` also accepts
-`low` and `high`. Headword and definition-gloss findings need separate edits
-to the article translations.
-
-### Pronunciation and frequency
-
-```bash
-uv run python pipeline.py pronounce --workers 8
-uv run python pipeline.py export
-uv run python pipeline.py frequency --dry-run
-uv run python pipeline.py frequency
-```
-
-Pronunciation uses East Norwegian NB Uttale data. Pitch accent is stored in
-`tone` separately from the IPA string. Fallback model entries carry
-`needs_review: true` and `prosody_trusted: false`. Multiword expressions and
-bracket alternatives are not sent to the fallback model.
-
-Kelly ranks are a limited vocabulary-list signal, not a rank for every word or
-a CEFR level. Homographs can share a rank and receive
-`frequency_ambiguous: true`. The default match report is
-`data/vendor/kelly/match-report.json`; use `--report` or `--kelly-csv` to
-override paths. See [pronunciation details](docs/pronunciation-pipeline.md) and
-[Kelly provenance](data/vendor/kelly/README.md).
-
-### Generate and restore audio metadata
-
-Install the audio dependency group and configure Google Application Default
-Credentials, for example through a service-account credential file:
-
-```bash
-export GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account.json
-uv run --group audio python pipeline.py audio --dry-run
-uv run --group audio python pipeline.py audio --limit 20
-```
-
-The default voice is `nb-NO-Chirp3-HD-Aoede`. Unbounded synthesis requires
-`--confirm-cost`:
-
-```bash
-uv run --group audio python pipeline.py audio --confirm-cost
-uv run python pipeline.py export
-uv run python pipeline.py frequency
-```
-
-The estimate uses the configured `--price-per-million-chars` rate, defaulting
-to 30 USD; it is not a live billing quote. MP3s go to
-`data/export/audio/lemma/google/{voice}/`, and
-`manifest-google-{voice}.json` records file locations and SHA-256 checksums.
-Generation writes metadata to articles; the following export makes it available
-to consumers.
-
-To embed metadata from an existing local manifest without synthesizing audio,
-preview with `audio --enrich-only --dry-run`, then run:
-
-```bash
-uv run --group audio python pipeline.py audio --enrich-only
-uv run python pipeline.py export
-uv run python pipeline.py frequency
-```
-
-Keep the article cache, MP3s, and manifest together. Filenames hash synthesis
-parameters; `content_sha256` hashes the actual MP3 bytes. Regenerating with
-identical parameters can produce different bytes at the same filename.
-Tone metadata does not guarantee that TTS pronounced the intended pitch accent.
-
-Each synthesis run merges completed jobs with valid entries from the existing
-manifest. Limited or resumed runs and runs with no pending jobs retain those
-entries; missing, empty, or checksum-invalid files are regenerated. The
-`--enrich-only` mode reads the existing manifest without regenerating audio.
-
-## Configuration and reruns
-
-Defaults live in [settings.py](scripts/ordbokene/settings.py); the CLI loads
-the root `.env`. Use `pipeline.py <command> --help` for each stage's flags.
-
-| Setting | Default / requirement |
+| Source | Version used |
 | --- | --- |
-| Translation model | `google/gemini-2.5-flash-lite`, overridden with `--model`. |
-| Review model | `openai/gpt-5.4`, overridden with `--review-model`. |
-| LLM transport | `openrouter`, requiring `OPENROUTER_API_KEY`. |
-| CLI transports | `translate`, `review`, and `build` accept `--harness codex/claude/opencode/droid/pi`; install and authenticate the chosen CLI and choose a compatible model ID. |
-| Example transport | `translate-examples` uses `--provider openrouter` or `--provider codex`, not `--harness`. |
-| Input/output roots | `--articles-dir`, `--lemma-dir`; audio also accepts `--audio-dir`. |
-| Translation failure log | `error_openrouter.log` by default for the main translate stage. |
-| Object storage | `S3_ENDPOINT_URL`, `S3_BUCKET`, `S3_ACCESS_KEY_ID`, `S3_SECRET_ACCESS_KEY`; optional `S3_REGION` and `S3_OBJECT_ACL`. |
+| Bokmålsordboka | <!-- release-snapshot:start -->[Article archive](https://ord.uib.no/bm/fil/article.tar.gz) pinned 2026-12-03. 93,514 Bokmålsordboka articles + 171 editorial words (93,685 total) exported in `lexicon-2026.12.31`.<!-- release-snapshot:end --> |
+| English | Generated October–November 2026 from that snapshot. |
+| NB Uttale | East Norwegian written-form lexicon (about 708,000 word forms) and the 2022 additions (about 25,500 entries). |
+| Frequency ranks | [NB n-grams 2026](https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-108/), counts from 2010 onwards. |
 
-Rerun behavior is stage-specific. Translation skips articles with existing
-translation data, pronunciation skips completed enrichment, export skips
-unchanged payloads, and audio skips existing MP3s. These checks do not establish
-that the data is complete or correct.
+Each release's `manifest.json` records the source commit it was built from.
 
-`--force` is also stage-specific: **`fetch --force` clears cached article JSON,
-including local enrichments**. Do not use `build --force` merely to refresh an
-export, because it passes force to fetch as well. Use `export` instead.
+## Build it yourself
 
-Dry runs for `fetch`, `translate`, `hydrate`, and `build` do not download
-source or release archives. They inspect local data only, so an empty cache
-cannot give a full pending-work estimate; `hydrate --dry-run` also requires
-a lemma directory containing JSON files. Export dry-run counts source
-articles before checking translation availability or unchanged payloads; its
-count is not the number of files that would actually be written.
-`audio --enrich-only --dry-run` previews manifest embedding without writing
-articles. Limit semantics vary by command and are not a global build budget.
+The Python package (`norsk-lexicon`, developed privately in `Chalvin96/norsk-lexicon`
+and mirrored publicly to `Chalvin96/norsk-lemma`) targets Python 3.12+ with
+[uv](https://docs.astral.sh/uv/). The English is tracked in git, so exporting it again
+needs no model calls. [Running the pipeline](docs/pipeline.md) covers fetching the
+articles, pronunciation, English generation, audio and releases.
 
-## Outputs and schema
+## Documentation
 
-```text
-pipeline.py                       CLI entry point
-scripts/ordbokene/                Extraction, translation, export, review, audio helpers
-scripts/test_*.py                 Regression tests
-data/articles/{id}.json           Mutable article cache; ignored by Git
-data/export/lemma/{id}.json       Tracked application payload
-data/export/audio/               Local MP3s and manifests; ignored by Git
-data/vendor/kelly/               Tracked frequency source, provenance, report
-docs/                            Schema and source/pipeline documentation
-```
-
-Each exported JSON object has `source_article_id`, `lemmas`, `definitions`,
-and cross-reference fields. Lemmas carry source IDs, text, POS, homograph and
-sub-article information, a nullable `primary_translation`, and `word_forms`.
-Word forms carry morphology in `tags_json` plus pronunciation records.
-
-Definitions contain Norwegian `text`, English `translation`, and all source
-`{ "no", "en" }` example pairs.
-Missing English examples use an empty string. Entries without a source meaning,
-including pure cross-references, can have no headword gloss. Frequency and audio
-fields are enrichments and may be missing in intermediate exports.
-
-The [schema reference](docs/schema.md) describes both JSON layers, the
-example pairs, and the article-first audio workflow. Use
-`pipeline.py <command> --help` for the command-line reference.
-
-## Audio hosting and releases
-
-The uploader reads the manifest, resolves MP3s under `data/export/{path}`,
-and uploads missing objects to an S3-compatible store:
-
-```bash
-uv run --group audio python scripts/upload_audio.py --dry-run
-uv run --group audio python scripts/upload_audio.py
-```
-
-Use `--manifest` for another voice's manifest. Consumers can use each audio
-entry's `url`, or join its host-free `path` to their own media host. Locally,
-resolve `path` relative to `data/export/`; in release archives it resolves
-relative to the archive root. The public base URL is currently defined by
-`AUDIO_BASE_URL` in [audio.py](scripts/ordbokene/audio.py), not by the S3 endpoint.
-Public playback requires public-read object access. Uploader dry-run checks
-local files only; it does not query which objects already exist remotely.
-
-Release from the machine that holds the MP3s, after rebuilding, checking the
-dataset, and committing the intended files.
-
-Build archives without publishing:
-
-```bash
-bash scripts/release.sh vX.Y.Z --build-only
-```
-
-This checks local inputs and builds both archives without GitHub authentication,
-network access, tags, or publication. Use an unused version for a new release.
-After inspecting the archives, install and authenticate
-[GitHub CLI](https://cli.github.com/), then publish with:
-
-```bash
-bash scripts/release.sh vX.Y.Z
-```
-
-Replace `vX.Y.Z` with a new numeric version tag. **This command publishes a
-GitHub release at HEAD**; it is not an archive-only preview. It requires the
-local audio directory, rejects an existing tag, and normally rejects tracked
-changes. It creates two files in `dist/release/`:
-
-| Archive | Contents |
+| Document | For |
 | --- | --- |
-| `norsk-lemma-{tag}.tar.gz` | `README.md`, attribution files, `lemma/`, and `audio/lemma/`. |
-| `norsk-lemma-audio-google-{tag}.tar.gz` | `README.md`, attribution files, and `audio/`, including manifests. |
+| [docs/schema.md](docs/schema.md) | Every exported field. |
+| [docs/untranslated-content.md](docs/untranslated-content.md) | What has no generated English, and why. |
+| [docs/model-choices.md](docs/model-choices.md) | Which model fills each translation role, and why. |
+| [docs/data-sources.md](docs/data-sources.md) | Sources, licences and attribution. |
+| [docs/data-governance.md](docs/data-governance.md) | External provider terms, training, retention and privacy boundary. |
+| [LICENSE-DATA.md](LICENSE-DATA.md) | Per-artifact data licensing summary. |
+| [docs/pipeline.md](docs/pipeline.md) | Installing, rebuilding, configuring and releasing. |
 
-The script does not run tests or dataset validation. Archive the paid TTS
-output because later synthesis may not reproduce it.
+Contributor docs, such as the translation panel, the article model and the package
+layout, are in [docs/](docs/). [CONTEXT.md](CONTEXT.md) is the domain glossary.
 
-## Validation and maintenance
+## Licence and attribution
 
-```bash
-uv sync --dev
-uv run pytest scripts/
-uv run ruff check scripts/ pipeline.py
-```
+Source repository `norsk-lexicon` publishes publicly as `norsk-lemma`. Every release
+archive bundles `LICENSE`, `LICENSE-DATA.md`, and `NOTICE` (and `REUSE.toml` declares
+per-path SPDX coverage across the repository).
 
-Tests exercise translation parsing, example alignment, morphology,
-cross-references, frequency matching, and audio round trips using fixtures.
-They do not certify the entire dataset or verify live LLM, TTS, storage, or
-GitHub release integrations. Before a release, also inspect the export diff,
-frequency match report, representative glosses/pronunciations,
-and manifest-to-file integrity and playback. Record coverage against the same
-source snapshot. The repository CI workflow runs the locked dependency install,
-Ruff, shell syntax validation, and fixture-based tests on pull requests and
-pushes to `main`.
-It does not run paid providers or enforce dataset-wide schema or coverage gates.
+- **Code & schemas:** [Apache-2.0](LICENSE); preserve [NOTICE](NOTICE).
+- **Dictionary data (`lexicon-<tag>.tar.gz`):** Bokmålsordboka and **Norsk ordbank**
+  (inflection tables), Universitetet i Bergen and Språkrådet; CC BY 4.0.
+- **Pronunciation lexica & fallback:** NB Uttale and `nb-g2p`, Nasjonalbiblioteket /
+  Språkbanken; CC0 1.0 Universal.
+- **Frequency ranks:** our own list, CC BY 4.0, built from the National Library of
+  Norway's n-grams and the Norwegian Dependency Treebank; both CC0 1.0.
+- **Audio (`norsk-lemma-audio-google-<tag>.tar.gz`):** Google Cloud Text-to-Speech
+  Chirp 3 HD; **NOT CC BY 4.0** — subject to
+  [Google Cloud Service Specific Terms](https://cloud.google.com/terms/service-terms)
+  (including a ban on competing use; an under-18 restriction may also apply).
 
-Useful next steps are automated dataset validation and coverage regression
-checks, plus a curated evaluation set for translations and pronunciation.
-These are maintenance goals, not existing pipeline guarantees.
-
-## Licensing and attribution
-
-- **Code:** [Apache-2.0](LICENSE); preserve [NOTICE](NOTICE).
-- **Dictionary and derived dictionary data:** Bokmålsordboka/Nynorskordboka,
-  Universitetet i Bergen og Språkrådet, ordbøkene.no; CC BY 4.0.
-- **Pronunciation lexica:** NB Uttale, Nasjonalbiblioteket / Språkbanken;
-  CC0 1.0. Model fallback provenance is recorded separately as `nb_g2p`.
-- **Kelly frequency source:** Universitetet i Oslo, Tekstlaboratoriet;
-  CC BY-SA 4.0. Preserve its separate attribution and share-alike terms.
-- **Audio:** generated by Google Cloud Text-to-Speech; subject to the provider's
-  terms. English translations are model-generated, not upstream dictionary text.
-
-See [data sources](docs/data-sources.md), [Kelly provenance](data/vendor/kelly/README.md),
-and [NOTICE](NOTICE) for attribution details. The code license does not replace
-the source datasets' terms.
-
-This is an assisted lexicon, not a fully human-reviewed bilingual dictionary.
-Gloss coverage is incomplete, model translations and fallback IPA need review,
-the pronunciation selection represents East Norwegian rather than all dialects,
-and frequency and TTS tone metadata have the limitations described above.
-
-
-### Definition translation and recovery
-
-The existing extractor prepares compact, entry-aware source packets; the client
-validates and caches responses; the prompt defines dictionary fidelity and the
-strict response schema. Expressions use complete definition translations, with
-optional ` (lit. …)` imagery after the complete definition. Primary translations
-are concise, grammatical dictionary meanings or conventional equivalents, with
-necessary articles and prepositions; telegraphic mnemonic wording is excluded. No product fields or expression-only stage are added.
-
-`translate` and `scripts/translate.py` default to `--batch-size 15`. Successful
-records are atomically cached before output writes in `data/cache/translations/`
-(or `--cache-dir PATH`), keyed by source/prompt content, pipeline version and model
-settings. Reruns retry only missing/failed records. `--force` reprocesses existing
-outputs while reusing valid cache; use a new cache directory for fresh model output.
-After source edits on translated articles, use `--force` to apply the new fingerprint.
-Cache files remain untracked working state.
-
-Strict JSON, exact ordered source IDs/cardinality, nonblank meanings and no extra
-fields are required. Bare semantic references resolve an explicit target sense, or a target with exactly
-one extracted definition when its sense ID is absent. Typed contrast, opposite and
-abbreviation metadata remain lexical context. A selected target's local definition
-text is accepted without following supplementary aliases; reference-only chains
-retain their article/sense provenance and stop at cycles or eight hops. Explicit
-sub-definition IDs are supported only when they contain a definition. Multi-target,
-missing, empty and unprovable targets fail with cause and target IDs. Referenced
-examples are never imported. Records without substantive source definitions,
-missing source examples and visibly literal-only meanings fail before model output
-is accepted. These checks
-cannot establish subtle semantic equivalence; linguistic review remains necessary.
-
-Embedding and export share one checked merge: no blank overwrites or silently
-padded mismatches. All source examples and existing English survive regeneration;
-`translate-examples` translates missing English separately. Hydration matches each
-Norwegian example's text rather than copying English by position.
-
-
-To regenerate a reviewed subset without removing referenced articles from the
-source directory, use a JSON array of article IDs:
-
-```bash
-python pipeline.py translate --articles-dir SOURCE --article-ids-file selected-ids.json --force --batch-size 15 --model MODEL --harness HARNESS
-```
-
-The ID selection applies before batching and rejects missing IDs. `--force` makes
-previously translated selected records eligible; successful cached results are
-still reused. Failed records leave existing content intact, which is not an
-endorsement of old translations: withhold independently identified contaminated
-records until a verified replacement is available. Example translation remains a
-separate stage. Resolver provenance is prompt/cache metadata, not a product field.
+English translations are model-generated, not upstream dictionary text. See
+[LICENSE-DATA.md](LICENSE-DATA.md), [data sources](docs/data-sources.md), and
+[data governance](docs/data-governance.md) for full attribution and terms. The code
+licence does not replace the datasets' terms.

@@ -1,0 +1,64 @@
+{
+  "editorial_id": 94,
+  "lemma": "Hellas",
+  "pos": "NOUN",
+  "primary_translation": "Greece",
+  "word_forms": [
+    {
+      "word_form": "Hellas",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"hE$lAs",
+          "ipa": "ˈhɛlɑs",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Hellas'",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Sørøst-Europa med Aten som hovedstad",
+      "translation": "Greece, a country in southeastern Europe with Athens as its capital",
+      "examples": [
+        {
+          "no": "De besøker Hellas hver sommer.",
+          "en": "They visit Greece every summer."
+        }
+      ],
+      "sense": "country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "2b60f86f4c9e.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/2b60f86f4c9e.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/2b60f86f4c9e.mp3",
+      "text": "Hellas",
+      "source": "generated",
+      "content_sha256": "29ff9658c8fc48f0bb216ca83c91bb29e121da3fa618cd7eba5fc3df62e7b33b",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

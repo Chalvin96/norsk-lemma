@@ -1,0 +1,85 @@
+{
+  "editorial_id": 81,
+  "lemma": "kildekode",
+  "pos": "NOUN",
+  "primary_translation": "source code",
+  "word_forms": [
+    {
+      "word_form": "kildekode",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"CIl$d@$%ku:$d@",
+          "ipa": "ˈçɪldəˌkuːdə",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "kildekoden",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "kildekoder",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "kildekodene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "tekst med instruksjoner i et programmeringsspråk som et dataprogram er skrevet i",
+      "translation": "text containing the programming-language instructions in which a computer program is written",
+      "examples": [
+        {
+          "no": "Kildekoden er tilgjengelig for alle.",
+          "en": "The source code is available to everyone."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "e9b88cfdbb82.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e9b88cfdbb82.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/e9b88cfdbb82.mp3",
+      "text": "kildekode",
+      "source": "generated",
+      "content_sha256": "a0fdc43d76040654e1cedf576fcc621af59442c7f42e594330b7080581528f28",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

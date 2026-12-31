@@ -1,0 +1,64 @@
+{
+  "editorial_id": 95,
+  "lemma": "Polen",
+  "pos": "NOUN",
+  "primary_translation": "Poland",
+  "word_forms": [
+    {
+      "word_form": "Polen",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"pu:$ln=",
+          "ipa": "ˈpuːln̩",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Polens",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Mellom-Europa, øst for Tyskland",
+      "translation": "Poland, a country in central Europe, east of Germany",
+      "examples": [
+        {
+          "no": "Naboen min kommer fra Polen.",
+          "en": "My neighbour comes from Poland."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "6df584ae2f41.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6df584ae2f41.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6df584ae2f41.mp3",
+      "text": "Polen",
+      "source": "generated",
+      "content_sha256": "080cad52749de5d322ebe787a4b2a60735205c269f8ad9183b68c872fc7d9b5a",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

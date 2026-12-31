@@ -1,0 +1,64 @@
+{
+  "editorial_id": 14,
+  "lemma": "Moskva",
+  "pos": "NOUN",
+  "primary_translation": "Moscow",
+  "word_forms": [
+    {
+      "word_form": "Moskva",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"mO$skvA",
+          "ipa": "ˈmɔskvɑ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Moskvas",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "hovedstad i Russland",
+      "translation": "Moscow, the capital of Russia",
+      "examples": [
+        {
+          "no": "Hun har bodd i Moskva.",
+          "en": "She has lived in Moscow."
+        }
+      ],
+      "sense": "Russian capital"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9eaefdb1ee17.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9eaefdb1ee17.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9eaefdb1ee17.mp3",
+      "text": "Moskva",
+      "source": "generated",
+      "content_sha256": "b55b3d946d2a5225cebe909b3133ee0c0d60beaa44e9b15eb1650630dea95329",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

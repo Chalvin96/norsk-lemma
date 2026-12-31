@@ -1,0 +1,64 @@
+{
+  "editorial_id": 112,
+  "lemma": "Bergen",
+  "pos": "NOUN",
+  "primary_translation": "Bergen",
+  "word_forms": [
+    {
+      "word_form": "Bergen",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"b{r$g@n",
+          "ipa": "ˈbærgən",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Bergens",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "by på Vestlandet i Norge",
+      "translation": "Bergen, a city in western Norway",
+      "examples": [
+        {
+          "no": "Søsteren min bor i Bergen.",
+          "en": "My sister lives in Bergen."
+        }
+      ],
+      "sense": "Norwegian city"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "a0f7549592fa.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a0f7549592fa.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a0f7549592fa.mp3",
+      "text": "Bergen",
+      "source": "generated",
+      "content_sha256": "ab31b97ac1e471b3e5bd41ea8463d58a630e45534305fc4246446ad5ede95b95",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

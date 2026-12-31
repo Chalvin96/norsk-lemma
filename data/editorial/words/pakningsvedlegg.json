@@ -1,0 +1,88 @@
+{
+  "editorial_id": 53,
+  "lemma": "pakningsvedlegg",
+  "pos": "NOUN",
+  "primary_translation": "package leaflet; patient information leaflet",
+  "word_forms": [
+    {
+      "word_form": "pakningsvedlegg",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "pˈɑknɪŋsʋəlˌɛg",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "pakningsvedlegget",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "pakningsvedlegga",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "pakningsvedleggene",
+      "tags_json": [
+        "Neuter",
+        "n1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "informasjon om bruk og bivirkninger som følger med et legemiddel",
+      "translation": "information about use and side effects supplied with a medicine",
+      "examples": [
+        {
+          "no": "Les pakningsvedlegget før du tar medisinen.",
+          "en": "Read the package leaflet before taking the medicine."
+        }
+      ],
+      "sense": "medication insert"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "0b1bcd4c2523.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/0b1bcd4c2523.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/0b1bcd4c2523.mp3",
+      "text": "pakningsvedlegg",
+      "source": "generated",
+      "content_sha256": "0226a2b49c3a7cc3beffdf072e29fd3e6f1f9c7158acbeb47f04e52f3ebf9832",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

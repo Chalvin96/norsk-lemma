@@ -1,0 +1,81 @@
+{
+  "editorial_id": 167,
+  "lemma": "pommes",
+  "pos": "NOUN",
+  "primary_translation": "fries",
+  "word_forms": [
+    {
+      "word_form": "pommes",
+      "tags_json": [
+        "Masc",
+        "m.",
+        "Sing",
+        "Ind",
+        "Plur"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "pˌɔm",
+          "tone": null,
+          "source": "nb_g2p",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "pommesen",
+      "tags_json": [
+        "Masc",
+        "m.",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "pommesene",
+      "tags_json": [
+        "Masc",
+        "m.",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "muntlig kortform av pommes frites; potetstrimler stekt i olje",
+      "translation": "an informal shortened form of pommes frites; strips of potato fried in oil",
+      "examples": [
+        {
+          "no": "Jeg tar en burger med pommes.",
+          "en": "I'll have a burger with fries."
+        }
+      ],
+      "sense": "informal"
+    }
+  ],
+  "cross_reference": {
+    "article_id": 45560,
+    "lemma": "pommes frites"
+  },
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "ecf7903aba08.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ecf7903aba08.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/ecf7903aba08.mp3",
+      "text": "pommes",
+      "source": "generated",
+      "content_sha256": "f8caed53a3ce9a08119ed3dcf237e59f6cc0237c58e77a1b1cc921134c827e2e",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "unknown"
+    }
+  ]
+}

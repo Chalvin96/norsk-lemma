@@ -1,0 +1,71 @@
+{
+  "body": {
+    "definitions": [
+      {
+        "type_": "definition",
+        "id": 1,
+        "elements": [
+          {
+            "type_": "definition",
+            "id": 4,
+            "sub_definition": true,
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "$ og $",
+                "items": [
+                  {
+                    "type_": "article_ref",
+                    "article_id": 9,
+                    "definition_id": 2,
+                    "lemmas": [
+                      {
+                        "lemma": "ord"
+                      }
+                    ],
+                    "word_form": "ordet"
+                  },
+                  {
+                    "type_": "quote_inset",
+                    "content": "sitat"
+                  }
+                ],
+                "usage": [
+                  -1068
+                ]
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "et ord"
+                },
+                "explanation": {
+                  "content": "merknad"
+                },
+                "explanation_en": "note",
+                "en": "a word"
+              }
+            ]
+          },
+          {
+            "type_": "definition",
+            "id": 4,
+            "elements": [
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "et ord"
+                },
+                "en": "another word"
+              }
+            ]
+          },
+          {
+            "type_": "explanation",
+            "content": "Se: ord"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "body": {
+    "definitions": [
+      {
+        "type_": "definition",
+        "elements": [
+          {
+            "type_": "definition",
+            "id": 2,
+            "elements": [
+              {
+                "type_": "explanation",
+                "content": "main",
+                "items": []
+              },
+              {
+                "type_": "example",
+                "quote": {
+                  "content": "first example"
+                }
+              },
+              {
+                "type_": "definition",
+                "id": 1,
+                "sub_definition": true,
+                "elements": [
+                  {
+                    "type_": "explanation",
+                    "content": "brukt som adverb:"
+                  },
+                  {
+                    "type_": "example",
+                    "quote": {
+                      "content": "sub example"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type_": "sub_article",
+            "article": {
+              "body": {
+                "definitions": []
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "articles": 97732,
+    "occurrences_checked": 374090,
+    "shared_qualifier_cells_not_individual_export_fields": 9604,
+    "shell_headwords_omitted_by_contract": 715
+  },
+  "failures": 0,
+  "errors": [],
+  "verifier": {
+    "path": "/tmp/claude-1000/-hdd-relocated/a43593af-4a5a-419a-990d-4ced7821de4c/scratchpad/schema7-check-filled-export-english.py",
+    "sha256": "1b65e0f4f4723d081b8d5c64243a1bdcdad3f7ad1017d1c1b1ffc10bdc1b5fa4",
+    "negative_control": "wrong emitted translation rejected before full scan",
+    "baseline": "/tmp/schema7-filled-after",
+    "export": "/tmp/schema7-export"
+  }
+}

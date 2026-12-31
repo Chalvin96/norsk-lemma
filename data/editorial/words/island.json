@@ -1,0 +1,64 @@
+{
+  "editorial_id": 88,
+  "lemma": "Island",
+  "pos": "NOUN",
+  "primary_translation": "Iceland",
+  "word_forms": [
+    {
+      "word_form": "Island",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"i:$%slAn",
+          "ipa": "ˈɪːˌslɑn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Islands",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "øyland i Nord-Atlanteren",
+      "translation": "Iceland, an island country in the North Atlantic",
+      "examples": [
+        {
+          "no": "Vi reiser til Island i juni.",
+          "en": "We are travelling to Iceland in June."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "b17f6b471385.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b17f6b471385.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/b17f6b471385.mp3",
+      "text": "Island",
+      "source": "generated",
+      "content_sha256": "19e57b95a780e7cce6a2a49e07c1821f0d009a4b1ab109bf32790e251670fd42",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

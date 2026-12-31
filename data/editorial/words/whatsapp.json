@@ -1,0 +1,64 @@
+{
+  "editorial_id": 155,
+  "lemma": "WhatsApp",
+  "pos": "NOUN",
+  "primary_translation": "WhatsApp",
+  "word_forms": [
+    {
+      "word_form": "WhatsApp",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ʋɑtsɑp",
+          "tone": null,
+          "source": "nb_g2p",
+          "tone_status": "unknown",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "WhatsApps",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "varemerke for en app for meldinger og tale- og videosamtaler over internett",
+      "translation": "WhatsApp, a brand of app for messaging and voice and video calls over the internet",
+      "examples": [
+        {
+          "no": "Send meg adressen på WhatsApp.",
+          "en": "Send me the address on WhatsApp."
+        }
+      ],
+      "sense": "messaging app"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "97ba51459dbc.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/97ba51459dbc.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/97ba51459dbc.mp3",
+      "text": "WhatsApp",
+      "source": "generated",
+      "content_sha256": "955b063fe5b74589ec7dfb66f4e62a51c9482472bba0971c6dbad81f24c56f2f",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "unknown"
+    }
+  ]
+}

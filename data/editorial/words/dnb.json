@@ -1,0 +1,64 @@
+{
+  "editorial_id": 165,
+  "lemma": "DNB",
+  "pos": "NOUN",
+  "primary_translation": "DNB",
+  "word_forms": [
+    {
+      "word_form": "DNB",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "%de:$@n$\"be:",
+          "ipa": "ˌdeːənˈbeː",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "DNBs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "varemerke for en norsk bank og dens finansielle tjenester",
+      "translation": "DNB, a Norwegian banking brand offering financial services",
+      "examples": [
+        {
+          "no": "Jeg har konto i DNB.",
+          "en": "I have an account with DNB."
+        }
+      ],
+      "sense": "Norwegian bank"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "9dc3237abe1f.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9dc3237abe1f.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/9dc3237abe1f.mp3",
+      "text": "DNB",
+      "source": "generated",
+      "content_sha256": "272ef60fc7948945487c7daa5064e803ec6a09e1d84e26caf6948ede2f9b470f",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

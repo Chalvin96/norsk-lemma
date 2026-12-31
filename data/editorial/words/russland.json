@@ -1,0 +1,64 @@
+{
+  "editorial_id": 25,
+  "lemma": "Russland",
+  "pos": "NOUN",
+  "primary_translation": "Russia",
+  "word_forms": [
+    {
+      "word_form": "Russland",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"ru0$%slAn",
+          "ipa": "ˈrʉˌslɑn",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Russlands",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Øst-Europa og Nord-Asia",
+      "translation": "Russia, a country in eastern Europe and northern Asia",
+      "examples": [
+        {
+          "no": "Norge grenser til Russland.",
+          "en": "Norway borders Russia."
+        }
+      ],
+      "sense": "country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "6185d87547a5.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6185d87547a5.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/6185d87547a5.mp3",
+      "text": "Russland",
+      "source": "generated",
+      "content_sha256": "3bdc1d2678096d7fc2399ddf054ccf227e8b3d7337902ce9816b454a29f32e9e",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

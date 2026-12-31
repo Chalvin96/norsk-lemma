@@ -1,0 +1,77 @@
+{
+  "editorial_id": 13,
+  "lemma": "Amerika",
+  "pos": "NOUN",
+  "primary_translation": "America",
+  "word_forms": [
+    {
+      "word_form": "Amerika",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ɑmˈærɪkɑ",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Amerikas",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "felles navn på Nord-Amerika og Sør-Amerika",
+      "translation": "America, North and South America together",
+      "examples": [
+        {
+          "no": "Columbus seilte til Amerika i 1492.",
+          "en": "Columbus sailed to America in 1492."
+        }
+      ],
+      "sense": "both continents"
+    },
+    {
+      "text": "i daglig tale: USA",
+      "translation": "America, in everyday speech the USA",
+      "examples": [
+        {
+          "no": "Bestefaren hennes utvandret til Amerika.",
+          "en": "Her grandfather emigrated to America."
+        }
+      ],
+      "sense": "colloquial USA"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "8bafcaa7063b.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/8bafcaa7063b.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/8bafcaa7063b.mp3",
+      "text": "Amerika",
+      "source": "generated",
+      "content_sha256": "9348319355be66835529e8a04f9ad4e58f1e35a819facb8f7c47aff9a4594361",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

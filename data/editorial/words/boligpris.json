@@ -1,0 +1,84 @@
+{
+  "editorial_id": 37,
+  "lemma": "boligpris",
+  "pos": "NOUN",
+  "primary_translation": "housing price; house price",
+  "word_forms": [
+    {
+      "word_form": "boligpris",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"bu:$lI$%pri:s",
+          "ipa": "ˈbuːlɪˌprɪːs",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "boligprisen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "boligpriser",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "boligprisene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "pris ved kjøp eller salg av en bolig",
+      "translation": "price paid when buying or selling a home",
+      "examples": [
+        {
+          "no": "Boligprisene er høye i byen.",
+          "en": "Housing prices are high in the city."
+        }
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "a81bff6ccca5.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a81bff6ccca5.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/a81bff6ccca5.mp3",
+      "text": "boligpris",
+      "source": "generated",
+      "content_sha256": "f40cc4ba338f8d4d2c579df31b667180a9ab9bc2443eb5726601e2c807ef0dfb",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

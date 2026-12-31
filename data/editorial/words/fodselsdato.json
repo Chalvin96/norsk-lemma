@@ -1,0 +1,85 @@
+{
+  "editorial_id": 140,
+  "lemma": "fødselsdato",
+  "pos": "NOUN",
+  "primary_translation": "date of birth",
+  "word_forms": [
+    {
+      "word_form": "fødselsdato",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"f9d$sl=s$%dA:$tU",
+          "ipa": "ˈfœdsl̩sˌdɑːtʊ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "fødselsdatoen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "fødselsdatoer",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "fødselsdatoene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "dato da en person er født",
+      "translation": "the date on which a person was born",
+      "examples": [
+        {
+          "no": "Hva er fødselsdatoen din?",
+          "en": "What is your date of birth?"
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "7e945e2bcc20.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7e945e2bcc20.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7e945e2bcc20.mp3",
+      "text": "fødselsdato",
+      "source": "generated",
+      "content_sha256": "af8f3aba7eddbf4b86c3d6865258fd309aca1ef4d535bd2097b50ffbb25409cc",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

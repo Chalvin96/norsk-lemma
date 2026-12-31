@@ -1,0 +1,87 @@
+{
+  "editorial_id": 163,
+  "lemma": "iPhone",
+  "pos": "NOUN",
+  "primary_translation": "iPhone",
+  "word_forms": [
+    {
+      "word_form": "iPhone",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "ɪfˈæ͡ʉn",
+          "tone": 1,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 1",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "iPhonen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "iPhoner",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "iPhonene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "varemerke for en serie smarttelefoner fra Apple; telefon av dette merket",
+      "translation": "a brand of smartphones made by Apple; a phone of this brand",
+      "examples": [
+        {
+          "no": "Hun har kjøpt en ny iPhone.",
+          "en": "She has bought a new iPhone."
+        }
+      ],
+      "sense": "Apple smartphone"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "51fc88477a52.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/51fc88477a52.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/51fc88477a52.mp3",
+      "text": "iPhone",
+      "source": "generated",
+      "content_sha256": "cf57c59e6ebbbc64f3717937d5c6cf66b7b1867f0cf96a7635f3d127221a6ee7",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

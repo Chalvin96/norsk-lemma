@@ -1,0 +1,66 @@
+{
+  "editorial_id": 128,
+  "lemma": "Nord-Norge",
+  "pos": "NOUN",
+  "primary_translation": "Northern Norway",
+  "word_forms": [
+    {
+      "word_form": "Nord-Norge",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": null,
+          "ipa": "nˈuːrnˌɔrgə",
+          "tone": 2,
+          "source": "nb_g2p",
+          "tone_status": "known",
+          "tone_label": "Accent 2",
+          "prosody_trusted": false,
+          "needs_review": true
+        }
+      ]
+    },
+    {
+      "word_form": "Nord-Norges",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "landsdel som omfatter Nordland, Troms og Finnmark",
+      "translation": "Northern Norway, a region comprising Nordland, Troms and Finnmark",
+      "examples": [
+        {
+          "no": "Besteforeldrene mine bor i Nord-Norge.",
+          "en": "My grandparents live in Northern Norway."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "d3762478d26e.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/d3762478d26e.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/d3762478d26e.mp3",
+      "text": "Nord-Norge",
+      "source": "generated",
+      "content_sha256": "42dfe89740e80161a874b607cb4f6e9563fca6b4e1866e263b940c0a73daa105",
+      "pronunciation_source": "nb_g2p",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

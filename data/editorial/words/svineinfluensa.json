@@ -1,0 +1,85 @@
+{
+  "editorial_id": 33,
+  "lemma": "svineinfluensa",
+  "pos": "NOUN",
+  "primary_translation": "swine flu",
+  "word_forms": [
+    {
+      "word_form": "svineinfluensa",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Ind"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"svi:$n@$In$flu0$%En$sA",
+          "ipa": "ˈsvɪːnəɪnflʉˌɛnsɑ",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "svineinfluensaen",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Sing",
+        "Def"
+      ]
+    },
+    {
+      "word_form": "svineinfluensaer",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Ind"
+      ]
+    },
+    {
+      "word_form": "svineinfluensaene",
+      "tags_json": [
+        "Masc",
+        "m1",
+        "Plur",
+        "Def"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "influensa som skyldes virus fra svin og også kan ramme mennesker",
+      "translation": "influenza caused by viruses originating in pigs that can also affect humans",
+      "examples": [
+        {
+          "no": "Han fikk svineinfluensa i 2009.",
+          "en": "He caught swine flu in 2009."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "1fcef898f0bf.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/1fcef898f0bf.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/1fcef898f0bf.mp3",
+      "text": "svineinfluensa",
+      "source": "generated",
+      "content_sha256": "4d6d995d8c301cfc1e4325a9b8614ccad2493b09c889fa317caf05ccf6172d08",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

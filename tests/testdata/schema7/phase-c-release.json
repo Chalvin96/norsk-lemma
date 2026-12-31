@@ -1,0 +1,50 @@
+{
+  "bytes": 94946463,
+  "completeness": {
+    "articles": 93678,
+    "expression_lemmas": 9558,
+    "headword_lemmas": 96728
+  },
+  "coverage": {
+    "articles": {
+      "editorial": 14963,
+      "generated": 93507,
+      "legacy": 18,
+      "pending": 45104,
+      "total": 93678
+    },
+    "fields": {
+      "editorial": 18665,
+      "generated": 383254,
+      "legacy": 18,
+      "pending": 100602,
+      "total": 502539
+    }
+  },
+  "manifest": "/tmp/schema7-release/lexicon-2026.11.11/manifest.json",
+  "published": false,
+  "tarball": "/tmp/schema7-release/lexicon-2026.11.11/lexicon-2026.11.11.tar.gz",
+  "sha256": "585da4512224a40e20a480532c5fc956de5ef06576d5bc37fe1352d0e7d0988c",
+  "source_revision": "de40510b423ac1f854069227f4525e02613ee788",
+  "source_articles": 93507,
+  "editorial_articles": 171,
+  "exported_article_files": 93678,
+  "archive_members": 93687,
+  "archive_checksum_failures": 0,
+  "deterministic_rebuild": true,
+  "manifest_sha256": "350b0324207f71c7c00d4d1422fc5c885cac91bbd4f0ca3f3403438b9ce271c7",
+  "counts": {
+    "content": 148686,
+    "context": 1,
+    "files": 93678,
+    "headword_senses": 132799,
+    "label": 1837,
+    "pointer": 16215,
+    "snapshot:content": 15284,
+    "snapshot:headword_senses": 10646,
+    "snapshot:label": 1,
+    "snapshot:pointer": 269,
+    "snapshot:whole_word_headwords": 1,
+    "whole_word_headwords": 710
+  }
+}

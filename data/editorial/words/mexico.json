@@ -1,0 +1,64 @@
+{
+  "editorial_id": 147,
+  "lemma": "Mexico",
+  "pos": "NOUN",
+  "primary_translation": "Mexico",
+  "word_forms": [
+    {
+      "word_form": "Mexico",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"mEk$sI$kU",
+          "ipa": "ˈmɛksɪkʊ",
+          "tone": 1,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 1"
+        }
+      ]
+    },
+    {
+      "word_form": "Mexicos",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "land i Nord-Amerika, sør for USA",
+      "translation": "Mexico, a country in North America, south of the United States",
+      "examples": [
+        {
+          "no": "Vi reiser til Mexico neste år.",
+          "en": "We are travelling to Mexico next year."
+        }
+      ],
+      "sense": "North American country"
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "c491f95c24a0.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/c491f95c24a0.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/c491f95c24a0.mp3",
+      "text": "Mexico",
+      "source": "generated",
+      "content_sha256": "2f8e9dad1413e51f6fb5da36562096e0dcdc82dad57c20a8238a15afb3a395db",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 1
+    }
+  ]
+}

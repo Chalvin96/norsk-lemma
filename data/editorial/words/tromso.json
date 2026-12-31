@@ -1,0 +1,64 @@
+{
+  "editorial_id": 115,
+  "lemma": "Tromsø",
+  "pos": "NOUN",
+  "primary_translation": "Tromsø",
+  "word_forms": [
+    {
+      "word_form": "Tromsø",
+      "tags_json": [
+        "prop",
+        "Sing"
+      ],
+      "pronunciation": [
+        {
+          "sampa": "\"\"trUm$%s2:",
+          "ipa": "ˈtrʊmˌsøː",
+          "tone": 2,
+          "source": "nb_uttale",
+          "tone_status": "known",
+          "tone_label": "Accent 2"
+        }
+      ]
+    },
+    {
+      "word_form": "Tromsøs",
+      "tags_json": [
+        "prop",
+        "Sing",
+        "Gen"
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "text": "by i Troms i Nord-Norge",
+      "translation": "Tromsø, a city in Troms in northern Norway",
+      "examples": [
+        {
+          "no": "Vi skal besøke venner i Tromsø.",
+          "en": "We are going to visit friends in Tromsø."
+        }
+      ],
+      "sense": null
+    }
+  ],
+  "audio": [
+    {
+      "type": "tts",
+      "provider": "google",
+      "voice": "nb-NO-Chirp3-HD-Aoede",
+      "language_code": "nb-NO",
+      "format": "mp3",
+      "file": "7a65ed920619.mp3",
+      "path": "audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7a65ed920619.mp3",
+      "url": "https://media.umebocchi.com/audio/lemma/google/nb-NO-Chirp3-HD-Aoede/7a65ed920619.mp3",
+      "text": "Tromsø",
+      "source": "generated",
+      "content_sha256": "99dbde72ed24923a23f69741a50ba62b3cb2887e59653918ada57fa79015f0b4",
+      "pronunciation_source": "nb_uttale",
+      "tone_status": "known",
+      "tone": 2
+    }
+  ]
+}

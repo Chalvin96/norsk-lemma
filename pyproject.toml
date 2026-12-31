@@ -1,19 +1,32 @@
 [project]
-name = "norsk-lemma"
+name = "norsk-lexicon"
 version = "1.2.0"
 description = "Pipeline for generating English lemma glosses from Ordbokene Bokmål data."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "Apache-2.0"
 dependencies = [
+    "jsonschema>=4.23",
+    "jsonschema-rs>=0.64.1",
     "nb-g2p>=2.1.1",
     "python-dotenv>=1.2.3",
     "requests>=2.34.2",
     "tqdm>=4.70.0",
 ]
 
-[tool.uv]
-package = false
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/norsk_lexicon"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data/editorial/definition-order.csv" = "norsk_lexicon/resources/editorial/definition-order.csv"
+"data/editorial/reference-overrides.json" = "norsk_lexicon/resources/editorial/reference-overrides.json"
+
+[project.scripts]
+lexicon = "norsk_lexicon.cli.main:main"
 
 [dependency-groups]
 audio = [
@@ -21,7 +34,59 @@ audio = [
     "boto3>=1.43.89",
 ]
 dev = [
+    "mypy>=1.19.1",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.3",
+    "pandas-stubs>=2.2.3.250308",
     "pre-commit>=4.6.2",
     "pytest>=9.1.1",
     "ruff>=0.16.6",
+    "types-jsonschema>=4.23.0.20241208",
+    "types-requests>=2.32.4.20250913",
+    "types-tqdm>=4.67.0.20250809",
+    "xlrd>=2.0.1",
 ]
+
+[tool.pytest.ini_options]
+markers = [
+    "real_english_store: explicitly authorized read-only regression against repository English",
+    "allow_ci_skip: explicitly authorized skip permitted even when CI is set",
+]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = ["src"]
+files = ["src/norsk_lexicon", "scripts"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = [
+    "boto3",
+    "boto3.*",
+    "botocore",
+    "botocore.*",
+    "google.cloud.*",
+    "jsonschema_rs",
+    "nb_g2p",
+    "nb_g2p.*",
+]
+ignore_missing_imports = true
+
+# Growing ratchet: modules enrolled here must keep complete type annotations.
+[[tool.mypy.overrides]]
+module = [
+    "norsk_lexicon.application.operations.check_data",
+    "norsk_lexicon.application.operations.quickstart_smoke",
+    "norsk_lexicon.cli.commands.check_data",
+    "norsk_lexicon.cli.main",
+    "norsk_lexicon.clients.llm.registry",
+    "norsk_lexicon.clients.ordbokene.pin",
+    "norsk_lexicon.domain.source.concepts",
+    "norsk_lexicon.resources",
+]
+disallow_untyped_defs = true
+check_untyped_defs = true
