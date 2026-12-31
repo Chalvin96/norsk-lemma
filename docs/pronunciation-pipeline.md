@@ -26,6 +26,11 @@ identify candidate rows. NST IDs identify entries inside NST.
   with `needs_review`. In that case the candidate spellings, word class and
   any NST links determine which IPA alternatives are included.
 
+When one article lists two spellings of a word, the accented one supplies the
+pronunciation: `turne` takes that of `turné`, because `turne` alone also matches
+a verb. Spellings that differ in a hyphen or a capital share a pronunciation
+when only one of them has it. A reviewed spelling keeps its own decision.
+
 | Form in NB Uttale | Linked source word | Tone |
 |---|---|---|
 | `hund` | `hund` | 1 |
@@ -76,9 +81,11 @@ and stored pronunciation on inflection rows. The recorded limits cap the
 number of ambiguous and missing tones in the published words.
 
 `src/norsk_lexicon/resources/policy/tonelag-exceptions.json` holds reviewed corrections, each with its
-reason. Most cite NAOB, a second dictionary that prints the tone. Others rest on
-the Ordbøkene mark, on compounds with the same first part, or on the word having
-one syllable. A row can also mark a function word `unstressed`, which stores
+reason. Many cite NAOB, a second dictionary that prints the tone. Others rest on
+the Ordbøkene mark, on compounds with the same first part, on another form or
+spelling in NB Uttale, on the word having one syllable, or on how letter names
+are read. A few also cite recorded speech by Norwegian actors, always beside
+another source. A row can also mark a function word `unstressed`, which stores
 status `none`, or keep NB Uttale's tone against an Ordbøkene mark. A reviewed
 tone moves to the front when NB Uttale lists it and replaces NB Uttale's tone
 when it does not. A replaced tone keeps `needs_review`, because the stress in

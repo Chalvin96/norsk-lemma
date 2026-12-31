@@ -48,8 +48,9 @@ instructions are in [Running the pipeline](pipeline.md#required-pronunciation-fi
 
 [Det Norske Akademis ordbok](https://naob.no/) serves as a second opinion on tone.
 `src/norsk_lexicon/resources/policy/tonelag-exceptions.json` records the words where its pronunciation
-settled a tone, with other reviewed corrections. Only the tone number is
-recorded. Neither the repository nor the export includes NAOB text.
+settled a tone, with other reviewed corrections. It records the tone number.
+Where the model's IPA was wrong, the row also has our own IPA, written from the
+stress and sounds NAOB describes. Neither the repository nor the export includes NAOB text.
 
 ## nb-g2p
 

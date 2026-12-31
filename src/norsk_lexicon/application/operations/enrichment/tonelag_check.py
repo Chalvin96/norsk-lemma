@@ -11,7 +11,7 @@ from norsk_lexicon.domain.source.pronunciation_overlay import is_source_word_poi
 from norsk_lexicon.resources import load_resource_json
 
 K_MARKS = {"ˊ": 1, "ˋ": 2}
-K_COVERAGE_LIMITS = {"ambiguous": 17, "missing": 10576}
+K_COVERAGE_LIMITS = {"ambiguous": 8, "missing": 10073}
 
 
 @cache

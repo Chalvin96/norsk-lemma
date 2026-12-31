@@ -5,6 +5,7 @@ import dataclasses
 import re
 import sys
 import threading
+import unicodedata
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from functools import cache
@@ -206,6 +207,7 @@ newwords_fallback_index: dict[str, list[LexicalRow]] = {}
 K_CLOSED_CLASS = frozenset(
     {"DT", "PN", "PP", "KN", "SBU", "AB", "RG", "RO", "IN", "IE", "RL", "NM"}
 )
+K_ACCENTS = "[\u0300\u0301\u0302\u0327]"
 K_GENDER = {"Masc": "MAS", "Fem": "FEM", "Neuter": "NEU"}
 
 _g2p_lock = threading.Lock()
@@ -438,6 +440,8 @@ def enrich_article_batch(paths: tuple[Path, ...], force: bool) -> tuple[Counter,
                 dataclasses.replace(entry, tone=None, status="ambiguous") if entries else entry
             ]
         _store_pronunciation(data, lemma, entries, counts)
+    for data in articles:
+        _share_spelling_variants(data)
     return counts, dict(_overlay_rows(data) for data in articles)
 
 
@@ -762,6 +766,48 @@ def _store_pronunciation(
     entries = apply_review(data, lemma["lemma"], entries)
     lemma["pronunciation"] = [entry.to_dict() for entry in entries]
     counts[entries[0].source if entries else "null"] += 1
+
+
+def _share_spelling_variants(data: dict) -> None:
+    """Give `turne` the pronunciation of `turné` when one article lists both spellings.
+
+    The accented spelling is the safer one to look up: `turne` alone also matches a verb.
+    """
+    from norsk_lexicon.application.operations.enrichment.tonelag_check import load_reviewed
+
+    lemmas = data.get("lemmas", [])
+    donors = [lemma for lemma in lemmas if _has_known_source_tone(lemma)]
+    for lemma in lemmas:
+        if (data["article_id"], lemma["lemma"]) in load_reviewed():
+            continue
+        donor = next((other for other in donors if _is_better_spelling(other, lemma)), None)
+        if donor is not None:
+            lemma["pronunciation"] = [dict(entry) for entry in donor["pronunciation"]]
+
+
+def _is_better_spelling(donor: dict, lemma: dict) -> bool:
+    ours, theirs = (_strip_accents(row["lemma"].lower()) for row in (lemma, donor))
+    if ours.replace("-", "") != theirs.replace("-", ""):
+        return False
+    has_accent, donor_has_accent = (
+        _strip_accents(row["lemma"]) != unicodedata.normalize("NFC", row["lemma"])
+        for row in (lemma, donor)
+    )
+    if has_accent != donor_has_accent:
+        return donor_has_accent
+    return not _has_known_source_tone(lemma)
+
+
+def _strip_accents(word: str) -> str:
+    decomposed = unicodedata.normalize("NFD", word)
+    return unicodedata.normalize("NFC", re.sub(K_ACCENTS, "", decomposed))
+
+
+def _has_known_source_tone(lemma: dict) -> bool:
+    entries = get_lemma_pronunciation(lemma)
+    return bool(entries) and all(
+        entry["source"] == "nb_uttale" and entry.get("tone_status") == "known" for entry in entries
+    )
 
 
 def _overlay_rows(data: dict) -> tuple:

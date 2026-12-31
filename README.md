@@ -4,7 +4,7 @@ The official Bokmål dictionary, translated into English, as JSON you can ship i
 language-learning app.
 
 <!-- release-summary:start -->
-**93,685 entries in `lexicon-2026.12.31.1` (93,514 Bokmålsordboka + 171 editorial, 2026-12-03 freeze) · English glosses and examples · IPA and pitch accent
+**93,685 entries in `lexicon-2026.12.31.2` (93,514 Bokmålsordboka + 171 editorial, 2026-12-03 freeze) · English glosses and examples · IPA and pitch accent
 · frequency ranks · CC BY 4.0 · lemma audio (separate terms)**
 <!-- release-summary:end -->
 
@@ -196,7 +196,7 @@ until the next refresh.
 
 | Source | Version used |
 | --- | --- |
-| Bokmålsordboka | <!-- release-snapshot:start -->[Article archive](https://ord.uib.no/bm/fil/article.tar.gz) pinned 2026-12-03. 93,514 Bokmålsordboka articles + 171 editorial words (93,685 total) exported in `lexicon-2026.12.31.1`.<!-- release-snapshot:end --> |
+| Bokmålsordboka | <!-- release-snapshot:start -->[Article archive](https://ord.uib.no/bm/fil/article.tar.gz) pinned 2026-12-03. 93,514 Bokmålsordboka articles + 171 editorial words (93,685 total) exported in `lexicon-2026.12.31.2`.<!-- release-snapshot:end --> |
 | English | Generated October–November 2026 from that snapshot. |
 | NB Uttale | East Norwegian written-form lexicon (about 708,000 word forms) and the 2022 additions (about 25,500 entries). |
 | Frequency ranks | [NB n-grams 2026](https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-108/), counts from 2010 onwards. |
